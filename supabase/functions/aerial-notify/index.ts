@@ -13,6 +13,8 @@
 //   • makers INSERT/UPDATE    → jak studia
 //   • entry_reports INSERT    → zgłoszenie nieaktualnych danych do adminów
 //   • memories INSERT         → nowe Cyrkomnienie (wspomnienie z warsztatów na cyrkarium.com) do adminów
+//   • studio_claims INSERT    → prośba „To moje studio” do adminów (reply-to osoby proszącej)
+//   • studio_claims UPDATE    → przekazana / odrzucona edycja do osoby proszącej
 //
 // Sekrety (Edge Functions → Secrets), te same co dla „notify”:
 //   RESEND_API_KEY, WEBHOOK_SECRET
@@ -314,15 +316,60 @@ export function adminClaimMail(s: Row, ownerEmail: string, admins: string[]): Ma
   };
 }
 
+export function adminClaimRequestMail(c: Row, s: Row | null, admins: string[], studioEmail: string | null): Mail {
+  const name = s?.name ?? "(usunięte studio)";
+  const dom = String(c.email).split("@")[1]?.toLowerCase() ?? "";
+  const site = typeof s?.website_url === "string" ? s.website_url.replace(/^https?:\/\/(www\.)?/i, "").replace(/[\/?#].*$/, "").toLowerCase() : "";
+  const hint = studioEmail && studioEmail.toLowerCase() === String(c.email).toLowerCase() ? "✓ Ten sam adres co e-mail studia."
+    : site && dom && (site === dom || site.endsWith("." + dom)) ? "✓ Domena adresu zgadza się ze stroną studia."
+    : "Adres nie pasuje do strony ani e-maila studia. Warto sprawdzić, np. pytając studio na Instagramie.";
+  return {
+    to: admins,
+    reply_to: c.email,
+    subject: `Prośba o edycję: ${name}${s ? ` (${s.city})` : ""}`,
+    html: layout(p(`<strong>${esc(c.email)}</strong> prosi o edycję profilu studia <strong>${esc(name)}</strong>${s ? `, ${esc(s.city)}` : ""}.`) +
+      (c.message ? quote(c.message) : "") + p(esc(hint), 13, C.muted) +
+      p("Przekażesz edycję albo odrzucisz prośbę w Moich wpisach, w zakładce <strong>Przejęcia</strong>. Kliknij <strong>Odpowiedz</strong>, żeby dopytać tę osobę.", 13, C.muted) +
+      button(`${SITE}/account/`, "Otwórz Przejęcia") + (s ? button(`${SITE}/studios/${s.id}`, "Pokaż profil", true) : "")),
+    text: `${c.email} prosi o edycję profilu ${name}${s ? " (" + s.city + ")" : ""}.\n${c.message ?? ""}\n${hint}\n\n${SITE}/account/`,
+  };
+}
+
+export function claimDecisionMail(c: Row, s: Row | null, to: string): Mail {
+  const name = s?.name ?? "studia";
+  if (c.decision === "approved") return {
+    to: [to],
+    subject: `Masz edycję profilu ${name}`,
+    html: layout(p(`Dzień dobry! Przekazaliśmy Ci edycję profilu <strong>${esc(name)}</strong> na aerial.cyrkarium.com.`) +
+      p("Możesz teraz uzupełnić opis, logo, dyscypliny, zajęcia dla dzieci, otwarte treningi i wynajem sali. Wydarzenia przypięte do studia też są już Twoje. Profil i wydarzenia znajdziesz w <strong>Moich wpisach</strong> (zaloguj się tym samym adresem).") +
+      (s ? button(`${SITE}/studios/edit/${s.id}`, "Edytuj profil studia") : "") + button(`${SITE}/account/`, "Moje wpisy", true) +
+      p("Jeśli masz pytania, napisz na office@cyrkarium.com.", 13, C.muted)),
+    text: `Przekazaliśmy Ci edycję profilu ${name} na aerial.cyrkarium.com.\n${s ? `${SITE}/studios/edit/${s.id}\n` : ""}Moje wpisy: ${SITE}/account/`,
+  };
+  return {
+    to: [to],
+    subject: `Prośba o edycję profilu ${name}`,
+    html: layout(p(`Dzień dobry! Nie mogliśmy na razie przekazać Ci edycji profilu <strong>${esc(name)}</strong>.`) +
+      p("Zwykle chodzi o to, że nie udało nam się potwierdzić, że prowadzisz to studio. Napisz do nas na office@cyrkarium.com z adresu podanego na stronie studia albo wiadomością z Instagrama studia, a chętnie to poprawimy.")),
+    text: `Nie mogliśmy na razie przekazać Ci edycji profilu ${name}. Napisz na office@cyrkarium.com z adresu studia albo z Instagrama studia.`,
+  };
+}
+
 // --- kto dostaje maila (czysta funkcja) ---------------------------------
 export type Kind = "message" | "admin_listing_new" | "admin_listing_edited" | "author_listing"
   | "admin_studio_new" | "admin_studio_edited" | "owner_studio" | "admin_claim"
-  | "admin_maker_new" | "admin_maker_edited" | "owner_maker" | "admin_report" | "admin_memory";
+  | "admin_maker_new" | "admin_maker_edited" | "owner_maker" | "admin_report" | "admin_memory"
+  | "admin_claim_request" | "claim_decision";
 export function decide(pl: Payload): Kind | null {
   if (pl.schema !== "public" || !pl.record) return null;
   const r = pl.record, o = pl.old_record;
   if (pl.table === "listing_messages") return pl.type === "INSERT" ? "message" : null;
   if (pl.table === "entry_reports") return pl.type === "INSERT" ? "admin_report" : null;
+  if (pl.table === "studio_claims") {
+    if (pl.type === "INSERT") return r.decided_at ? null : "admin_claim_request";
+    if (pl.type === "UPDATE" && o && !o.decided_at && r.decided_at && (r.decision === "approved" || r.decision === "rejected")) return "claim_decision";
+    return null;
+  }
   if (pl.table === "memories") return pl.type === "INSERT" && r.status === "pending" ? "admin_memory" : null;
   if (pl.table === "listings") {
     if (pl.type === "INSERT") return r.status === "pending" ? "admin_listing_new" : null;
@@ -400,7 +447,15 @@ Deno.serve(async (req) => {
     }
   } else if (kind === "admin_claim") {
     const who = await emailOf(r.created_by);
-    if (who && !(await adminIds()).includes(String(r.created_by))) mail = adminClaimMail(r, who, await admins());
+    // przekazanie przez „Przekaż edycję” (prośba z „To moje studio”): admin już wie, mail idzie do studia
+    const { data: viaClaim } = await sb.from("studio_claims").select("id").eq("studio_id", r.id).eq("user_id", r.created_by).limit(1);
+    if (who && !viaClaim?.length && !(await adminIds()).includes(String(r.created_by))) mail = adminClaimMail(r, who, await admins());
+  } else if (kind === "admin_claim_request" || kind === "claim_decision") {
+    const { data: s } = await sb.from("studios").select("id,name,city,website_url").eq("id", r.studio_id).maybeSingle();
+    if (kind === "admin_claim_request") {
+      const { data: em } = await sb.from("studio_emails").select("email").eq("studio_id", r.studio_id).maybeSingle();
+      mail = adminClaimRequestMail(r, s ?? null, await admins(), em?.email ?? null);
+    } else mail = claimDecisionMail(r, s ?? null, r.email);
   } else if (kind === "admin_report") {
     const isStudio = !!r.studio_id;
     const { data: target } = await sb.from(isStudio ? "studios" : "makers").select("id,name,city").eq("id", isStudio ? r.studio_id : r.maker_id).maybeSingle();

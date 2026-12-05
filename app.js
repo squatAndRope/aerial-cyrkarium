@@ -190,6 +190,8 @@
     makersLoaded: false,
     mfilter: { prod: "all", q: "", custom: false, abroad: false },
     mineTab: null,      // zakładka w „Moich wpisach”
+    myClaims: new Set(), // studia, o których edycję ta osoba już poprosiła (prośba czeka)
+    claims: null,        // admin: otwarte prośby o przejęcie studia
   };
 
   const DEMO_MAKERS = [
@@ -237,6 +239,7 @@
         { id: "l9", category: "gear", kind: "sell", title: "Sprzedam koło 85 cm (przykład zgłoszenia)", description: "Stalowe, z taśmą, mało używane.", city: "Gdynia", nick: "Ola", price: "300 zł", status: "pending", created_by: "u4", created_at: ago(26), updated_at: ago(2), expires_at: inDays(60) }];
       state.makers = [...DEMO_MAKERS.map((x, i) => ({ ...x, created_at: ago(300 + i), updated_at: ago(300 + i) })),
         { id: "m9", name: "Szyjemy Stroje (przykład zgłoszenia)", city: "Kraków", products: ["costumes"], status: "pending", created_by: "u5", created_at: ago(50), updated_at: ago(50), instagram_url: "https://instagram.com/" }];
+      state.claims = [{ id: "c1", studio_id: "d3", email: "kontakt@example.com", message: "Jestem właścicielką studia, możecie to sprawdzić na naszym Instagramie.", created_at: ago(3) }];
       state.loaded = state.listingsLoaded = state.makersLoaded = true;
       return;
     }
@@ -255,6 +258,7 @@
     state.user = u;
     state.isAdmin = false;
     state.reports = null;
+    state.claims = null;
     if (u && state.sb) {
       const { data } = await state.sb.rpc("is_admin");
       state.isAdmin = data === true;
@@ -276,7 +280,71 @@
       const own = await state.sb.from("studio_emails").select("studio_id,email");
       (own.data || []).forEach((r) => { state.emails[r.studio_id] = r.email; });
     }
+    state.myClaims = new Set();
+    if (state.user) {
+      const cl = await state.sb.from("studio_claims").select("studio_id").eq("user_id", state.user.id).is("decided_at", null);
+      (cl.data || []).forEach((r) => state.myClaims.add(String(r.studio_id)));
+    }
   }
+
+  // prośby „To moje studio” (admin)
+  async function loadClaims() {
+    if (DEMO || !state.isAdmin) { state.claims = []; return; }
+    const { data, error } = await state.sb.from("studio_claims").select("*").is("decided_at", null).order("created_at", { ascending: false });
+    if (error) { console.warn("claims:", error.message); state.claims = []; return; }
+    state.claims = data || [];
+  }
+  const hostOf = (u) => (safeUrl(u) || "").replace(/^https?:\/\/(www\.)?/i, "").replace(/[\/?#].*$/, "").toLowerCase();
+  function claimRow(c) {
+    const s = state.studios.find((x) => String(x.id) === String(c.studio_id));
+    const dom = (c.email.split("@")[1] || "").toLowerCase();
+    const studioMail = s ? (state.emails[s.id] || "").toLowerCase() : "";
+    const site = s ? hostOf(s.website_url) : "";
+    const match = studioMail && studioMail === c.email ? t().claimMatchEmail
+      : site && dom && (site === dom || site.endsWith("." + dom)) ? t().claimMatchDomain : "";
+    return `<div class="mine-row">
+      <div class="mine-head"><strong>${esc(s ? s.name : "?")}</strong><span class="type-badge">${esc(t().typeStudio)}</span>${s ? `<span class="small">${esc(s.city)}</span>` : ""}</div>
+      ${stamp(c)}
+      <span class="small">${esc(t().claimFromAcc)} <a href="mailto:${esc(c.email)}">${esc(c.email)}</a></span>
+      <span class="small"><strong>${esc(match || t().claimNoMatch)}</strong></span>
+      ${c.message ? `<span class="small" style="white-space:pre-line">${esc(c.message)}</span>` : ""}
+      <div class="form-actions">${s ? `<a class="btn ghost" href="${esc(studioPath(s))}">${esc(t().show)}</a>` : ""}
+        <button type="button" class="btn ok" data-capprove="${esc(c.id)}">${esc(t().claimApprove)}</button>
+        <button type="button" class="btn bad" data-creject="${esc(c.id)}">${esc(t().claimReject)}</button></div>
+    </div>`;
+  }
+  function claimBox(s) {
+    if (!state.user) return `<div class="empty"><strong>${esc(t().claimReqTitle)}</strong><p class="small">${esc(t().claimReqLogin)} <a href="/account/">${esc(t().login)}</a></p></div>`;
+    if (state.myClaims.has(String(s.id))) return `<div class="empty"><strong>${esc(t().claimReqTitle)}</strong><p class="small">${esc(t().claimReqPending)}</p></div>`;
+    const instant = state.emailIds.has(String(s.id));
+    const form = `<form class="claim-form" data-sid="${esc(s.id)}" novalidate>
+        <p class="small" style="margin:0">${esc(t().claimReqText)}</p>
+        <div class="field"><textarea name="cmsg" maxlength="1000" rows="3" placeholder="${esc(t().claimReqPh)}" aria-label="${esc(t().claimReqPh)}"></textarea></div>
+        <div class="cmsg-out"></div>
+        <button type="submit" class="btn ghost">${esc(t().claimReqBtn)}</button>
+      </form>`;
+    return `<div class="empty" id="claim-box"><strong>${esc(t().claimReqTitle)}</strong>
+      ${instant ? `<p class="small">${esc(t().claimOwnText)}</p><button type="button" class="btn ghost" data-claim="${esc(s.id)}">${esc(t().claimOwnBtn)}</button>
+      <details class="report"><summary>${esc(t().claimOrRequest)}</summary>${form}</details>` : form}
+    </div>`;
+  }
+  document.addEventListener("submit", async (e) => {
+    const f = e.target.closest(".claim-form"); if (!f) return;
+    e.preventDefault();
+    const out = f.querySelector(".cmsg-out");
+    const say = (k, m) => { out.innerHTML = `<p class="msg ${k}" role="alert">${esc(m)}</p>`; };
+    const msg = f.cmsg.value.trim();
+    if (msg.length < 5) return say("bad", t().claimReqErrEmpty);
+    if (DEMO) return say("ok", t().claimReqSent + " (demo)");
+    const btn = f.querySelector('button[type="submit"]'); btn.disabled = true;
+    const { data, error } = await state.sb.rpc("request_studio_claim", { sid: f.dataset.sid, msg });
+    btn.disabled = false;
+    if (error || data !== "ok") { console.warn(error || data); return say("bad", t().claimReqErr[data] || t().errSave); }
+    state.myClaims.add(String(f.dataset.sid));
+    const box = f.closest("#claim-box") || f;
+    box.innerHTML = `<strong>${esc(t().claimReqTitle)}</strong><p class="msg ok" role="alert">${esc(t().claimReqSent)}</p>`;
+    countClick("przejecie/" + f.dataset.sid, "To moje studio");
+  });
 
   async function loadListings() {
     if (DEMO) return;
@@ -688,9 +756,7 @@
     const inCity = state.events.filter((e) => String(e.studio_id) !== String(s.id) && cityKey(e.city) === cityKey(s.city));
     const evs = (atStudio.length ? atStudio : inCity).slice(0, 5);
     const mine = state.user && String(s.created_by) === String(state.user.id);
-    const claim = s.status === "approved" && !mine && state.emailIds.has(String(s.id))
-      ? (state.user ? `<div class="empty" id="claim-box"><strong>${esc(t().claimOwnTitle)}</strong><p class="small">${esc(t().claimOwnText)}</p><button type="button" class="btn ghost" data-claim="${esc(s.id)}">${esc(t().claimOwnBtn)}</button></div>`
-        : `<p class="small">${esc(t().claimOwnLogin)} <a href="/account/">${esc(t().login)}</a></p>`) : "";
+    const claim = s.status === "approved" && !mine ? claimBox(s) : "";
     const levels = (s.levels || []).map((l) => t().levels[l]).filter(Boolean);
     box.innerHTML = `<div>
         <div class="profile-top">
@@ -707,7 +773,6 @@
         ${s.source_name && safeUrl(s.source_url) ? `<p class="small">${esc(t().sourceLabel)} <a href="${esc(s.source_url)}" target="_blank" rel="noopener">${esc(s.source_name)} ↗</a></p>` : ""}
         ${claim}
         ${s.status === "approved" ? reportForm("studio", s.id) : ""}
-        ${s.verified ? "" : `<div class="empty"><strong>${esc(t().claimTitle)}</strong><p class="small">${esc(t().claimText)} <span style="user-select:all">${esc(t().claimMail)}</span></p></div>`}
         ${state.isAdmin && s.status === "approved" ? `<div class="form-actions"><button type="button" class="btn ghost" data-verify="${esc(s.id)}">${esc(s.verified ? t().unmarkVerified : t().markVerified)}</button><a class="btn ghost" href="/studios/edit/${esc(s.id)}">${esc(t().edit)}</a>${s.source_name ? `<button type="button" class="btn ghost" data-unsource="${esc(s.id)}">${esc(t().removeSource)}</button>` : ""}<button type="button" class="btn bad" data-remove="${esc(s.id)}">${esc(t().removeFromMap)}</button></div>` : ""}
       </div>
       <div>
@@ -1275,6 +1340,7 @@
   function renderMine() {
     sweepPhotos();
     if (state.isAdmin && state.memories == null && !state.memoriesLoading) { state.memoriesLoading = true; loadMemories().then(() => { state.memoriesLoading = false; if (!$("view-moje").hidden) renderMine(); }); }
+    if (state.isAdmin && state.claims == null && !state.claimsLoading) { state.claimsLoading = true; loadClaims().then(() => { state.claimsLoading = false; if (!$("view-moje").hidden) renderMine(); }); }
     if (state.isAdmin && state.reports == null && !state.reportsLoading) { state.reportsLoading = true; loadReports().then(() => { state.reportsLoading = false; if (!$("view-moje").hidden) renderMine(); }); }
     const box = $("mine-box");
     box.innerHTML = "";
@@ -1299,7 +1365,7 @@
     ].sort((a, b) => newest(a.x, b.x));
 
     const tabs = [
-      ...(state.isAdmin ? [["review", t().tabReview, queue.length], ["reports", t().tabReports, (state.reports || []).length], ["published", t().tabPublished, published.length], ["memories", t().tabMemories, (state.memories || []).filter((m) => m.status === "pending").length]] : []),
+      ...(state.isAdmin ? [["review", t().tabReview, queue.length], ["claims", t().tabClaims, (state.claims || []).length], ["reports", t().tabReports, (state.reports || []).length], ["published", t().tabPublished, published.length], ["memories", t().tabMemories, (state.memories || []).filter((m) => m.status === "pending").length]] : []),
       ["listings", t().mineListings, mine.listings.length],
       ["studios", t().mineStudios, mine.studios.length],
       ["makers", t().mineMakers, mine.makers.length],
@@ -1309,6 +1375,7 @@
 
     let body = "";
     if (tab === "review") body = queue.length ? `<p class="small">${esc(t().reviewHint)}</p>` + queue.map((q) => q.html()).join("") : `<p class="muted">${esc(t().modEmpty)}</p>`;
+    else if (tab === "claims") body = state.claims == null ? `<p class="muted">…</p>` : state.claims.length ? `<p class="small">${esc(t().claimsHint)}</p>` + state.claims.map(claimRow).join("") : `<p class="muted">${esc(t().claimsEmpty)}</p>`;
     else if (tab === "reports") body = state.reports == null ? `<p class="muted">…</p>` : state.reports.length ? `<p class="small">${esc(t().reportsHint)}</p>` + state.reports.map(reportRow).join("") : `<p class="muted">${esc(t().reportsEmpty)}</p>`;
     else if (tab === "memories") body = state.memories == null ? `<p class="muted">…</p>` : `<p class="small">${esc(t().memHint)}</p>` + (state.memories.length ? state.memories.map(memoryRow).join("") : `<p class="muted">${esc(t().memEmpty)}</p>`);
     else if (tab === "published") body = published.length ? published.map((q) => `<div class="mine-row pub-row">
@@ -1322,7 +1389,7 @@
 
     box.innerHTML = `<div class="mine"><div class="lead"><h1>${esc(t().mineTitle)}</h1>
       <span class="form-actions"><a class="btn primary" href="/board/add/">${esc(t().addListing)}</a><a class="btn ghost" href="/studios/add/">${esc(t().addStudio)}</a><a class="btn ghost" href="/makers/add/">${esc(t().addMaker)}</a></span></div>
-      <nav class="tabs mine-tabs" role="tablist">${tabs.map(([k, label, n]) => `<button type="button" role="tab" data-mtab="${k}" aria-selected="${k === tab}">${esc(label)}${n ? ` <span class="count${k === "review" ? " hot" : ""}">${n}</span>` : ""}</button>`).join("")}</nav>
+      <nav class="tabs mine-tabs" role="tablist">${tabs.map(([k, label, n]) => `<button type="button" role="tab" data-mtab="${k}" aria-selected="${k === tab}">${esc(label)}${n ? ` <span class="count${k === "review" || k === "claims" ? " hot" : ""}">${n}</span>` : ""}</button>`).join("")}</nav>
       ${body}</div>`;
   }
 
@@ -1428,7 +1495,7 @@
     const b = e.target.closest("button");
     if (!b) return;
     const d = b.dataset;
-    if (DEMO && (d.approve || d.reject || d.remove || d.verify || d.unsource || d.rdone || d.rdel || d.lapprove || d.lreject || d.lclose || d.lremove || d.kapprove || d.kreject || d.kremove || d.kverify || d.mapprove || d.mhide || d.mdel)) { notice("demo: nic nie zostało zapisane", "warn"); return; }
+    if (DEMO && (d.approve || d.reject || d.remove || d.verify || d.unsource || d.rdone || d.rdel || d.lapprove || d.lreject || d.lclose || d.lremove || d.kapprove || d.kreject || d.kremove || d.kverify || d.mapprove || d.mhide || d.mdel || d.capprove || d.creject)) { notice("demo: nic nie zostało zapisane", "warn"); return; }
     if (d.lang) { lang = d.lang; store.set("ac-lang", lang); applyTexts(); renderAccount(); setPrivacyHref(); route(); }
     else if (d.gphoto) {
       $("g-main").src = photoUrl(d.gphoto); $("g-main-link").href = photoUrl(d.gphoto);
@@ -1469,6 +1536,16 @@
       } else ({ error } = await state.sb.from("memories").update({ status: d.mapprove ? "approved" : "rejected" }).eq("id", id));
       if (error) { notice(t().errSave, "bad"); console.warn(error); return; }
       await loadMemories(); renderMine();
+    }
+    else if (d.capprove || d.creject) {
+      if (b.dataset.armed !== "1") { b.dataset.armed = "1"; b.textContent = d.capprove ? t().claimApproveConfirm : t().claimRejectConfirm; return; }
+      b.disabled = true;
+      let error = null, data = "ok";
+      if (d.capprove) ({ data, error } = await state.sb.rpc("approve_studio_claim", { cid: d.capprove }));
+      else ({ error } = await state.sb.from("studio_claims").update({ decision: "rejected", decided_at: new Date().toISOString() }).eq("id", d.creject));
+      if (error || data !== "ok") { b.disabled = false; notice(t().errSave, "bad"); console.warn(error || data); return; }
+      await Promise.all([loadClaims(), loadStudios()]); renderMine();
+      notice(d.capprove ? t().claimApproved : t().claimRejected);
     }
     else if (d.rdone || d.rdel) {
       if (d.rdel && b.dataset.armed !== "1") { b.dataset.armed = "1"; b.textContent = t().removeConfirm; return; }
