@@ -456,7 +456,7 @@
   async function loadEvents() {
     if (DEMO || !state.sb) return;
     const { data, error } = await state.sb.from("events")
-      .select("id,title,type,date_start,date_end,city,venue,reg_url,studio_id")
+      .select("id,title,type,date_start,date_end,city,venue,reg_url,studio_id,cancelled_at")
       .eq("status", "approved").gte("date_end", todayISO())
       .order("date_start").limit(80);
     if (error) { console.warn("events:", error.message); return; }
@@ -793,7 +793,7 @@
   }
   function eventRow(e) {
     const url = safeUrl(e.reg_url) || CFG.eventsUrl;
-    return `<a class="ev" href="${esc(url)}" target="_blank" rel="noopener nofollow" data-gc="zapisy/${esc(e.id)}" data-gct="${esc(e.title)}">${dateBox(e.date_start)}<span class="ev-text"><strong>${esc(e.title)}</strong><span>${esc(e.city)}${e.venue ? " · " + esc(e.venue) : ""}</span></span></a>`;
+    return `<a class="ev" href="${esc(url)}" target="_blank" rel="noopener nofollow" data-gc="zapisy/${esc(e.id)}" data-gct="${esc(e.title)}">${dateBox(e.date_start)}<span class="ev-text"><strong${e.cancelled_at ? ' style="text-decoration:line-through"' : ""}>${esc(e.title)}</strong>${e.cancelled_at ? `<span class="badge bad">${esc(t().evCancelled)}</span>` : ""}<span>${esc(e.city)}${e.venue ? " · " + esc(e.venue) : ""}</span></span></a>`;
   }
   function renderHome() {
     const set = (id, n, ready) => { $(id).textContent = ready ? String(n) : "–"; };

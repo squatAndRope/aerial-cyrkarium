@@ -314,8 +314,19 @@
     return null;
   }
   // etykiety: [status] typ, dyscypliny, poziom, bezpłatne
+  // odwołane wydarzenie zostaje w kalendarzu: przekreślone, z plakietką i notką, bez przycisku „Zapisy”
+  const isCancelled = (e) => !!e.cancelled_at;
+  const cancelClass = (e) => (isCancelled(e) ? " is-cancelled" : "");
+  function cancelNote(e) {
+    if (!isCancelled(e)) return null;
+    const box = el("div", "cancel-note");
+    box.appendChild(el("strong", null, t().cancelledNote));
+    if (e.cancel_note) { box.appendChild(document.createTextNode(" ")); box.appendChild(el("span", null, e.cancel_note)); }
+    return box;
+  }
   function eventTags(e, withStatus) {
     const tags = el("div", "tags");
+    if (isCancelled(e)) tags.appendChild(el("span", "pill cancelled", t().cancelled));
     if (withStatus) tags.appendChild(el("span", "pill " + e.status, t().status[e.status]));
     if (t().types[e.type]) tags.appendChild(el("span", "tag type t-" + e.type, t().types[e.type]));
     discsOf(e).forEach((d) => { if (t().disciplines[d]) tags.appendChild(el("span", "tag", t().disciplines[d])); });
@@ -465,12 +476,13 @@
   // wiersz na liście admina i w „Moich wydarzeniach”; opis rozwija się w miejscu
   function eventRow(e, opts) {
     opts = opts || {};
-    const row = el("article", "ev");
+    const row = el("article", "ev" + cancelClass(e));
     row.appendChild(dateBlock(e));
     const body = el("div", "ev-body");
     body.appendChild(eventTags(e, opts.status));
     body.appendChild(el("h3", "ev-title", e.title || ""));
     body.appendChild(eventMeta(e));
+    const cn = cancelNote(e); if (cn) body.appendChild(cn);
     if (e.description) {
       const desc = el("p", "desc clamp", e.description);
       const more = btn("link more", t().more);
@@ -485,7 +497,7 @@
       body.appendChild(r);
     }
     const acts = el("div", "ev-actions");
-    const reg = !opts.hideRegister && registerLink(e);
+    const reg = !opts.hideRegister && !isCancelled(e) && registerLink(e);
     if (reg) acts.appendChild(reg);
     (opts.actions || []).forEach((x) => acts.appendChild(x));
     body.appendChild(acts);
@@ -607,16 +619,17 @@
 
   // kafelek w kalendarzu; dotknięcie w dowolnym miejscu otwiera okienko ze szczegółami
   function eventCard(e) {
-    const card = el("article", "ev-card clickable" + typeClass(e));
+    const card = el("article", "ev-card clickable" + typeClass(e) + cancelClass(e));
     const top = el("div", "card-top");
     top.appendChild(dateChip(e));
-    const cd = countdown(e);
+    const cd = isCancelled(e) ? { text: t().cancelled } : countdown(e);
     top.appendChild(el("span", "countdown" + (cd.soon ? " soon" : ""), cd.text));
     card.appendChild(top);
     card.appendChild(eventTags(e));
     card.appendChild(el("h3", "ev-title", e.title || ""));
     card.appendChild(whoLine(e, true));
     card.appendChild(eventMeta(e));
+    const cn = cancelNote(e); if (cn) card.appendChild(cn);
     if (e.description) {
       card.appendChild(el("p", "desc clamp", e.description));
       const more = btn("link more", t().more); more.hidden = true; // setupClamps pokaże, gdy opis się nie mieści
@@ -624,7 +637,7 @@
       more.addEventListener("click", () => openDetails(e, card));
       card.appendChild(more);
     }
-    const acts = registerActions(e); if (acts) card.appendChild(acts);
+    const acts = !isCancelled(e) && registerActions(e); if (acts) card.appendChild(acts);
     card.addEventListener("click", (ev) => {
       if (ev.target.closest("a, button")) return;           // „Zapisy” i „Więcej” działają po swojemu
       const sel = window.getSelection && window.getSelection();
@@ -650,7 +663,7 @@
       document.body.appendChild(detailsDlg);
     }
     const dlg = detailsDlg; dlg.textContent = "";
-    dlg.className = "details" + typeClass(e);
+    dlg.className = "details" + typeClass(e) + cancelClass(e);
     dlg.setAttribute("aria-labelledby", "details-title");
     const inner = el("div", "details-inner");
     const head = el("div", "card-top");
@@ -663,8 +676,9 @@
     const h = el("h2", "ev-title", e.title || ""); h.id = "details-title"; inner.appendChild(h);
     const who = whoLine(e); if (who) inner.appendChild(who);
     inner.appendChild(eventMeta(e));
+    const cn = cancelNote(e); if (cn) inner.appendChild(cn);
     if (e.description) inner.appendChild(el("p", "desc", e.description));
-    const acts = registerActions(e) || el("div", "card-actions");
+    const acts = (!isCancelled(e) && registerActions(e)) || el("div", "card-actions");
     acts.appendChild(shareButton(e));
     inner.appendChild(acts);
     dlg.appendChild(inner);
@@ -712,10 +726,11 @@
   }
   // mały wiersz: data i kategoria, tytuł, miejsce i cena; kliknięcie otwiera okienko ze szczegółami
   function eventMiniRow(e, place) {
-    const row = el("button", "pop-row" + typeClass(e)); row.type = "button";
+    const row = el("button", "pop-row" + typeClass(e) + cancelClass(e)); row.type = "button";
     const top = el("span", "pop-top");
     top.appendChild(el("span", "pop-date", dateRangeText(e)));
     if (t().types[e.type]) top.appendChild(el("span", "pop-type", t().types[e.type]));
+    if (isCancelled(e)) top.appendChild(el("span", "pop-type cancelled", t().cancelled));
     row.appendChild(top);
     row.appendChild(el("span", "pop-title", e.title || ""));
     const bits = [place, priceText(e) || (e.is_free ? t().free : null)].filter(Boolean);
@@ -1037,6 +1052,25 @@
     });
     return b;
   }
+  // „Odwołaj” (z opcjonalną notką) / „Przywróć”: autor albo admin, wydarzenie zostaje opublikowane
+  function cancelUI(e) {
+    const wrap = el("div", "reason"); wrap.hidden = true;
+    if (isCancelled(e)) {
+      const undo = confirmButton(t().uncancelBtn, t().uncancelConfirm, () => setCancelled(e, false));
+      return { open: undo, wrap };
+    }
+    const ta = el("textarea"); ta.rows = 2; ta.maxLength = 300; ta.placeholder = t().cancelNotePh;
+    const send = btn("bad", t().cancelConfirm, async () => { send.disabled = true; await setCancelled(e, true, ta.value); send.disabled = false; });
+    wrap.appendChild(ta); wrap.appendChild(send);
+    const open = btn("ghost", t().cancelBtn, () => { wrap.hidden = !wrap.hidden; if (!wrap.hidden) ta.focus(); });
+    return { open, wrap };
+  }
+  async function setCancelled(e, on, note) {
+    const { data, error } = await state.sb.rpc("set_event_cancelled", { eid: e.id, cancelled: on, note: (note || "").trim() || null });
+    if (error || data !== "ok") { console.error(error || data); notice("bad", t().errSave); return; }
+    await Promise.all([loadEvents(), loadMine(), state.isAdmin ? loadPending() : null]);
+    notice("ok", on ? t().cancelDone : t().uncancelDone);
+  }
   function renderMine() {
     const loginBox = $("mine-login"); loginBox.textContent = "";
     const list = $("mine-list"); list.textContent = "";
@@ -1056,7 +1090,8 @@
         await Promise.all([loadEvents(), loadMine()]);
         notice("ok", t().deleted);
       });
-      list.appendChild(eventRow(e, { status: true, hideRegister: true, actions: [edit, del] }));
+      const c = e.status === "approved" ? cancelUI(e) : null;
+      list.appendChild(eventRow(e, { status: true, hideRegister: true, actions: c ? [edit, c.open, del] : [edit, del], after: c && c.wrap }));
     });
     setupClamps(list);
   }
@@ -1145,7 +1180,9 @@
       items.slice().sort(newestFirst).forEach((e) => {
         const { open, wrap } = decisionUI(e, t().unpublish);
         const edit = btn("ghost", t().edit, () => startEdit(e));
-        const row = eventRow(e, { hideRegister: true, actions: [edit, open], after: wrap });
+        const c = cancelUI(e);
+        const after = el("div"); after.appendChild(wrap); after.appendChild(c.wrap);
+        const row = eventRow(e, { hideRegister: true, actions: [edit, c.open, open], after });
         row.querySelector(".ev-body").prepend(submittedStamp(e));
         pub.appendChild(row);
       });

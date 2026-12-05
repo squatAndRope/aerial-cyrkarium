@@ -226,6 +226,12 @@ img { max-width: 100%; }
 .pill.pending { background: var(--warn-soft); color: var(--warn); }
 .pill.approved { background: var(--ok-soft); color: var(--ok); }
 .pill.rejected { background: var(--bad-soft); color: var(--bad); }
+/* odwołane wydarzenie: przekreślony tytuł, przygaszone, z notką */
+.pill.cancelled { background: var(--bad-soft); color: var(--bad); text-transform: uppercase; letter-spacing: .04em; }
+.is-cancelled .ev-title, .pop-row.is-cancelled .pop-title { text-decoration: line-through; text-decoration-thickness: 2px; opacity: .7; }
+.ev-card.is-cancelled .countdown { color: var(--bad); font-weight: 700; }
+.pop-type.cancelled { color: var(--bad); font-weight: 700; }
+.cancel-note { font-size: 14px; background: var(--bad-soft); color: var(--ink); border-left: 3px solid var(--bad); padding: 8px 12px; border-radius: 6px; margin: 6px 0; }
 
 /* poziom jako słupki (ikona rysowana w app.js: levelIcon) */
 .lvl-ico { flex: none; display: block; }

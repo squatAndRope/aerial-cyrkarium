@@ -292,17 +292,21 @@ def when(a, b):
 
 studio_by_id = {s["id"]: s for s in studios}
 since = (datetime.date.today() - datetime.timedelta(days=7)).isoformat()
-events = [ev for ev in get("events", "id,title,type,date_start,date_end,city,venue,organizer,description,price_pln,is_free,reg_url,reg_deadline,created_at,studio_id,instructors", order="date_start")
+events = [ev for ev in get("events", "id,title,type,date_start,date_end,city,venue,organizer,description,price_pln,is_free,reg_url,reg_deadline,created_at,studio_id,instructors,cancelled_at,cancel_note", order="date_start")
           if (ev.get("date_end") or ev.get("date_start") or "") >= since]
 for ev in events:
     param = "-".join(x for x in [slugify(ev["title"] or "")[:50].rstrip("-"), ev["id"][:8]] if x)
     url = f"{SITE}/calendar/?e={param}"
+    cancelled = bool(ev.get("cancelled_at"))
     line2 = " · ".join(x for x in [when(ev["date_start"], ev.get("date_end")), ev.get("city"), TYPES.get(ev.get("type"), "")] if x)
-    desc = short(f"{line2}. {ev.get('description') or ''}", 200)
+    if cancelled:  # odwołane: zostaje strona z jasną informacją, Google dostaje EventCancelled
+        line2 = "ODWOŁANE · " + line2
+    note = (ev.get("cancel_note") or "") if cancelled else ""
+    desc = short(" ".join(x for x in [f"{line2}.", note, ev.get("description") or ""] if x), 200)
     img = f"{SITE}/p/og/events/{param}.jpg"
     ld = {"@context": "https://schema.org", "@type": "Event", "name": ev["title"], "url": url, "image": img,
           "startDate": ev["date_start"], "endDate": ev.get("date_end") or ev["date_start"],
-          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventCancelled" if cancelled else "https://schema.org/EventScheduled",
           "description": short(ev.get("description") or line2, 300),
           "location": {"@type": "Place", "name": ev.get("venue") or ev.get("city"),
                        "address": {"@type": "PostalAddress", "addressLocality": ev.get("city"), "addressCountry": "PL"}}}
@@ -316,7 +320,7 @@ for ev in events:
             ld["organizer"]["url"] = f"{SITE}/studios/{studio_slug(studios, host)}"
     # oferta tylko ze znaną ceną (Google ostrzega o braku ceny); dostępność tylko, gdy zapisy trwają
     price = 0 if ev.get("is_free") else ev.get("price_pln")
-    if ev.get("reg_url") and price is not None:
+    if ev.get("reg_url") and price is not None and not cancelled:
         ld["offers"] = {"@type": "Offer", "url": ev["reg_url"], "price": price, "priceCurrency": "PLN"}
         if ev.get("created_at"):
             ld["offers"]["validFrom"] = ev["created_at"][:10]
@@ -326,10 +330,11 @@ for ev in events:
     body = static_block([
         f"<h1>{esc(ev['title'])}</h1>",
         para(line2),
+        f"<p><strong>To wydarzenie zostało odwołane.</strong> {esc(ev.get('cancel_note') or '')}</p>" if cancelled else "",
         f"<p>Prowadzi: {esc(', '.join(people))}</p>" if people else "",
         para(ev.get("venue"), ev.get("organizer") and f"Organizator: {ev['organizer']}"),
         text_block(ev.get("description")),
-        f"<p>{a(ev.get('reg_url'), 'Zapisy i szczegóły')}</p>" if ev.get("reg_url") else "",
+        f"<p>{a(ev.get('reg_url'), 'Zapisy i szczegóły')}</p>" if ev.get("reg_url") and not cancelled else "",
         f"<p>{a('/calendar/', 'Kalendarz wydarzeń aerial')} · {a('/studios/', 'Mapa studiów aerial')}</p>",
     ])
     changed += write(OUT / "events" / f"{param}.html",
