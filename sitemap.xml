@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://aerial.cyrkarium.com/</loc><lastmod>2026-12-03</lastmod><priority>1.0</priority></url>
-  <url><loc>https://aerial.cyrkarium.com/calendar/</loc><lastmod>2026-12-03</lastmod><priority>0.9</priority></url>
-  <url><loc>https://aerial.cyrkarium.com/studios/</loc><lastmod>2026-12-03</lastmod><priority>0.9</priority></url>
-  <url><loc>https://aerial.cyrkarium.com/board/</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aerial.cyrkarium.com/</loc><lastmod>2026-12-05</lastmod><priority>1.0</priority></url>
+  <url><loc>https://aerial.cyrkarium.com/calendar/</loc><lastmod>2026-12-05</lastmod><priority>0.9</priority></url>
+  <url><loc>https://aerial.cyrkarium.com/studios/</loc><lastmod>2026-12-05</lastmod><priority>0.9</priority></url>
+  <url><loc>https://aerial.cyrkarium.com/board/</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://aerial.cyrkarium.com/makers/</loc><lastmod>2026-11-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://aerial.cyrkarium.com/polityka-prywatnosci.html</loc><lastmod>2026-11-09</lastmod><priority>0.2</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/wroclaw</loc><lastmod>2026-11-19</lastmod><priority>0.7</priority></url>
@@ -48,7 +48,7 @@
   <url><loc>https://aerial.cyrkarium.com/studios/piaseczno</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/poraj</loc><lastmod>2026-11-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/pruszcz-gdanski</loc><lastmod>2026-11-08</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aerial.cyrkarium.com/studios/pszczolki</loc><lastmod>2026-11-11</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aerial.cyrkarium.com/studios/pszczolki</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/pulawy</loc><lastmod>2026-11-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/pultusk</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/plonsk</loc><lastmod>2026-11-15</lastmod><priority>0.7</priority></url>
@@ -157,7 +157,7 @@
   <url><loc>https://aerial.cyrkarium.com/studios/sekcja-akrobatyki-powietrznej-wroclaw</loc><lastmod>2026-11-08</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/selene-pole-aerial-studio-jelcz-laskowice</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/skyenergy-swinoujscie</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
-  <url><loc>https://aerial.cyrkarium.com/studios/skypole-aerial-studio-pszczolki</loc><lastmod>2026-11-11</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aerial.cyrkarium.com/studios/skypole-aerial-studio-pszczolki</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/skypole-dance-studio-gdansk</loc><lastmod>2026-11-11</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/skypole-dance-studio-pruszcz-gdanski-pruszcz-gdanski</loc><lastmod>2026-11-08</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/slowianka-studio-pole-dance-zabkowice-slaskie</loc><lastmod>2026-11-14</lastmod><priority>0.6</priority></url>
@@ -201,9 +201,9 @@
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=swiateczne-warsztaty-aerial-w-heaven-5baef6d9</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=swiateczne-warsztaty-aerial-hoop-w-heaven-c8c9aecc</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=swiateczno-noworoczna-sesja-zdjeciowa-na-kole-782080a4</loc><lastmod>2026-11-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://aerial.cyrkarium.com/calendar/?e=mikolajkowa-sesja-zdjeciowa-na-kole-6b7484af</loc><lastmod>2026-11-26</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=mikolajkowa-sesja-zdjeciowa-w-lejdis-studio-95b96248</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=christmas-silks-z-wiktoria-8323f00f</loc><lastmod>2026-12-03</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aerial.cyrkarium.com/calendar/?e=swiateczne-warsztaty-w-skypole-aerial-studio-13d6c28b</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=new-year-aerial-meeting-f3016e3a</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=projekt-szarfa-0adbed03</loc><lastmod>2026-11-27</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=aerial-hoop-intensive-warsztaty-z-anna-fysz-85401ddb</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
@@ -216,6 +216,7 @@
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=aerial-chill-winter-pole-camp-szczyrk-2027-e94fbcea</loc><lastmod>2026-11-21</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=zima-w-powietrzu-polkolonie-aerial-dla-dzieci-turn-656701ec</loc><lastmod>2026-11-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aerial-silks-basic-503af2df</loc><lastmod>2026-11-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aerial-hoop-basic-inter-57a14046</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=warsztaty-aerial-hoop-z-sara-kreis-214424dd</loc><lastmod>2026-11-19</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=zima-w-powietrzu-polkolonie-aerial-dla-dzieci-turn-73fe3041</loc><lastmod>2026-11-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=ferie-zimowe-2027-w-akroline-studio-szarfy-i-kola-2dec3e7c</loc><lastmod>2026-11-27</lastmod><priority>0.6</priority></url>
@@ -230,9 +231,11 @@
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=iii-otwarte-mistrzostwa-pole-dance-aerial-hoop-o-p-cfa4385f</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=art-cup-2027-ogolnopolskie-zawody-w-akrobatyce-pow-0d980d8b</loc><lastmod>2026-11-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=aerialholic-rokietnica-2027-724ed7f9</loc><lastmod>2026-11-23</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aerial-silks-basic-inter-2599c3dc</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=vertical-play-rope-silks-1472ca96</loc><lastmod>2026-11-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=kurs-trenerski-pfa-19470126</loc><lastmod>2026-10-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=mfa-pniewy-0702c1f6</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aerial.cyrkarium.com/calendar/?e=szkolenie-aerial-yoga-restorative-24d9bb99</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=ii-edycja-miedzynarodowych-zawodow-aerial-silks-ho-91ce77c6</loc><lastmod>2026-10-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aerial-silks-basic-bd1b98f0</loc><lastmod>2026-11-14</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aerial-hoop-basic-350c85b2</loc><lastmod>2026-11-14</lastmod><priority>0.6</priority></url>
@@ -245,6 +248,7 @@
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=ptak-27-przeglad-tanca-akrobatycznego-w-powietrzu-935f71c8</loc><lastmod>2026-11-21</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=aerial-kids-camp-lato-2027-31ba93d4</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=akro-aerial-cheer-d1aab638</loc><lastmod>2026-10-18</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aerial.cyrkarium.com/calendar/?e=akrocamp-z-akro-fly-2027-oboz-letni-na-mazurach-44001e33</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=oboz-rekreacyjno-sportowy-fa6fdac3</loc><lastmod>2026-10-18</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=akademia-instruktora-pole-dance-kurs-podstawowy-20-f84af67d</loc><lastmod>2026-11-14</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/calendar/?e=x-artystyczny-turniej-aerialowy-pro-ca1c6083</loc><lastmod>2026-10-25</lastmod><priority>0.6</priority></url>
