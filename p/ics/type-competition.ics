@@ -1,0 +1,442 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Zawody
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:32612c80-c4c7-408b-a6c2-bcd547510599@aerial.cyrkarium.com
+DTSTAMP:20261018T081312Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261123
+SUMMARY:FLY CUP · IV Międzynarodowy Turniej Tańca\, Akrobatyki Powietrzn
+ ej i Pole Dance
+DESCRIPTION:Organizator: Stowarzyszenie Strefa Fly\n\nCztery dni startów\,
+  od czwartku do niedzieli. W części aerial: koło\, szarfy\, hamak i inn
+ e formy\, a także improwizacja na szarfach i kole.\n\nStarty solo\, w due
+ tach i grupach. Poziomy: Debiut\, Amator\, Semi-Pro\, Pro i Master (grupy 
+ w poziomie open). Kategorie wiekowe od dzieci do lat 8 po 30+.\n\nOpłata 
+ za start aerial: solo 360 zł\, duet 460 zł\, grupa 650 zł. Zapisy trwaj
+ ą do wyczerpania limitów\, a nieopłacone zgłoszenia znikają po 3 dnia
+ ch. Muzykę trzeba wgrać do 6.11.2026.\n\nUwaga: wysokość zawieszenia k
+ oła i hamaka podajesz w zgłoszeniu i na turnieju nie da się jej zmieni
+ ć.\n\nW tym samym czasie…\n\nZapisy: https://strefafly.pl/fly-cup-akrob
+ atyka-powietrzna/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e
+ =fly-cup-iv-miedzynarodowy-turniej-tanca-akrobatyki-32612c80
+URL:https://aerial.cyrkarium.com/calendar/?e=fly-cup-iv-miedzynarodowy-turn
+ iej-tanca-akrobatyki-32612c80
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hala Sportowo-Rehabilitacyjna\, ul. Konopnicka 4\, Drezdenko
+GEO:52.8395492;15.8306725
+END:VEVENT
+BEGIN:VEVENT
+UID:da511f1b-a627-4c2d-ad2f-1f29eb6a7683@aerial.cyrkarium.com
+DTSTAMP:20261018T081208Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261123
+SUMMARY:VIII Artystyczny Turniej Aerialowy PRO
+DESCRIPTION:Organizator: Klub Sportowy Projekt Gimnastyka\n\nÓsma edycja t
+ urnieju artystycznego w Projekcie Gimnastyka\, wersja dla bardziej zaawans
+ owanych: poziomy średniozaawansowany\, pro i stars.\n\nW programie turnie
+ ju: szarfy\, koło\, pasy\, hamak\, duety\, kategoria open (inne sztuki cy
+ rkowe\, np. stanie na rękach\, trapez\, taniec)\, improwizacja i mini spe
+ ktakl. Grupy wiekowe 7–9\, 10–13\, 14–17 i 18+. Czas występu do 4:3
+ 0\, a na poziomie pro do 5:30.\n\nZapisy przez Competit zamknęły się 30
+ .09.2026\, ale warto przyjść kibicować.\n\nZapisy: https://competit.pl/
+ w/5870/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=viii-arty
+ styczny-turniej-aerialowy-pro-da511f1b
+URL:https://aerial.cyrkarium.com/calendar/?e=viii-artystyczny-turniej-aeria
+ lowy-pro-da511f1b
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Projekt Gimnastyka\, ul. Siewna 15 (Vera Sport\, I piętro)\, Łó
+ dź
+GEO:51.7592;19.456
+END:VEVENT
+BEGIN:VEVENT
+UID:438abdba-7ae1-41a9-aa1c-7f438e47bb48@aerial.cyrkarium.com
+DTSTAMP:20261018T081208Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+SUMMARY:VIII Artystyczny Turniej Aerialowy BASIC
+DESCRIPTION:Organizator: Klub Sportowy Projekt Gimnastyka\n\nÓsma edycja t
+ urnieju artystycznego w Projekcie Gimnastyka\, wersja dla osób zaczynają
+ cych starty: poziomy debiut\, początkujący i początkujący plus.\n\nW p
+ rogramie turnieju: szarfy\, koło\, pasy\, hamak\, duety\, kategoria open 
+ (inne sztuki cyrkowe)\, improwizacja i mini spektakl. Grupy wiekowe 7–9\
+ , 10–13\, 14–17 i 18+. Czas występu do 4:00.\n\nZapisy przez Competit
+  zamknęły się 30.09.2026\, ale warto przyjść kibicować.\n\nZapisy: h
+ ttps://competit.pl/w/4830/\n\nSzczegóły: https://aerial.cyrkarium.com/ca
+ lendar/?e=viii-artystyczny-turniej-aerialowy-basic-438abdba
+URL:https://aerial.cyrkarium.com/calendar/?e=viii-artystyczny-turniej-aeria
+ lowy-basic-438abdba
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Projekt Gimnastyka\, ul. Siewna 15 (Vera Sport\, I piętro)\, Łó
+ dź
+GEO:51.7592;19.456
+END:VEVENT
+BEGIN:VEVENT
+UID:9c870ff2-42e3-4b9a-b0b0-94dcdc8daf48@aerial.cyrkarium.com
+DTSTAMP:20261018T091704Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261214
+SUMMARY:II Międzynarodowe Artystyczne Zawody Akrobatyki Powietrznej FLYVOL
+ UTION 2026
+DESCRIPTION:Organizator: Klub Sportowy Em Ka Fly\n\nFLYVOLUTION 2026 ✨ Mi
+ ędzynarodowe Artystyczne Zawody Akrobatyki Powietrznej\, które łączą 
+ pasję\, talent i emocje! 🪽💗 To nie tylko rywalizacja\, ale także s
+ zansa na zdobycie kwalifikacji do Pucharu Świata we Włoszech i reprezent
+ owanie swoich umiejętności na międzynarodowej scenie! 🌍🏆\n\nZapis
+ y: http://panel.emkafly.pl/login.php?fbclid=IwZnRzaAVBbZRwZG9mBGV4dG4DYWVt
+ AjExAHNydGMGYXBwX2lkDzQzNzYyNjMxNjk3Mzc4OAABHvpd84bbFtd1LSMp3gWAh95w6qDlAQ
+ 0IbPLzCI_lHoTkIsF0FMaQhfTF5pyq_aem_GMh8JyHN9HabQUVKRwpDLA\n\nSzczegóły: 
+ https://aerial.cyrkarium.com/calendar/?e=ii-miedzynarodowe-artystyczne-zaw
+ ody-akrobatyki-po-9c870ff2
+URL:https://aerial.cyrkarium.com/calendar/?e=ii-miedzynarodowe-artystyczne-
+ zawody-akrobatyki-po-9c870ff2
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hala Widowiskowo-Sportowa w Kleczewie  ul. Białobrodzka 33 (62-54
+ 0 Kleczew)\, Kleczew
+GEO:52.3707265;18.1779886
+END:VEVENT
+BEGIN:VEVENT
+UID:0a84bf60-0354-4fc6-9512-977d19ef3323@aerial.cyrkarium.com
+DTSTAMP:20261025T155855Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+SUMMARY:V Międzynarodowy Turniej Akrobatyki Powietrznej "Przestrzeń Lotu"
+DESCRIPTION:Organizator: Klub Sportowy "Przestrzeń Lotu"\n\nMiędzynarodow
+ y Turniej Akrobatyki Powietrznej "Przestrzeń Lotu"\n\n12.12.2026 - szarfy
+ \, duety na szarfach\n13.12.2026 - szarfy oraz występy na kole\n\nZapisy:
+  https://www.facebook.com/przestrzenlotu\n\nSzczegóły: https://aerial.cy
+ rkarium.com/calendar/?e=v-miedzynarodowy-turniej-akrobatyki-powietrznej-pr
+ -0a84bf60
+URL:https://aerial.cyrkarium.com/calendar/?e=v-miedzynarodowy-turniej-akrob
+ atyki-powietrznej-pr-0a84bf60
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hala Sportowa w Starachowicach\, Starachowice
+GEO:51.0384569;21.0820842
+END:VEVENT
+BEGIN:VEVENT
+UID:154469fc-46f3-44b5-b5c1-3b9fa71dab50@aerial.cyrkarium.com
+DTSTAMP:20261019T125900Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+SUMMARY:VIII Ogólnopolski Turniej Tańca w Powietrzu Strefy Wysokich Lotó
+ w
+DESCRIPTION:Organizator: Strefa Wysokich Lotów\n\nOgólnopolski Turniej Ta
+ ńca w Powietrzu Strefy Wysokich Lotów jest turniejem przeznaczonym dla w
+ szystkich aerialistów niezależnie od szkoły tańca lub federacji sporto
+ wej w której są zrzeszeni. Ideą imprezy jest integracja polskich środo
+ wisk akrobatyki powietrznej oraz zdrowa rywalizacja artystyczno- sportowa.
+ \n\nZapisy: https://competit.pl/zgloszenie/0499/\n\nSzczegóły: https://a
+ erial.cyrkarium.com/calendar/?e=viii-ogolnopolski-turniej-tanca-w-powietrz
+ u-strefy-154469fc
+URL:https://aerial.cyrkarium.com/calendar/?e=viii-ogolnopolski-turniej-tanc
+ a-w-powietrzu-strefy-154469fc
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hala Sportowa Politechniki Lubelskiej\, Lublin
+GEO:51.2181945;22.5546776
+END:VEVENT
+BEGIN:VEVENT
+UID:ff3a3d7c-2eb2-4ecc-a33f-b62fa7672262@aerial.cyrkarium.com
+DTSTAMP:20261018T081341Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Love to Fly vol. 5 · Ogólnopolski Turniej Tańca i Akrobatyki Pow
+ ietrznej
+DESCRIPTION:Organizator: Klub Sportowy Dance&Fitness House\n\nPiąta edycja
+  turnieju w Łapczycy koło Bochni.\n\nW poprzedniej edycji startowano na 
+ kole i szarfach na czterech poziomach (debiut\, amator\, amator plus\, pro
+ fesjonalista)\, a także w kategoriach open: hamak i inne formy aerial na 
+ własnym sprzęcie. Solo i duety\, od dzieci 6–9 lat po dorosłych.\n\nO
+ płata startowa: solo 280 zł do 10.12.2026\, później 300 zł\; duet 380
+  zł do 10.12.2026\, później 400 zł. Zapisy przez Competit\, liczba mie
+ jsc ograniczona.\n\nZapisy: https://competit.pl/w/4194/\n\nSzczegóły: ht
+ tps://aerial.cyrkarium.com/calendar/?e=love-to-fly-vol-5-ogolnopolski-turn
+ iej-tanca-i-akr-ff3a3d7c
+URL:https://aerial.cyrkarium.com/calendar/?e=love-to-fly-vol-5-ogolnopolski
+ -turniej-tanca-i-akr-ff3a3d7c
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hala sportowa w Łapczycy\, Łapczyca
+GEO:49.960957;20.3781439
+END:VEVENT
+BEGIN:VEVENT
+UID:9fc93a40-fd24-4336-ae65-8b9716314cc5@aerial.cyrkarium.com
+DTSTAMP:20261123T203438Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:STARCIE ANIOŁÓW · II Międzynarodowy Turniej Akrobatyki Powietrz
+ nej
+DESCRIPTION:Organizator: Flying Angels\n\nDruga edycja międzynarodowego tu
+ rnieju akrobatyki powietrznej organizowanego przez klub Flying Angels. Trz
+ y dni zawodów. Zapisy trwają od 23 października 2026. Kategorie i regul
+ amin w wydarzeniu na Facebooku.\n\nZapisy: https://www.facebook.com/events
+ /983071884841139/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e
+ =starcie-aniolow-ii-miedzynarodowy-turniej-akrobaty-9fc93a40
+URL:https://aerial.cyrkarium.com/calendar/?e=starcie-aniolow-ii-miedzynarod
+ owy-turniej-akrobaty-9fc93a40
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Szkoła Podstawowa nr 13\, ul. Szwoleżerów 2\, Gorzów Wielkopol
+ ski
+GEO:52.753457;15.2433233
+END:VEVENT
+BEGIN:VEVENT
+UID:fffc6068-57c3-418e-9faf-d7abeb0ce606@aerial.cyrkarium.com
+DTSTAMP:20261018T084023Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:Aerial Elite Championship Międzynarodowy Turniej Aerial Silk
+DESCRIPTION:Organizator: Aerial Elite Akademia Akrobatyki Powietrznej\n\nZa
+ pisy: https://www.facebook.com/share/1G8zJb638e/\n\nSzczegóły: https://a
+ erial.cyrkarium.com/calendar/?e=aerial-elite-championship-miedzynarodowy-t
+ urniej-a-fffc6068
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-elite-championship-mied
+ zynarodowy-turniej-a-fffc6068
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Kielce
+GEO:50.8719903;20.6310488
+END:VEVENT
+BEGIN:VEVENT
+UID:5a7f9df6-9137-464d-a8b8-d634d8130e8a@aerial.cyrkarium.com
+DTSTAMP:20261025T155207Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:I Otwarte Mistrzostwa PFA
+DESCRIPTION:Organizator: Polska Federacja Aerialu\n\nPierwsze otwarte mistr
+ zostwa Polskiej Federacji Aerialu. Zapisy wkrótce. Źródło: aerialpolsk
+ a.pl\n\nZapisy: https://aerialpolska.pl/Mistrzostwa\n\nSzczegóły: https:
+ //aerial.cyrkarium.com/calendar/?e=i-otwarte-mistrzostwa-pfa-5a7f9df6
+URL:https://aerial.cyrkarium.com/calendar/?e=i-otwarte-mistrzostwa-pfa-5a7f
+ 9df6
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Łódź
+GEO:51.7687323;19.4569911
+END:VEVENT
+BEGIN:VEVENT
+UID:cfa4385f-26c0-4476-8e35-08d3c60cef05@aerial.cyrkarium.com
+DTSTAMP:20261118T194859Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:III Otwarte Mistrzostwa pole dance / aerial hoop o Puchar SPACE
+DESCRIPTION:Organizator: Space.Gym&Aerial\n\nTrzecia edycja otwartych mistr
+ zostw pole dance i aerial hoop\, po rocznej przerwie.\n\n• Dwa dni zawod
+ ów\, z osobnymi kategoriami pole dance i aerial hoop.\n• Duża sala wid
+ owiskowa z pełnowymiarową kratą sceniczną\, profesjonalnymi rurkami m-
+ pole i kołami aerial\, oświetleniem i nagłośnieniem.\n• Każdego dni
+ a trzyosobowe jury.\n• Więcej kategorii\, także dla osób\, które dop
+ iero zaczynają występy na scenie.\n• Nagrody: puchary\, statuetki\, na
+ grody rzeczowe\, bony i dyplomy dla każdego uczestnika.\n• Szatnie i sa
+ la z rurkami i kołami do rozgrzewki\, fotograf\, wystawcy i catering na m
+ iejscu.\n\nWidownia: bilety…\n\nZapisy: https://www.facebook.com/events/
+ 1089732853836538/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e
+ =iii-otwarte-mistrzostwa-pole-dance-aerial-hoop-o-p-cfa4385f
+URL:https://aerial.cyrkarium.com/calendar/?e=iii-otwarte-mistrzostwa-pole-d
+ ance-aerial-hoop-o-p-cfa4385f
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:ul. Portowa 5\, Grudziądz
+GEO:53.4884384;18.7458507
+END:VEVENT
+BEGIN:VEVENT
+UID:0d980d8b-deff-411d-847e-48b2029b8eeb@aerial.cyrkarium.com
+DTSTAMP:20261123T203438Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:Art Cup 2027 · Ogólnopolskie Zawody w Akrobatyce Powietrznej
+DESCRIPTION:Organizator: Klub Sportowy Art\n\nOgólnopolskie zawody w akrob
+ atyce powietrznej w Strzelcach Krajeńskich\, organizowane przez Klub Spor
+ towy Art. Zgłoszenia od 30 listopada 2026. Kategorie\, miejsce i regulami
+ n w wydarzeniu na Facebooku.\n\nZapisy: https://www.facebook.com/events/18
+ 19321429078222/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=a
+ rt-cup-2027-ogolnopolskie-zawody-w-akrobatyce-pow-0d980d8b
+URL:https://aerial.cyrkarium.com/calendar/?e=art-cup-2027-ogolnopolskie-zaw
+ ody-w-akrobatyce-pow-0d980d8b
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Strzelce Krajeńskie
+GEO:52.8785785;15.5326861
+END:VEVENT
+BEGIN:VEVENT
+UID:724ed7f9-3479-4256-9bec-cce1e9a7901c@aerial.cyrkarium.com
+DTSTAMP:20261123T203438Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:AERIALHOLIC Rokietnica 2027
+DESCRIPTION:Organizator: Poledanceholic Rokietnica\n\nOgólnopolskie zawody
+  aerial w Rokietnicy pod Poznaniem\, od organizatorów Poledanceholic. Dwa
+  dni zawodów. Kategorie i zapisy w wydarzeniu na Facebooku.\n\nZapisy: ht
+ tps://www.facebook.com/events/1125356149836237/\n\nSzczegóły: https://ae
+ rial.cyrkarium.com/calendar/?e=aerialholic-rokietnica-2027-724ed7f9
+URL:https://aerial.cyrkarium.com/calendar/?e=aerialholic-rokietnica-2027-72
+ 4ed7f9
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Rokietnicki Ośrodek Sportu\, ul. Szamotulska 29\, Rokietnica
+GEO:52.5129953;16.7412196
+END:VEVENT
+BEGIN:VEVENT
+UID:91ce77c6-4aa8-46fb-abe8-bde81bd3a5b2@aerial.cyrkarium.com
+DTSTAMP:20261018T111458Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:II Edycja Międzynarodowych Zawodów Aerial Silks & Hoop - Look Up 
+ - Aerial Cup 2027
+DESCRIPTION:Organizator: Akademia Ruchu Synteza\n\nLOOK UP - Aerial Cup –
+  II Edycja Międzynarodowych Zawodów Aerial Silks & Hoop ✨\nWracamy z d
+ rugą edycją LOOK UP - Aerial Cup! 🩵\nPrzed nami dwa dni pełne pasji\
+ , sportowych emocji i wyjątkowych występów!\n\n🤸‍♀️ Kategorie:
+  Aerial Silks\, Aerial Hoop\, Aerial Hammock\n📅 17–18 kwietnia\n📍 
+ Hala Sportowa w Suszcu\, ul. Szkolna 130\n\nRegulamin zostanie opublikowan
+ y 30 października.\n\n📝 Zapisy ruszają 10 stycznia! O udziale decyduj
+ e kolejność zgłoszeń.\n\nWszystkie szczegóły\, regulamin i formularz
+ e zgłoszeniowe znajdziecie na naszej stronie internetowej\, w wydarzeniu 
+ na Facebook oraz na Instagramie.\nSzykujcie…\n\nZapisy: https://fb.me/e/
+ 6K70maYRp\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=ii-edyc
+ ja-miedzynarodowych-zawodow-aerial-silks-ho-91ce77c6
+URL:https://aerial.cyrkarium.com/calendar/?e=ii-edycja-miedzynarodowych-zaw
+ odow-aerial-silks-ho-91ce77c6
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hala Sportowa w Suszcu\, ul. Szkolna 130\, Suszec
+GEO:50.0380334;18.7883358
+END:VEVENT
+BEGIN:VEVENT
+UID:43823f2b-9be4-47ae-8fbe-1146c81d267d@aerial.cyrkarium.com
+DTSTAMP:20261129T171423Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:IX Artystyczny Turniej Aerialowy Pro
+DESCRIPTION:Organizator: Projekt Gimnastyka\n\nTurniej w kategorii PRO. Jed
+ en z pierwszych turniejów w nowym systemie punktacji PFA. Poziom startu u
+ stalany jest na podstawie karty występu: wybierasz ART albo SPORT i wpisu
+ jesz planowane figury. Punkty z trzech startów w sezonie decydują o kate
+ gorii na wrześniowych II Mistrzostwach PFA.\n\nMogą startować zawodnicy
+  zrzeszeni w PFA (miejsca gwarantowane) i niezrzeszeni (w miarę wolnych m
+ iejsc).\n\nZapisy wyłącznie przez panel.aerialpolska.pl. Regulamin i kom
+ unikat organizacyjny na stronie turnieju\, zasady oceniania na aerialpolsk
+ a.pl/dokumenty.\n\nZapisy: https://www.projektgimnastyka.pl/artystyczny-tu
+ rniej-aerialowy/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=
+ ix-artystyczny-turniej-aerialowy-pro-43823f2b
+URL:https://aerial.cyrkarium.com/calendar/?e=ix-artystyczny-turniej-aerialo
+ wy-pro-43823f2b
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Projekt Gimnastyka\, ul. Siewna 15 (Vera Sport\, I piętro)\, Łó
+ dź
+GEO:51.7592;19.456
+END:VEVENT
+BEGIN:VEVENT
+UID:b8ab8e00-04c0-47a0-b08a-605f31264bc6@aerial.cyrkarium.com
+DTSTAMP:20261018T084303Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270607
+SUMMARY:Aerial Elite Championship Międzynarodowy Turniej Aerial Hoop
+DESCRIPTION:Organizator: Aerial Elite Akademia Akrobatyki Powietrznej\n\nZa
+ pisy: https://www.facebook.com/share/1DUCKxoh6G/\n\nSzczegóły: https://a
+ erial.cyrkarium.com/calendar/?e=aerial-elite-championship-miedzynarodowy-t
+ urniej-a-b8ab8e00
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-elite-championship-mied
+ zynarodowy-turniej-a-b8ab8e00
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Centrum Kongresowe Targi Kielce\, Kielce
+GEO:50.8719903;20.6310488
+END:VEVENT
+BEGIN:VEVENT
+UID:509f4b10-caff-4605-aacc-1269a59787f5@aerial.cyrkarium.com
+DTSTAMP:20261129T171423Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:IX Artystyczny Turniej Aerialowy Basic
+DESCRIPTION:Organizator: Projekt Gimnastyka\n\nTurniej w kategorii BASIC. J
+ eden z pierwszych turniejów w nowym systemie punktacji PFA. Poziom startu
+  ustalany jest na podstawie karty występu: wybierasz ART albo SPORT i wpi
+ sujesz planowane figury. Punkty z trzech startów w sezonie decydują o ka
+ tegorii na wrześniowych II Mistrzostwach PFA.\n\nMogą startować zawodni
+ cy zrzeszeni w PFA (miejsca gwarantowane) i niezrzeszeni (w miarę wolnych
+  miejsc).\n\nZapisy wyłącznie przez panel.aerialpolska.pl. Regulamin i k
+ omunikat organizacyjny na stronie turnieju\, zasady oceniania na aerialpol
+ ska.pl/dokumenty.\n\nZapisy: https://www.projektgimnastyka.pl/artystyczny-
+ turniej-aerialowy/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?
+ e=ix-artystyczny-turniej-aerialowy-basic-509f4b10
+URL:https://aerial.cyrkarium.com/calendar/?e=ix-artystyczny-turniej-aerialo
+ wy-basic-509f4b10
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Projekt Gimnastyka\, ul. Siewna 15 (Vera Sport\, I piętro)\, Łó
+ dź
+GEO:51.7592;19.456
+END:VEVENT
+BEGIN:VEVENT
+UID:935f71c8-cfb9-4dfe-8b0d-cf445095f8c3@aerial.cyrkarium.com
+DTSTAMP:20261121T163106Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270621
+SUMMARY:PTAK'27 · Przegląd Tańca Akrobatycznego w Powietrzu
+DESCRIPTION:Organizator: PTAK Poznań · Polska Federacja Aerialu · KS Akr
+ o Fly\n\nSzósta edycja Przeglądu Tańca Akrobatycznego w Powietrzu w Poz
+ naniu: ostatnie kwalifikacje przed Mistrzostwami Polski PFA w sezonie 2026
+ /27\, z nowym systemem sędziowskim PFA.\n\nOprócz kwalifikacji jest Otwa
+ rta Scena dla pasjonatów akrobatyki powietrznej.\n\nRejestracja od 1 styc
+ znia 2027. Regulamin i system oceniania: aerialpolska.pl.\n\nZapisy: https
+ ://www.facebook.com/events/3113450335527785/\n\nSzczegóły: https://aeria
+ l.cyrkarium.com/calendar/?e=ptak-27-przeglad-tanca-akrobatycznego-w-powiet
+ rzu-935f71c8
+URL:https://aerial.cyrkarium.com/calendar/?e=ptak-27-przeglad-tanca-akrobat
+ ycznego-w-powietrzu-935f71c8
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Poznań
+GEO:52.4006632;16.9197326
+END:VEVENT
+BEGIN:VEVENT
+UID:ca1c6083-639b-4418-a55e-82bfc250967a@aerial.cyrkarium.com
+DTSTAMP:20261025T155216Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271122
+SUMMARY:X Artystyczny Turniej Aerialowy Pro
+DESCRIPTION:Organizator: Projekt Gimnastyka\n\nTurniej w kategorii Pro\, kw
+ alifikacje do II Mistrzostw PFA. Zapisy wkrótce. Źródło: aerialpolska.
+ pl\n\nZapisy: https://www.projektgimnastyka.pl/artystyczny-turniej-aerialo
+ wy/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=x-artystyczny
+ -turniej-aerialowy-pro-ca1c6083
+URL:https://aerial.cyrkarium.com/calendar/?e=x-artystyczny-turniej-aerialow
+ y-pro-ca1c6083
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Łódź
+GEO:51.7687323;19.4569911
+END:VEVENT
+BEGIN:VEVENT
+UID:0d119358-a242-472c-8a15-fba6521a33c1@aerial.cyrkarium.com
+DTSTAMP:20261025T155217Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271213
+SUMMARY:X Artystyczny Turniej Aerialowy Basic
+DESCRIPTION:Organizator: Projekt Gimnastyka\n\nTurniej w kategorii Basic\, 
+ kwalifikacje do II Mistrzostw PFA. Zapisy wkrótce. Źródło: aerialpolsk
+ a.pl\n\nZapisy: https://www.projektgimnastyka.pl/artystyczny-turniej-aeria
+ lowy/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=x-artystycz
+ ny-turniej-aerialowy-basic-0d119358
+URL:https://aerial.cyrkarium.com/calendar/?e=x-artystyczny-turniej-aerialow
+ y-basic-0d119358
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Łódź
+GEO:51.7687323;19.4569911
+END:VEVENT
+END:VCALENDAR

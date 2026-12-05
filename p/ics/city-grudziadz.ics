@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Grudziądz
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:782080a4-a836-4ceb-b240-3c646232692e@aerial.cyrkarium.com
+DTSTAMP:20261123T194708Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Świąteczno-noworoczna sesja zdjęciowa na kole
+DESCRIPTION:Organizator: Space.Gym&Aerial\n\nZłota sesja zdjęciowa w świ
+ ąteczno-noworocznym klimacie na kole (aerial hoop). Start o 9:00.\n\nCena
+ : 90 zł za 3 ujęcia. Tego dnia studio robi też sesję na rurze. Zapisy 
+ przez Instagram studia.\n\nZapisy: https://www.instagram.com/space_gym_aer
+ ial/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=swiateczno-n
+ oworoczna-sesja-zdjeciowa-na-kole-782080a4
+URL:https://aerial.cyrkarium.com/calendar/?e=swiateczno-noworoczna-sesja-zd
+ jeciowa-na-kole-782080a4
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Space.Gym&Aerial\, ul. Portowa 5\, Grudziądz
+GEO:53.4884384;18.7458507
+END:VEVENT
+BEGIN:VEVENT
+UID:cfa4385f-26c0-4476-8e35-08d3c60cef05@aerial.cyrkarium.com
+DTSTAMP:20261118T194859Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:III Otwarte Mistrzostwa pole dance / aerial hoop o Puchar SPACE
+DESCRIPTION:Organizator: Space.Gym&Aerial\n\nTrzecia edycja otwartych mistr
+ zostw pole dance i aerial hoop\, po rocznej przerwie.\n\n• Dwa dni zawod
+ ów\, z osobnymi kategoriami pole dance i aerial hoop.\n• Duża sala wid
+ owiskowa z pełnowymiarową kratą sceniczną\, profesjonalnymi rurkami m-
+ pole i kołami aerial\, oświetleniem i nagłośnieniem.\n• Każdego dni
+ a trzyosobowe jury.\n• Więcej kategorii\, także dla osób\, które dop
+ iero zaczynają występy na scenie.\n• Nagrody: puchary\, statuetki\, na
+ grody rzeczowe\, bony i dyplomy dla każdego uczestnika.\n• Szatnie i sa
+ la z rurkami i kołami do rozgrzewki\, fotograf\, wystawcy i catering na m
+ iejscu.\n\nWidownia: bilety…\n\nZapisy: https://www.facebook.com/events/
+ 1089732853836538/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e
+ =iii-otwarte-mistrzostwa-pole-dance-aerial-hoop-o-p-cfa4385f
+URL:https://aerial.cyrkarium.com/calendar/?e=iii-otwarte-mistrzostwa-pole-d
+ ance-aerial-hoop-o-p-cfa4385f
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:ul. Portowa 5\, Grudziądz
+GEO:53.4884384;18.7458507
+END:VEVENT
+END:VCALENDAR

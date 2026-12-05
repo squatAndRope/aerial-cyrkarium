@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Lublin
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:154469fc-46f3-44b5-b5c1-3b9fa71dab50@aerial.cyrkarium.com
+DTSTAMP:20261019T125900Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+SUMMARY:VIII Ogólnopolski Turniej Tańca w Powietrzu Strefy Wysokich Lotó
+ w
+DESCRIPTION:Organizator: Strefa Wysokich Lotów\n\nOgólnopolski Turniej Ta
+ ńca w Powietrzu Strefy Wysokich Lotów jest turniejem przeznaczonym dla w
+ szystkich aerialistów niezależnie od szkoły tańca lub federacji sporto
+ wej w której są zrzeszeni. Ideą imprezy jest integracja polskich środo
+ wisk akrobatyki powietrznej oraz zdrowa rywalizacja artystyczno- sportowa.
+ \n\nZapisy: https://competit.pl/zgloszenie/0499/\n\nSzczegóły: https://a
+ erial.cyrkarium.com/calendar/?e=viii-ogolnopolski-turniej-tanca-w-powietrz
+ u-strefy-154469fc
+URL:https://aerial.cyrkarium.com/calendar/?e=viii-ogolnopolski-turniej-tanc
+ a-w-powietrzu-strefy-154469fc
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hala Sportowa Politechniki Lubelskiej\, Lublin
+GEO:51.2181945;22.5546776
+END:VEVENT
+END:VCALENDAR

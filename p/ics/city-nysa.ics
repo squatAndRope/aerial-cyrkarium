@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Nysa
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:214424dd-392e-4976-aa20-d99917f80f8f@aerial.cyrkarium.com
+DTSTAMP:20261119T101227Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Warsztaty Aerial Hoop z Sarą Kreis
+DESCRIPTION:Prowadzi: Sara Kreis\n\nOrganizator: Butterfly Pole Dance And A
+ erial Nysa\n\nWarsztaty z koła z Sarą Kreis: 11 lat doświadczenia w akr
+ obatyce powietrznej\, wielokrotna medalistka mistrzostw Polski i świata w
+  Aerial Hoop\, finalistka Mam Talent (2022\, 2025).\n\nTrzy bloki\, każdy
+  po 6 miejsc (1 osoba na koło):\n• 12:00–13:15 Dropy i dynamika (pocz
+ ątkujący / średniozaawansowany): jak poprawić dynamikę i proste\, efe
+ ktowne dropy na przełamanie się przed spadaniem w przód i w tył.\n• 
+ 13:30–14:45 Zeskoki z koła i salta (open\, głównie dla zaczynających
+  z zeskokami): bezpieczne przygotowanie i rozgrzewka\, klasyczne zeskoki: 
+ salto spod kolan\, z bioder w przód\, z V\, z pleców.\n•…\n\nZapisy:
+  https://fb.me/e/f4jCqgrdJ\n\nSzczegóły: https://aerial.cyrkarium.com/ca
+ lendar/?e=warsztaty-aerial-hoop-z-sara-kreis-214424dd
+URL:https://aerial.cyrkarium.com/calendar/?e=warsztaty-aerial-hoop-z-sara-k
+ reis-214424dd
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:ul. Wyspiańskiego 3/4\, Nysa
+GEO:50.4738029;17.3324733
+END:VEVENT
+END:VCALENDAR

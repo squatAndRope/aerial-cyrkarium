@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Świdnica
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:ee5c82bf-458a-4061-ba06-f676c50ff7f8@aerial.cyrkarium.com
+DTSTAMP:20261109T210436Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270621
+SUMMARY:Akademia Instruktora Aerial Silks – kurs bazowy 2027
+DESCRIPTION:Organizator: CaliBase\n\nKurs instruktorski z szarf zakończony
+  egzaminem i certyfikatem. Trzy zjazdy: 22–23.05\, 5–6.06 i 19–20.06
+ .2027. Wymagany co najmniej rok regularnych treningów. Cena rośnie po 28
+ .02 i 30.04.2027. Źródło: calibase.pl\n\nZapisy: https://calibase.pl/pr
+ odukt/akademia-instruktora-aerial-silks-kurs-bazowy/\n\nSzczegóły: https
+ ://aerial.cyrkarium.com/calendar/?e=akademia-instruktora-aerial-silks-kurs
+ -bazowy-2027-ee5c82bf
+URL:https://aerial.cyrkarium.com/calendar/?e=akademia-instruktora-aerial-si
+ lks-kurs-bazowy-2027-ee5c82bf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Studio Double Power\, ul. Pafalu 6/2\, Świdnica
+GEO:50.8424835;16.4870549
+END:VEVENT
+BEGIN:VEVENT
+UID:f84af67d-9558-4b23-b40f-b776399d3215@aerial.cyrkarium.com
+DTSTAMP:20261114T193514Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270830
+SUMMARY:Akademia Instruktora Pole Dance – kurs podstawowy 2027
+DESCRIPTION:Organizator: CaliBase\n\nKurs instruktorski pole dance w trzech
+  weekendowych zjazdach\, zakończony egzaminem i certyfikatem. Zjazdy: 28
+ –29.08\, 11–12.09 i 25–26.09.2027. Najniższa cena (first minute) ob
+ owiązuje do 31.01.2027\, potem rośnie do 3499 zł (do 30.04.2027) i 3799
+  zł. Źródło: calibase.pl\n\nZapisy: https://calibase.pl/produkt/akadem
+ ia-instruktora-pole-dance/\n\nSzczegóły: https://aerial.cyrkarium.com/ca
+ lendar/?e=akademia-instruktora-pole-dance-kurs-podstawowy-20-f84af67d
+URL:https://aerial.cyrkarium.com/calendar/?e=akademia-instruktora-pole-danc
+ e-kurs-podstawowy-20-f84af67d
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Studio Double Power\, ul. Pafalu 6/2\, Świdnica
+GEO:50.8424835;16.4870549
+END:VEVENT
+END:VCALENDAR

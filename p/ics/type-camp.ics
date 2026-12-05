@@ -1,0 +1,204 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Obozy i intensywy
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:e94fbcea-91f2-4ea1-a790-f247bd535c02@aerial.cyrkarium.com
+DTSTAMP:20261121T163015Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Aerial & Chill · Winter Pole Camp Szczyrk 2027
+DESCRIPTION:Organizator: Aerial & Chill\n\nZimowy obóz w górach: pole dan
+ ce\, exotic\, aerial hoop\, aerial silks\, stretching i salsa\, a do tego 
+ snowboard\, narty\, sauna i odpoczynek. Limitowana edycja 2027\, zapisy ot
+ warte. Szczegóły\, cena i miejsce w wydarzeniu na Facebooku.\n\nZapisy: 
+ https://www.facebook.com/events/1392739012660074/\n\nSzczegóły: https://
+ aerial.cyrkarium.com/calendar/?e=aerial-chill-winter-pole-camp-szczyrk-202
+ 7-e94fbcea
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-chill-winter-pole-camp-
+ szczyrk-2027-e94fbcea
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Szczyrk
+GEO:49.7165976;19.0254613
+END:VEVENT
+BEGIN:VEVENT
+UID:656701ec-0e8a-4b5e-b6b4-60f17be1976b@aerial.cyrkarium.com
+DTSTAMP:20261123T194708Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:Zima w Powietrzu · półkolonie aerial dla dzieci\, turnus I
+DESCRIPTION:Organizator: Gimnastyka Powietrzna\n\nZimowe półkolonie dla d
+ zieci i młodzieży w wieku 7–13 lat\, codziennie 9:00–17:00: nauka ta
+ ńca na szarfach i kole\, warsztaty cyrkowe\, wyjścia na kręgle i do kin
+ a\, a na koniec turnusu pokaz umiejętności.\n\nMiejsca: FLY SCHOOL (ul. 
+ Zawiszy 14)\, ul. Sokołowska 9 lok. 7 oraz Łomianki (ul. Warszawska 10).
+ \n\nCena 1050 zł za turnus: wyżywienie w ciągu dnia\, wszystkie zajęci
+ a\, atrakcje i ubezpieczenie. Rabaty dla rodzeństwa i osób\, które już
+  były na półkoloniach. Zapisy mailowo\, szczegóły na stronie organiza
+ tora.\n\nZapisy: https://gimnastykapowietrzna.pl/zima-w-powietrzu-2027/\n\
+ nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=zima-w-powietrzu-po
+ lkolonie-aerial-dla-dzieci-turn-656701ec
+URL:https://aerial.cyrkarium.com/calendar/?e=zima-w-powietrzu-polkolonie-ae
+ rial-dla-dzieci-turn-656701ec
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:FLY SCHOOL\, ul. Zawiszy 14 (też ul. Sokołowska 9 i Łomianki)\,
+  Warszawa
+GEO:52.2439833;20.9628238
+END:VEVENT
+BEGIN:VEVENT
+UID:73fe3041-6dd5-4253-ab94-6bb126a5f177@aerial.cyrkarium.com
+DTSTAMP:20261123T194708Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270213
+SUMMARY:Zima w Powietrzu · półkolonie aerial dla dzieci\, turnus II
+DESCRIPTION:Organizator: Gimnastyka Powietrzna\n\nZimowe półkolonie dla d
+ zieci i młodzieży w wieku 7–13 lat\, codziennie 9:00–17:00: nauka ta
+ ńca na szarfach i kole\, warsztaty cyrkowe\, wyjścia na kręgle i do kin
+ a\, a na koniec turnusu pokaz umiejętności.\n\nMiejsca: FLY SCHOOL (ul. 
+ Zawiszy 14) oraz ul. Sokołowska 9 lok. 7.\n\nCena 1050 zł za turnus: wy
+ żywienie w ciągu dnia\, wszystkie zajęcia\, atrakcje i ubezpieczenie. R
+ abaty dla rodzeństwa i osób\, które już były na półkoloniach. Zapis
+ y mailowo\, szczegóły na stronie organizatora.\n\nZapisy: https://gimnas
+ tykapowietrzna.pl/zima-w-powietrzu-2027/\n\nSzczegóły: https://aerial.cy
+ rkarium.com/calendar/?e=zima-w-powietrzu-polkolonie-aerial-dla-dzieci-turn
+ -73fe3041
+URL:https://aerial.cyrkarium.com/calendar/?e=zima-w-powietrzu-polkolonie-ae
+ rial-dla-dzieci-turn-73fe3041
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:FLY SCHOOL\, ul. Zawiszy 14 (też ul. Sokołowska 9)\, Warszawa
+GEO:52.2439833;20.9628238
+END:VEVENT
+BEGIN:VEVENT
+UID:2dec3e7c-56d8-4243-b48a-2e13049071fb@aerial.cyrkarium.com
+DTSTAMP:20261127T153235Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270213
+SUMMARY:Ferie zimowe 2027 w AKROline Studio · szarfy i koła dla dzieci
+DESCRIPTION:Organizator: AKROline Studio\n\nZimowe półkolonie dla dzieci 
+ i młodzieży w wieku 8–16 lat: 45 godzin opieki\, w tym ponad 10 godzin
+  zajęć w powietrzu na szarfach i kołach. Do tego taniec\, muzyka oraz n
+ inja i parkour w KolekTYw ninja na terenie stoczni.\n\nZapisy mailowo lub 
+ telefonicznie\, dane kontaktowe w poście na Instagramie studia.\n\nZapisy
+ : https://www.instagram.com/akro_line_studio/\n\nSzczegóły: https://aeri
+ al.cyrkarium.com/calendar/?e=ferie-zimowe-2027-w-akroline-studio-szarfy-i-
+ kola-2dec3e7c
+URL:https://aerial.cyrkarium.com/calendar/?e=ferie-zimowe-2027-w-akroline-s
+ tudio-szarfy-i-kola-2dec3e7c
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:AKROline Studio · KolekTYw\, ul. Malarzy 86B (stocznia)\, Gdańsk
+GEO:54.3644556;18.6443724
+END:VEVENT
+BEGIN:VEVENT
+UID:232574b0-82a9-489f-985a-f7c445dc19cb@aerial.cyrkarium.com
+DTSTAMP:20261119T101227Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270607
+SUMMARY:Aerial Camp - Create Your Own Act
+DESCRIPTION:Prowadzi: Alina Sultanova\n\nOrganizator: Fundacja Cyrkarium\n\
+ nCzterodniowy obóz na Mazurach z Aliną Sultanovą\, poświęcony tworzen
+ iu własnego numeru cyrkowego (ok. 20 godzin zajęć\, pełne wyżywienie\
+ , przyjazd 2 czerwca). Maksymalnie 20 osób. Obecnie działa przedrejestra
+ cja\, ceny i zapisy od stycznia 2027. Źródło: pretix.eu\n\nZapisy: http
+ s://pretix.eu/cyrkarium/aerial-camp/\n\nSzczegóły: https://aerial.cyrkar
+ ium.com/calendar/?e=aerial-camp-create-your-own-act-232574b0
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-camp-create-your-own-ac
+ t-232574b0
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Mazurskie Chaty\, ul. Zwycięstwa 61\, Piecki
+GEO:53.7491786;21.3412199
+END:VEVENT
+BEGIN:VEVENT
+UID:31ba93d4-5991-47bb-bc3d-d4e4c4e6a489@aerial.cyrkarium.com
+DTSTAMP:20261109T210433Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270704
+SUMMARY:Aerial Kids Camp – Lato 2027
+DESCRIPTION:Organizator: Gimnastyka Powietrzna\n\nLetnie zgrupowanie sporto
+ wo-akrobatyczne dla dzieci i młodzieży w wieku 7–18 lat: szarfy\, koł
+ o i akrobatyka. Organizator z Warszawy\, opcjonalny dojazd autokarem. Źr
+ ódło: gimnastykapowietrzna.pl\n\nZapisy: https://gimnastykapowietrzna.pl
+ /aerial-kids-camp-lato-2026/\n\nSzczegóły: https://aerial.cyrkarium.com/
+ calendar/?e=aerial-kids-camp-lato-2027-31ba93d4
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-kids-camp-lato-2027-31b
+ a93d4
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hotel Star-Dadaj Resort & SPA\, Dadaj
+GEO:53.85;20.85
+END:VEVENT
+BEGIN:VEVENT
+UID:d1aab638-533b-48f4-9459-253395ea9d9b@aerial.cyrkarium.com
+DTSTAMP:20261018T081208Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270802
+SUMMARY:Akro & Aerial & Cheer
+DESCRIPTION:Organizator: Klub Sportowy Akademia Gimnastyki\n\nZapraszamy na
+  obóz akrobatyczno-rekreacyjny\, podczas którego łączymy treningi z pr
+ awdziwymi wakacjami. Będzie czas na rozwijanie sportowych umiejętności\
+ , ale również na basen\, aktywności na świeżym powietrzu\, zabawy\, i
+ ntegrację i wspólny odpoczynek.\n\nHotel Star-Dadaj posiada rozbudowaną
+  infrastrukturę sportową\, w tym halę sportową o powierzchni ok. 800 m
+ ²\, kryty basen 25-metrowy\, własną plażę nad jeziorem\, boiska\, kor
+ ty tenisowe\, rozległe tereny zielone oraz bazę sprzętu wodnego. To obi
+ ekt od lat przygotowany do organizacji obozów sportowych dla dzieci i mł
+ odzieży.\n\n\nAKROBATYKA POWIETRZNA –…\n\nZapisy: https://ksakademiag
+ imnastyki.pl/obozy\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?
+ e=akro-aerial-cheer-d1aab638
+URL:https://aerial.cyrkarium.com/calendar/?e=akro-aerial-cheer-d1aab638
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hotel Star-Dadaj Resort & SPA\, Dadaj
+GEO:53.8547;20.8534
+END:VEVENT
+BEGIN:VEVENT
+UID:44001e33-d438-4d94-b15e-36322c69443c@aerial.cyrkarium.com
+DTSTAMP:20261205T084011Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270806
+SUMMARY:AkroCamp z Akro Fly 2027 · obóz letni na Mazurach
+DESCRIPTION:Organizator: Klub Sportowy AKRO FLY\n\nLetni obóz sportowo-art
+ ystyczny na Mazurach dla dzieci i młodzieży w wieku 8–17 lat\, z nocle
+ giem w ośrodku Sport Promotion w Pieckach. W programie szarfy\, koło\, h
+ amak i pasy aerial\, a do tego akrobatyka\, stretching\, choreografia\, st
+ anie na rękach i warsztaty ze strojów i scenografii. Zapraszani są zar
+ ówno początkujący\, jak i osoby już trenujące.\n\nWyjazd i powrót au
+ tokarem z Poznania. Cena zależy od terminu zgłoszenia: 3200 zł do 20.12
+ .2026\, potem 3300 zł\, 3400 zł i 3500 zł. Zapisy przez formularz na st
+ ronie klubu.\n\nZapisy: https://akrofly.pl/akrolato/\n\nSzczegóły: https
+ ://aerial.cyrkarium.com/calendar/?e=akrocamp-z-akro-fly-2027-oboz-letni-na
+ -mazurach-44001e33
+URL:https://aerial.cyrkarium.com/calendar/?e=akrocamp-z-akro-fly-2027-oboz-
+ letni-na-mazurach-44001e33
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Ośrodek Sport Promotion\, Piecki (okolice Mrągowa)\, Piecki
+GEO:53.7491786;21.3412199
+END:VEVENT
+BEGIN:VEVENT
+UID:fa6fdac3-9a85-48fd-9a25-20741b4e5b33@aerial.cyrkarium.com
+DTSTAMP:20261018T084941Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270829
+SUMMARY:Obóz rekreacyjno-sportowy
+DESCRIPTION:Organizator: Aerial Elite Akademia Akrobatyki Powietrznej\n\nZa
+ pisy: https://www.facebook.com/share/1JLH55fKZd/\n\nSzczegóły: https://a
+ erial.cyrkarium.com/calendar/?e=oboz-rekreacyjno-sportowy-fa6fdac3
+URL:https://aerial.cyrkarium.com/calendar/?e=oboz-rekreacyjno-sportowy-fa6f
+ dac3
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Piecki
+GEO:53.7491786;21.3412199
+END:VEVENT
+END:VCALENDAR

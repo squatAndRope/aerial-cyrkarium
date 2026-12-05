@@ -1,0 +1,346 @@
+[
+ {
+  "key": "all",
+  "group": "all",
+  "value": "",
+  "label": "Wszystkie wydarzenia",
+  "count": 65,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/all.ics"
+ },
+ {
+  "key": "type-competition",
+  "group": "type",
+  "value": "competition",
+  "label": "Zawody",
+  "count": 18,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/type-competition.ics"
+ },
+ {
+  "key": "type-workshop",
+  "group": "type",
+  "value": "workshop",
+  "label": "Warsztaty",
+  "count": 16,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/type-workshop.ics"
+ },
+ {
+  "key": "type-course",
+  "group": "type",
+  "value": "course",
+  "label": "Kursy i szkolenia",
+  "count": 17,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/type-course.ics"
+ },
+ {
+  "key": "type-festival",
+  "group": "type",
+  "value": "festival",
+  "label": "Festiwale",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/type-festival.ics"
+ },
+ {
+  "key": "type-camp",
+  "group": "type",
+  "value": "camp",
+  "label": "Obozy i intensywy",
+  "count": 9,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/type-camp.ics"
+ },
+ {
+  "key": "type-meetup",
+  "group": "type",
+  "value": "meetup",
+  "label": "Zjazdy i jamy",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/type-meetup.ics"
+ },
+ {
+  "key": "type-show",
+  "group": "type",
+  "value": "show",
+  "label": "Pokazy",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/type-show.ics"
+ },
+ {
+  "key": "type-photoshoot",
+  "group": "type",
+  "value": "photoshoot",
+  "label": "Sesje zdjęciowe",
+  "count": 2,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/type-photoshoot.ics"
+ },
+ {
+  "key": "disc-hoop",
+  "group": "disc",
+  "value": "hoop",
+  "label": "Koło",
+  "count": 36,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hoop.ics"
+ },
+ {
+  "key": "disc-silks",
+  "group": "disc",
+  "value": "silks",
+  "label": "Szarfy",
+  "count": 36,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/disc-silks.ics"
+ },
+ {
+  "key": "disc-rope",
+  "group": "disc",
+  "value": "rope",
+  "label": "Lina",
+  "count": 5,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/disc-rope.ics"
+ },
+ {
+  "key": "disc-hammock",
+  "group": "disc",
+  "value": "hammock",
+  "label": "Hamak",
+  "count": 9,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hammock.ics"
+ },
+ {
+  "key": "disc-trapeze",
+  "group": "disc",
+  "value": "trapeze",
+  "label": "Trapez",
+  "count": 4,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/disc-trapeze.ics"
+ },
+ {
+  "key": "disc-straps",
+  "group": "disc",
+  "value": "straps",
+  "label": "Pasy",
+  "count": 5,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/disc-straps.ics"
+ },
+ {
+  "key": "disc-hair",
+  "group": "disc",
+  "value": "hair",
+  "label": "Wiszenie na włosach",
+  "count": 2,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hair.ics"
+ },
+ {
+  "key": "city-bielany-wroclawskie",
+  "group": "city",
+  "value": "Bielany Wrocławskie",
+  "label": "Bielany Wrocławskie",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-bielany-wroclawskie.ics"
+ },
+ {
+  "key": "city-ciecina",
+  "group": "city",
+  "value": "Cięcina",
+  "label": "Cięcina",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-ciecina.ics"
+ },
+ {
+  "key": "city-dadaj",
+  "group": "city",
+  "value": "Dadaj",
+  "label": "Dadaj",
+  "count": 2,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-dadaj.ics"
+ },
+ {
+  "key": "city-gdansk",
+  "group": "city",
+  "value": "Gdańsk",
+  "label": "Gdańsk",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-gdansk.ics"
+ },
+ {
+  "key": "city-gorzow-wielkopolski",
+  "group": "city",
+  "value": "Gorzów Wielkopolski",
+  "label": "Gorzów Wielkopolski",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-gorzow-wielkopolski.ics"
+ },
+ {
+  "key": "city-grudziadz",
+  "group": "city",
+  "value": "Grudziądz",
+  "label": "Grudziądz",
+  "count": 2,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-grudziadz.ics"
+ },
+ {
+  "key": "city-kielce",
+  "group": "city",
+  "value": "Kielce",
+  "label": "Kielce",
+  "count": 2,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-kielce.ics"
+ },
+ {
+  "key": "city-kleczew",
+  "group": "city",
+  "value": "Kleczew",
+  "label": "Kleczew",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-kleczew.ics"
+ },
+ {
+  "key": "city-krakow",
+  "group": "city",
+  "value": "Kraków",
+  "label": "Kraków",
+  "count": 2,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-krakow.ics"
+ },
+ {
+  "key": "city-lapczyca",
+  "group": "city",
+  "value": "Łapczyca",
+  "label": "Łapczyca",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-lapczyca.ics"
+ },
+ {
+  "key": "city-lodz",
+  "group": "city",
+  "value": "Łódź",
+  "label": "Łódź",
+  "count": 19,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-lodz.ics"
+ },
+ {
+  "key": "city-lublin",
+  "group": "city",
+  "value": "Lublin",
+  "label": "Lublin",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-lublin.ics"
+ },
+ {
+  "key": "city-nysa",
+  "group": "city",
+  "value": "Nysa",
+  "label": "Nysa",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-nysa.ics"
+ },
+ {
+  "key": "city-piecki",
+  "group": "city",
+  "value": "Piecki",
+  "label": "Piecki",
+  "count": 3,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-piecki.ics"
+ },
+ {
+  "key": "city-pniewy",
+  "group": "city",
+  "value": "Pniewy",
+  "label": "Pniewy",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-pniewy.ics"
+ },
+ {
+  "key": "city-poznan",
+  "group": "city",
+  "value": "Poznań",
+  "label": "Poznań",
+  "count": 2,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-poznan.ics"
+ },
+ {
+  "key": "city-pszczolki",
+  "group": "city",
+  "value": "Pszczółki",
+  "label": "Pszczółki",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-pszczolki.ics"
+ },
+ {
+  "key": "city-rokietnica",
+  "group": "city",
+  "value": "Rokietnica",
+  "label": "Rokietnica",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-rokietnica.ics"
+ },
+ {
+  "key": "city-starachowice",
+  "group": "city",
+  "value": "Starachowice",
+  "label": "Starachowice",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-starachowice.ics"
+ },
+ {
+  "key": "city-strzelce-krajenskie",
+  "group": "city",
+  "value": "Strzelce Krajeńskie",
+  "label": "Strzelce Krajeńskie",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-strzelce-krajenskie.ics"
+ },
+ {
+  "key": "city-suszec",
+  "group": "city",
+  "value": "Suszec",
+  "label": "Suszec",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-suszec.ics"
+ },
+ {
+  "key": "city-swidnica",
+  "group": "city",
+  "value": "Świdnica",
+  "label": "Świdnica",
+  "count": 2,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-swidnica.ics"
+ },
+ {
+  "key": "city-szczecin",
+  "group": "city",
+  "value": "Szczecin",
+  "label": "Szczecin",
+  "count": 2,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-szczecin.ics"
+ },
+ {
+  "key": "city-szczyrk",
+  "group": "city",
+  "value": "Szczyrk",
+  "label": "Szczyrk",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-szczyrk.ics"
+ },
+ {
+  "key": "city-warszawa",
+  "group": "city",
+  "value": "Warszawa",
+  "label": "Warszawa",
+  "count": 5,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-warszawa.ics"
+ },
+ {
+  "key": "city-wroclaw",
+  "group": "city",
+  "value": "Wrocław",
+  "label": "Wrocław",
+  "count": 8,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-wroclaw.ics"
+ },
+ {
+  "key": "city-zabkowice-slaskie",
+  "group": "city",
+  "value": "Ząbkowice Śląskie",
+  "label": "Ząbkowice Śląskie",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-zabkowice-slaskie.ics"
+ }
+]

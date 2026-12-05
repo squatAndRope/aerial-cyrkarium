@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Ząbkowice Śląskie
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:c46c5b4f-2b24-4255-9994-c8ee0cca47d5@aerial.cyrkarium.com
+DTSTAMP:20261120T191617Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Warsztaty Aerial Hoop z Mistrzynią Świata Sarą Kreis
+DESCRIPTION:Prowadzi: Sara Kreis\n\nOrganizator: SŁOWIANKA Studio Pole Dan
+ ce i Beti Hadej\n\nWarsztaty na kole aerial z mistrzynią świata Sarą Kr
+ eis w studiu Słowianka w Ząbkowicach Śląskich. Sobota\, 10:00–18:00.
+  Studio zaprasza wszystkich pasjonatów aerial hoop. Szczegóły i zapisy 
+ u organizatorów (wydarzenie na Facebooku studia).\n\nZapisy: https://www.
+ instagram.com/slowianka.studio.poledance/\n\nSzczegóły: https://aerial.c
+ yrkarium.com/calendar/?e=warsztaty-aerial-hoop-z-mistrzynia-swiata-sara-kr
+ e-c46c5b4f
+URL:https://aerial.cyrkarium.com/calendar/?e=warsztaty-aerial-hoop-z-mistrz
+ ynia-swiata-sara-kre-c46c5b4f
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:SŁOWIANKA Studio Pole Dance\, pl. Marii Skłodowskiej-Curie 1\, Z
+ ąbkowice Śląskie
+GEO:50.5904544;16.8099741
+END:VEVENT
+END:VCALENDAR

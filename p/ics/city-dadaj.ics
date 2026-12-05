@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Dadaj
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:31ba93d4-5991-47bb-bc3d-d4e4c4e6a489@aerial.cyrkarium.com
+DTSTAMP:20261109T210433Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270704
+SUMMARY:Aerial Kids Camp – Lato 2027
+DESCRIPTION:Organizator: Gimnastyka Powietrzna\n\nLetnie zgrupowanie sporto
+ wo-akrobatyczne dla dzieci i młodzieży w wieku 7–18 lat: szarfy\, koł
+ o i akrobatyka. Organizator z Warszawy\, opcjonalny dojazd autokarem. Źr
+ ódło: gimnastykapowietrzna.pl\n\nZapisy: https://gimnastykapowietrzna.pl
+ /aerial-kids-camp-lato-2026/\n\nSzczegóły: https://aerial.cyrkarium.com/
+ calendar/?e=aerial-kids-camp-lato-2027-31ba93d4
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-kids-camp-lato-2027-31b
+ a93d4
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hotel Star-Dadaj Resort & SPA\, Dadaj
+GEO:53.85;20.85
+END:VEVENT
+BEGIN:VEVENT
+UID:d1aab638-533b-48f4-9459-253395ea9d9b@aerial.cyrkarium.com
+DTSTAMP:20261018T081208Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270802
+SUMMARY:Akro & Aerial & Cheer
+DESCRIPTION:Organizator: Klub Sportowy Akademia Gimnastyki\n\nZapraszamy na
+  obóz akrobatyczno-rekreacyjny\, podczas którego łączymy treningi z pr
+ awdziwymi wakacjami. Będzie czas na rozwijanie sportowych umiejętności\
+ , ale również na basen\, aktywności na świeżym powietrzu\, zabawy\, i
+ ntegrację i wspólny odpoczynek.\n\nHotel Star-Dadaj posiada rozbudowaną
+  infrastrukturę sportową\, w tym halę sportową o powierzchni ok. 800 m
+ ²\, kryty basen 25-metrowy\, własną plażę nad jeziorem\, boiska\, kor
+ ty tenisowe\, rozległe tereny zielone oraz bazę sprzętu wodnego. To obi
+ ekt od lat przygotowany do organizacji obozów sportowych dla dzieci i mł
+ odzieży.\n\n\nAKROBATYKA POWIETRZNA –…\n\nZapisy: https://ksakademiag
+ imnastyki.pl/obozy\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?
+ e=akro-aerial-cheer-d1aab638
+URL:https://aerial.cyrkarium.com/calendar/?e=akro-aerial-cheer-d1aab638
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hotel Star-Dadaj Resort & SPA\, Dadaj
+GEO:53.8547;20.8534
+END:VEVENT
+END:VCALENDAR

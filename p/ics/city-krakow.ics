@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Kraków
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:77ebb4f2-bad4-4bfb-b327-72802e4bd260@aerial.cyrkarium.com
+DTSTAMP:20261119T101227Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Warsztaty z dynamiki z Agnieszką Kawałek vol. 2
+DESCRIPTION:Prowadzi: Agnieszka Kawałek\n\nOrganizator: AcroPark Balicka\n
+ \nWracamy z warsztatami z Agnieszką Kawałek - wicemistrzynią Polski\, f
+ inalistką Cyrkulacji 2023 i trenerką z ogromnym doświadczeniem! Tym raz
+ em spotykamy się w dwóch blokach\, więc możesz wybrać ten\, który ba
+ rdziej pasuje do Twoich umiejętności. ✨\n\n𝟭𝟯:𝟯𝟬 -𝟭𝟱
+ :𝟯𝟬 | 𝗕𝗟𝗢𝗞 𝗜 - PODSTAWOWY\n\nDla osób początkujący
+ ch. Będziemy pracować nad swingami\, żabkami\, saltem spod pach\, prze
+ łapaniami szarf i innymi elementami.\n\n👉 Aby dołączyć\, musisz umi
+ eć wykonać V-kę\, nożyczki i balans przodem.\n\n𝟭𝟱:𝟯𝟬 - 
+ 𝟭𝟳:𝟯𝟬 | 𝗕𝗟𝗢𝗞 𝗜𝗜 - ŚREDNIO ZAAWANSOWANY/PRO\
+ n\nZnasz już podstawy i chcesz rozwinąć swoje umiejętności? Na tym…
+ \n\nZapisy: https://acropark.wod.guru/dashboard/index#date=2026-10-24\n\nS
+ zczegóły: https://aerial.cyrkarium.com/calendar/?e=warsztaty-z-dynamiki-
+ z-agnieszka-kawalek-vol-2-77ebb4f2
+URL:https://aerial.cyrkarium.com/calendar/?e=warsztaty-z-dynamiki-z-agniesz
+ ka-kawalek-vol-2-77ebb4f2
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Balicka 100\, Kraków
+GEO:50.0647;19.945
+END:VEVENT
+BEGIN:VEVENT
+UID:5baef6d9-57bd-4a63-9022-a1f8f8b3c4df@aerial.cyrkarium.com
+DTSTAMP:20261201T171434Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Świąteczne warsztaty aerial w HEAVEN
+DESCRIPTION:Organizator: HEAVEN Aerial Dance Studio\n\nŚwiąteczny dzień 
+ warsztatów: trzy bloki po 90 minut\, można wybrać jeden\, dwa albo wszy
+ stkie.\n• 10:00–11:30 · Stretching w parach (bez koła)\n• 12:00–
+ 13:30 · Aerial Hoop Duo\, poziom intermediate+\n• 14:15–15:45 · Aeri
+ al Hoop Spin Choreo\, open: choreografia solo na kole kręcącym się\n\nC
+ ena za blok: 160 zł przy jednym\, 150 zł przy dwóch\, 140 zł przy trze
+ ch (taniej z aktywnym karnetem HEAVEN). Zapisy mailowo\, adres w poście n
+ a Instagramie studia. Miejsc jest niewiele.\n\nZapisy: https://www.instagr
+ am.com/heaven.aerialsports/\n\nSzczegóły: https://aerial.cyrkarium.com/c
+ alendar/?e=swiateczne-warsztaty-aerial-w-heaven-5baef6d9
+URL:https://aerial.cyrkarium.com/calendar/?e=swiateczne-warsztaty-aerial-w-
+ heaven-5baef6d9
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:HEAVEN Aerial Dance Studio\, Kraków
+GEO:50.0619474;19.9368564
+END:VEVENT
+BEGIN:VEVENT
+UID:c8c9aecc-8a7b-4c90-b75f-34df3412cb58@aerial.cyrkarium.com
+DTSTAMP:20261205T071229Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Świąteczne Warsztaty Aerial Hoop w HEAVEN
+DESCRIPTION:Prowadzi: Piotr Kapłaniuk\, Eliza Hetka\n\nOrganizator: HEAVEN
+  Aerial Dance Studio\n\n✨🎄 Świąteczne warsztaty Aerial w HEAVEN! 
+ 🎄✨\nZrób sobie prezent na święta i spędź z nami dzień pełen ru
+ chu\, dobrej energii i aerialowej magii! ❤️ Przygotowaliśmy 3 wyjątk
+ owe bloki – możesz wybrać jeden\, dwa lub wpaść na cały dzień!\n\n
+ 🎁 13.12 | Świąteczny rozkład jazdy:\n\n🕙 10:00–11:30 | Stretchi
+ ng w parach\n90 minut wspólnego rozciągania\, pracy nad mobilnością i 
+ elastycznością. Tym razem bez koła – skupiamy się na ciele\, pogłę
+ bianiu zakresów i przyjemnym stretchingu w duecie. 🧘🏼‍♀️\n\n
+ 🕛 12:00–13:30 | Aerial Hoop Duo – Intermediate+\n90 minut pracy w d
+ uecie na kole – wspólne figury\, połączenia\,…\n\nZapisy: https://f
+ acebook.com/events/s/swiateczne-warsztaty-w-heaven-/1461456602167793/\n\nS
+ zczegóły: https://aerial.cyrkarium.com/calendar/?e=swiateczne-warsztaty-
+ aerial-hoop-w-heaven-c8c9aecc
+URL:https://aerial.cyrkarium.com/calendar/?e=swiateczne-warsztaty-aerial-ho
+ op-w-heaven-c8c9aecc
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:HEAVEN Aerial Dance Studio Kraków\, Kraków
+GEO:50.0469432;19.9971534
+END:VEVENT
+END:VCALENDAR

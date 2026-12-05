@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Suszec
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:91ce77c6-4aa8-46fb-abe8-bde81bd3a5b2@aerial.cyrkarium.com
+DTSTAMP:20261018T111458Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:II Edycja Międzynarodowych Zawodów Aerial Silks & Hoop - Look Up 
+ - Aerial Cup 2027
+DESCRIPTION:Organizator: Akademia Ruchu Synteza\n\nLOOK UP - Aerial Cup –
+  II Edycja Międzynarodowych Zawodów Aerial Silks & Hoop ✨\nWracamy z d
+ rugą edycją LOOK UP - Aerial Cup! 🩵\nPrzed nami dwa dni pełne pasji\
+ , sportowych emocji i wyjątkowych występów!\n\n🤸‍♀️ Kategorie:
+  Aerial Silks\, Aerial Hoop\, Aerial Hammock\n📅 17–18 kwietnia\n📍 
+ Hala Sportowa w Suszcu\, ul. Szkolna 130\n\nRegulamin zostanie opublikowan
+ y 30 października.\n\n📝 Zapisy ruszają 10 stycznia! O udziale decyduj
+ e kolejność zgłoszeń.\n\nWszystkie szczegóły\, regulamin i formularz
+ e zgłoszeniowe znajdziecie na naszej stronie internetowej\, w wydarzeniu 
+ na Facebook oraz na Instagramie.\nSzykujcie…\n\nZapisy: https://fb.me/e/
+ 6K70maYRp\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=ii-edyc
+ ja-miedzynarodowych-zawodow-aerial-silks-ho-91ce77c6
+URL:https://aerial.cyrkarium.com/calendar/?e=ii-edycja-miedzynarodowych-zaw
+ odow-aerial-silks-ho-91ce77c6
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hala Sportowa w Suszcu\, ul. Szkolna 130\, Suszec
+GEO:50.0380334;18.7883358
+END:VEVENT
+END:VCALENDAR

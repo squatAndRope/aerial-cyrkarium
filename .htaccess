@@ -33,4 +33,15 @@ RewriteRule ^((?:studios|makers)/[a-z0-9-]+)/?$ /p/$1.html [L]
 RewriteCond %{QUERY_STRING} (?:^|&)e=([a-z0-9-]+)
 RewriteCond %{DOCUMENT_ROOT}/p/events/%1.html -f
 RewriteRule ^calendar/?$ /p/events/%1.html [L]
+# Kalendarz do subskrypcji (tools/ics.py): /calendar/feed/<plik>.ics → p/ics/<plik>.ics
+RewriteRule ^calendar/feed/([a-z0-9-]+\.ics)$ /p/ics/$1 [L]
+<IfModule mod_mime.c>
+  AddType text/calendar .ics
+  AddCharset utf-8 .ics
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "\.ics$">
+    Header set Cache-Control "public, max-age=3600"
+  </FilesMatch>
+</IfModule>
 RewriteRule ^(studios|board|makers|account|admin)(/.*)?$ /index.html [L]

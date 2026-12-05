@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Pniewy
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:0702c1f6-1730-4de9-878f-a292a5488881@aerial.cyrkarium.com
+DTSTAMP:20261109T210210Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:MFA Pniewy
+DESCRIPTION:Organizator: Festiwal Pniewy\n\nPniewski Festiwal Artystyczny: 
+ akrobatyka powietrzna\, sztuka cyrkowa i sceniczna\, kwalifikacje do II Mi
+ strzostw PFA oraz scena otwarta. Regulamin i zapisy wkrótce. Źródło: f
+ estiwal-pniewy.pl\n\nZapisy: https://festiwal-pniewy.pl/?page_id=3083\n\nS
+ zczegóły: https://aerial.cyrkarium.com/calendar/?e=mfa-pniewy-0702c1f6
+URL:https://aerial.cyrkarium.com/calendar/?e=mfa-pniewy-0702c1f6
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hala OSiR\, ul. Wolności 20\, Pniewy
+GEO:52.5089624;16.2566411
+END:VEVENT
+END:VCALENDAR

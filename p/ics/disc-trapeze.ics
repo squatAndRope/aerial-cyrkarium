@@ -1,0 +1,152 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Trapez
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:5b9c831c-8e27-4dd3-b885-d41e20c72370@aerial.cyrkarium.com
+DTSTAMP:20261119T101227Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261123
+SUMMARY:Nicolas Stocco - Aerial Hoop&Trapeze - Harmonic Motion
+DESCRIPTION:Prowadzi: Nicolas Stocco\n\nOrganizator: Fundacja Cyrkarium\n\n
+ Harmonic Motion to metodologia opracowana dla aerialistów — nauka\, ćw
+ iczenie i optymalizacja techniki na trapezie statycznym\, trapezie taneczn
+ ym i aerial hoop.\n\nGłównym celem warsztatów jest rozwijanie koordynac
+ ji w powietrzu\, co wymaga od naszej fizyczności dostosowania się do pra
+ w fizyki kształtujących nasze ruchy. Będziemy pracować nad optymalizac
+ ją techniki\, skupiając się na budowaniu świadomości dotyczącej poł
+ ożenia łopatek i pracy ze środkiem ciężkości ciała w przestrzeni.\n
+ \nCzego się nauczysz\nBeatsy i dynamika — generowanie mocy\, optymaliza
+ cja\, warianty na rękach/kolanach/łokciach\nKipsy…\n\nZapisy: https://
+ pretix.eu/cyrkarium/nicolas-stocco/\n\nSzczegóły: https://aerial.cyrkari
+ um.com/calendar/?e=nicolas-stocco-aerial-hoop-trapeze-harmonic-motion-5b9c
+ 831c
+URL:https://aerial.cyrkarium.com/calendar/?e=nicolas-stocco-aerial-hoop-tra
+ peze-harmonic-motion-5b9c831c
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:AkroSPOT\, ul. Węglowa 1\, Poznań
+GEO:52.4064;16.9252
+END:VEVENT
+BEGIN:VEVENT
+UID:4c6b7baa-838e-4600-a7d5-45d39c522dbd@aerial.cyrkarium.com
+DTSTAMP:20261026T071348Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261130
+SUMMARY:Kurs Sędziowski PFA 2026/2027
+DESCRIPTION:Organizator: Polska Federacja Aerialu\n\nSzkolenie dla przyszł
+ ych sędziów zawodów aerial prowadzone przez Polską Federację Aerialu.
+  Zapisy otwarte. Źródło: aerialpolska.pl\n\nZapisy: https://aerialpolsk
+ a.pl/kurs-sedziowski\n\nSzczegóły: https://aerial.cyrkarium.com/calendar
+ /?e=kurs-sedziowski-pfa-2026-2027-4c6b7baa
+URL:https://aerial.cyrkarium.com/calendar/?e=kurs-sedziowski-pfa-2026-2027-
+ 4c6b7baa
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Poznań
+GEO:52.4006632;16.9197326
+END:VEVENT
+BEGIN:VEVENT
+UID:e5bd9e8d-1b6c-4e9a-91a1-47ee0d480f43@aerial.cyrkarium.com
+DTSTAMP:20261202T193849Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:🎄 Mikołajkowy Aerial Meeting w AkroSPOT
+DESCRIPTION:Prowadzi: Fryderyk Adamczak\, Filip Bogusławski\n\nOrganizator
+ : AkroSPOT\n\nCześć Trenerzy instruktorzy oraz pasjonaci akrobatyki powi
+ etrznej!\nSzykujemy coś specjalnego tylko dla Was.\nBez stresu\, bez rywa
+ lizacji\, po prostu przestrzeń i czas dla Aerialowej społeczności z Poz
+ nania i okolic.\nCo w planie?\n🔹 krótkie przywitanie i prezentacja teg
+ o co mamy w planie podczas wydarzenia.\n🔹 Akrospot w wersji sportowej 
+ – pokażemy jej możliwości jako przestrzeni treningowej\n🔹 Akrospot
+  w wersji evetnowej – pokażemy\, jak nasz obiekt działa w odsłonie ev
+ ent/show.\n🎪 Aerial Open Stage\nJednym z punktów naszego wydarzenia b
+ ędzie Aerial Open Stage – przestrzeń do prezentowania własnej…\n\nZ
+ apisy: https://docs.google.com/forms/d/15akPHFWhHO6N-oJFoKUGawUT--8AEGTKPs
+ RX2Kx9V9A/viewform\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?
+ e=mikolajkowy-aerial-meeting-w-akrospot-e5bd9e8d
+URL:https://aerial.cyrkarium.com/calendar/?e=mikolajkowy-aerial-meeting-w-a
+ krospot-e5bd9e8d
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:AkroSPOT Akrobatyka Poznań Górczyn\, ul. Węglowa 1\, Poznań
+GEO:52.4082663;16.9335199
+END:VEVENT
+BEGIN:VEVENT
+UID:9c870ff2-42e3-4b9a-b0b0-94dcdc8daf48@aerial.cyrkarium.com
+DTSTAMP:20261018T091704Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261214
+SUMMARY:II Międzynarodowe Artystyczne Zawody Akrobatyki Powietrznej FLYVOL
+ UTION 2026
+DESCRIPTION:Organizator: Klub Sportowy Em Ka Fly\n\nFLYVOLUTION 2026 ✨ Mi
+ ędzynarodowe Artystyczne Zawody Akrobatyki Powietrznej\, które łączą 
+ pasję\, talent i emocje! 🪽💗 To nie tylko rywalizacja\, ale także s
+ zansa na zdobycie kwalifikacji do Pucharu Świata we Włoszech i reprezent
+ owanie swoich umiejętności na międzynarodowej scenie! 🌍🏆\n\nZapis
+ y: http://panel.emkafly.pl/login.php?fbclid=IwZnRzaAVBbZRwZG9mBGV4dG4DYWVt
+ AjExAHNydGMGYXBwX2lkDzQzNzYyNjMxNjk3Mzc4OAABHvpd84bbFtd1LSMp3gWAh95w6qDlAQ
+ 0IbPLzCI_lHoTkIsF0FMaQhfTF5pyq_aem_GMh8JyHN9HabQUVKRwpDLA\n\nSzczegóły: 
+ https://aerial.cyrkarium.com/calendar/?e=ii-miedzynarodowe-artystyczne-zaw
+ ody-akrobatyki-po-9c870ff2
+URL:https://aerial.cyrkarium.com/calendar/?e=ii-miedzynarodowe-artystyczne-
+ zawody-akrobatyki-po-9c870ff2
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hala Widowiskowo-Sportowa w Kleczewie  ul. Białobrodzka 33 (62-54
+ 0 Kleczew)\, Kleczew
+GEO:52.3707265;18.1779886
+END:VEVENT
+BEGIN:VEVENT
+UID:48232c83-3e4c-4151-a625-55f898246ddf@aerial.cyrkarium.com
+DTSTAMP:20261119T101227Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:Alberto Diaz - Aerial Trapeze / Aerial Straps / Acrodance
+DESCRIPTION:Prowadzi: Alberto Díaz\n\nOrganizator: Fundacja Cyrkarium\n\nR
+ uch jako język\nz Alberto Díazem · Wrocław · 27–28 lutego 2027 r.\n
+ Miejsce: Akademia Akrobatyki Powietrznej\, Wrocław\n@alberto.diazg\n\n„
+ Interesuje mnie moment\, w którym technika cyrkowa przestaje być jedynie
+  umiejętnością\, a staje się ruchem\, obecnością i językiem.”\n\n
+ Warsztaty te łączą technikę aerial\, acrodance i narzędzia performaty
+ wne. Alberto pracuje nad organizacją ciała i zasadami ruchu\, poszukują
+ c sposobów\, by materiał techniczny stał się bardziej dostępny dla ru
+ chu i ekspresji.\n\nDołącz do nas na cały weekend\, by przeżyć pełn
+ ą podróż od podłogi do powietrza\, lub wybierz sesje\, które…\n\nZa
+ pisy: https://pretix.eu/cyrkarium/alberto-diaz/\n\nSzczegóły: https://ae
+ rial.cyrkarium.com/calendar/?e=alberto-diaz-aerial-trapeze-aerial-straps-a
+ crodanc-48232c83
+URL:https://aerial.cyrkarium.com/calendar/?e=alberto-diaz-aerial-trapeze-ae
+ rial-straps-acrodanc-48232c83
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Akademia Akrobatyki Powietrznej\, ul. Przedwiośnie 5A\, Wrocław
+GEO:51.1079;17.0385
+END:VEVENT
+BEGIN:VEVENT
+UID:232574b0-82a9-489f-985a-f7c445dc19cb@aerial.cyrkarium.com
+DTSTAMP:20261119T101227Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270607
+SUMMARY:Aerial Camp - Create Your Own Act
+DESCRIPTION:Prowadzi: Alina Sultanova\n\nOrganizator: Fundacja Cyrkarium\n\
+ nCzterodniowy obóz na Mazurach z Aliną Sultanovą\, poświęcony tworzen
+ iu własnego numeru cyrkowego (ok. 20 godzin zajęć\, pełne wyżywienie\
+ , przyjazd 2 czerwca). Maksymalnie 20 osób. Obecnie działa przedrejestra
+ cja\, ceny i zapisy od stycznia 2027. Źródło: pretix.eu\n\nZapisy: http
+ s://pretix.eu/cyrkarium/aerial-camp/\n\nSzczegóły: https://aerial.cyrkar
+ ium.com/calendar/?e=aerial-camp-create-your-own-act-232574b0
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-camp-create-your-own-ac
+ t-232574b0
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Mazurskie Chaty\, ul. Zwycięstwa 61\, Piecki
+GEO:53.7491786;21.3412199
+END:VEVENT
+END:VCALENDAR

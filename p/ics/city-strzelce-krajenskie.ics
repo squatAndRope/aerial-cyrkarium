@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Strzelce Krajeńskie
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:0d980d8b-deff-411d-847e-48b2029b8eeb@aerial.cyrkarium.com
+DTSTAMP:20261123T203438Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:Art Cup 2027 · Ogólnopolskie Zawody w Akrobatyce Powietrznej
+DESCRIPTION:Organizator: Klub Sportowy Art\n\nOgólnopolskie zawody w akrob
+ atyce powietrznej w Strzelcach Krajeńskich\, organizowane przez Klub Spor
+ towy Art. Zgłoszenia od 30 listopada 2026. Kategorie\, miejsce i regulami
+ n w wydarzeniu na Facebooku.\n\nZapisy: https://www.facebook.com/events/18
+ 19321429078222/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=a
+ rt-cup-2027-ogolnopolskie-zawody-w-akrobatyce-pow-0d980d8b
+URL:https://aerial.cyrkarium.com/calendar/?e=art-cup-2027-ogolnopolskie-zaw
+ ody-w-akrobatyce-pow-0d980d8b
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Strzelce Krajeńskie
+GEO:52.8785785;15.5326861
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Szczecin
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:41369449-cf10-40a3-892e-f243c0ced053@aerial.cyrkarium.com
+DTSTAMP:20261109T184646Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261116
+SUMMARY:Kurs instruktora aerial hammock
+DESCRIPTION:Organizator: Pole & Physio Szkolenia\n\n1. Bezpieczne podwiesza
+ nie hamaka.\n2. Oddech\, praca core.\n3. Otwieranie klatki piersiowej i po
+ prawa zgięcia i wyprostu w stawie ramiennym.\n4. Rozciąganie i wzmacnian
+ ie grupy kulszowo-goleniowej.\n5. Otwieranie bioder.\n6. Rozciąganie i wz
+ macnianie mięśni czworogłowych uda. \n7. Mostki i szpagaty.\n8. Aerial 
+ joga flow - budowanie sekwencji\n9. Handstandy\, forearmstandy\, headstand
+ y.\n10. Aerial joga dla kobiet w ciąży.\n11.Rozgrzewka z hamakiem - ile 
+ sprzętów może zastąpić chusta.\n12. Praca ciała w hamaku\, jak zacho
+ wuje się materiał i po co aerialistom wiedza z fizyki?\n13. Podstawowe c
+ hwyty\, zwisy\,…\n\nZapisy: https://www.polephysioszkolenia.pl/pl/p/Kurs
+ -instruktora-aerial-hammock-14-15.11.-Szczecin-1500-zl-/91\n\nSzczegóły:
+  https://aerial.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-hammock-
+ 41369449
+URL:https://aerial.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-hammoc
+ k-41369449
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Euforia Pole Dance\, ul.Grodzka 7\, Szczecin
+GEO:53.4285;14.5528
+END:VEVENT
+BEGIN:VEVENT
+UID:67c0ad58-a0ee-48e6-be29-0e71cc779b20@aerial.cyrkarium.com
+DTSTAMP:20261109T184646Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261130
+SUMMARY:Kurs instruktora aerial hoop
+DESCRIPTION:Organizator: Pole & Physio Szkolenia\n\nMarzysz o tym\, żeby z
+ ostać instruktorem aerial hoop?\n\nZapraszam na autorskie szkolenie teore
+ tyczno-praktyczne dotyczące tego\, jak nauczać akrobatyki na podwieszany
+ m kole cyrkowym. Bardzo dużą wagę przykładam do techniki\, bezpieczeń
+ stwa\, stopniowej progresji. \n\n- Obszerny katalog figur\n- Anatomia\n- P
+ rewencja urazów i kontuzji (poruszam temat zdrowego barku\, zdrowego brzu
+ cha i mięśni dna miednicy\, uszkodzeń w obrębie grupy kulszowo-golenio
+ wej)\n- Osprzęt i dobór koła\n- Technika elementów\n- Prawidłowa rozg
+ rzewka pod aerial \n- Progresja figur siłowych\, ćwiczenia akcesoryjne\,
+  wzmacnianie na kole i…\n\nZapisy: https://www.polephysioszkolenia.pl/pl
+ /p/Kurs-instruktora-aerial-hoop-poziom-I-28-29.11.2026-1500-zl-/92\n\nSzcz
+ egóły: https://aerial.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-
+ hoop-67c0ad58
+URL:https://aerial.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-hoop-6
+ 7c0ad58
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Euforia Pole Dance\, Grodzka 7\, Szczecin
+GEO:53.4285;14.5528
+END:VEVENT
+BEGIN:VEVENT
+UID:85401ddb-b9e2-4785-8d1a-9a0b7e89971a@aerial.cyrkarium.com
+DTSTAMP:20261201T171434Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Aerial Hoop Intensive · warsztaty z Anną Fysz
+DESCRIPTION:Prowadzi: Anna Fysz\n\nOrganizator: Pole & Physio Szkolenia\n\n
+ Jednodniowe warsztaty na kole dla kursantów i instruktorów szukających 
+ inspiracji\, niedziela 10:00–18:00:\n• tricki i kombinacje: dropy\, ro
+ lki\, połączenia\,\n• shapes\, czyli piękne pozycje i ciekawe figury\
+ ,\n• szpagaty i gięcia\,\n• zabawy w pasie\,\n• low hoop choreo.\n\
+ nWymagane m.in. wejście na górną obręcz\, star on the bar\, open V i w
+ ymyk. Pełna lista na stronie zapisów. Cena 800 zł\, przy zapisie zadate
+ k 300 zł.\n\nZapisy: https://www.polephysioszkolenia.pl/pl/p/Aerial-hoop-
+ intensive-warsztaty-800-zl-10.01.-Szczecin-/93\n\nSzczegóły: https://aer
+ ial.cyrkarium.com/calendar/?e=aerial-hoop-intensive-warsztaty-z-anna-fysz-
+ 85401ddb
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-hoop-intensive-warsztat
+ y-z-anna-fysz-85401ddb
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Euforia Pole Dance\, ul. Grodzka 7\, Szczecin
+GEO:53.4285;14.5528
+END:VEVENT
+BEGIN:VEVENT
+UID:1439931a-0204-423f-95d5-cb8b0e3f127b@aerial.cyrkarium.com
+DTSTAMP:20261201T171434Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:Kurs instruktora aerial hoop · poziom II
+DESCRIPTION:Prowadzi: Anna Fysz\n\nOrganizator: Pole & Physio Szkolenia\n\n
+ Dwudniowe szkolenie teoretyczno-praktyczne dla instruktorów: jak uczyć a
+ krobatyki na kole na wyższych poziomach zaawansowania. Prowadzi Anna Fysz
+  (@anna_aerial_art)\, autorka Katalogu figur aerial hoop.\n\nW programie: 
+ katalog figur\, anatomia\, prewencja urazów\, technika zwisów i zaawanso
+ wanych figur na górnej obręczy\, tricki\, dropy i przechwyty\, progresje
+  figur siłowych\, asekuracja i rotacja. Jedyny termin w pierwszym półro
+ czu 2027. Cena 1500 zł\, przy zapisie zadatek 400 zł.\n\nZapisy: https:/
+ /www.polephysioszkolenia.pl/pl/p/Kurs-instruktora-aerial-hoop-poziom-II-23
+ -24.01.-Szczecin-1500-zl-/94\n\nSzczegóły: https://aerial.cyrkarium.com/
+ calendar/?e=kurs-instruktora-aerial-hoop-poziom-ii-1439931a
+URL:https://aerial.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-hoop-p
+ oziom-ii-1439931a
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Euforia Pole Dance\, ul. Grodzka 7\, Szczecin
+GEO:53.4285;14.5528
+END:VEVENT
+END:VCALENDAR

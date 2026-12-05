@@ -1,0 +1,197 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Pasy
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:da511f1b-a627-4c2d-ad2f-1f29eb6a7683@aerial.cyrkarium.com
+DTSTAMP:20261018T081208Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261123
+SUMMARY:VIII Artystyczny Turniej Aerialowy PRO
+DESCRIPTION:Organizator: Klub Sportowy Projekt Gimnastyka\n\nÓsma edycja t
+ urnieju artystycznego w Projekcie Gimnastyka\, wersja dla bardziej zaawans
+ owanych: poziomy średniozaawansowany\, pro i stars.\n\nW programie turnie
+ ju: szarfy\, koło\, pasy\, hamak\, duety\, kategoria open (inne sztuki cy
+ rkowe\, np. stanie na rękach\, trapez\, taniec)\, improwizacja i mini spe
+ ktakl. Grupy wiekowe 7–9\, 10–13\, 14–17 i 18+. Czas występu do 4:3
+ 0\, a na poziomie pro do 5:30.\n\nZapisy przez Competit zamknęły się 30
+ .09.2026\, ale warto przyjść kibicować.\n\nZapisy: https://competit.pl/
+ w/5870/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=viii-arty
+ styczny-turniej-aerialowy-pro-da511f1b
+URL:https://aerial.cyrkarium.com/calendar/?e=viii-artystyczny-turniej-aeria
+ lowy-pro-da511f1b
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Projekt Gimnastyka\, ul. Siewna 15 (Vera Sport\, I piętro)\, Łó
+ dź
+GEO:51.7592;19.456
+END:VEVENT
+BEGIN:VEVENT
+UID:4c6b7baa-838e-4600-a7d5-45d39c522dbd@aerial.cyrkarium.com
+DTSTAMP:20261026T071348Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261130
+SUMMARY:Kurs Sędziowski PFA 2026/2027
+DESCRIPTION:Organizator: Polska Federacja Aerialu\n\nSzkolenie dla przyszł
+ ych sędziów zawodów aerial prowadzone przez Polską Federację Aerialu.
+  Zapisy otwarte. Źródło: aerialpolska.pl\n\nZapisy: https://aerialpolsk
+ a.pl/kurs-sedziowski\n\nSzczegóły: https://aerial.cyrkarium.com/calendar
+ /?e=kurs-sedziowski-pfa-2026-2027-4c6b7baa
+URL:https://aerial.cyrkarium.com/calendar/?e=kurs-sedziowski-pfa-2026-2027-
+ 4c6b7baa
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Poznań
+GEO:52.4006632;16.9197326
+END:VEVENT
+BEGIN:VEVENT
+UID:c31b0197-b70b-48c8-9615-7baf0c15f4dc@aerial.cyrkarium.com
+DTSTAMP:20261125T151322Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Otwarcie studia Move Atelier
+DESCRIPTION:Organizator: Move Atelier\n\nZapraszamy na otwarcie nowego stud
+ ia Aerial w Brzegu:\nOd 18 konkursy\, zabawa\, profesjonalna sesja zdjęci
+ owa na dostępnym sprzęcie Aerial\, ilość zdjec w zależności od iloś
+ ci chętnych i możliwości.\nTort i na koniec Showcase naszych instruktor
+ ek \nNie może Was zabraknąć 🩷 \nWstęp i Atrakcje od 18 są bezpłat
+ ne\n\nZapisy: https://app.fitssey.com/moveatelier\n\nSzczegóły: https://
+ aerial.cyrkarium.com/calendar/?e=otwarcie-studia-move-atelier-c31b0197
+URL:https://aerial.cyrkarium.com/calendar/?e=otwarcie-studia-move-atelier-c
+ 31b0197
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Move Atelier\, Brzeg
+GEO:50.8614882;17.470497
+END:VEVENT
+BEGIN:VEVENT
+UID:438abdba-7ae1-41a9-aa1c-7f438e47bb48@aerial.cyrkarium.com
+DTSTAMP:20261018T081208Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+SUMMARY:VIII Artystyczny Turniej Aerialowy BASIC
+DESCRIPTION:Organizator: Klub Sportowy Projekt Gimnastyka\n\nÓsma edycja t
+ urnieju artystycznego w Projekcie Gimnastyka\, wersja dla osób zaczynają
+ cych starty: poziomy debiut\, początkujący i początkujący plus.\n\nW p
+ rogramie turnieju: szarfy\, koło\, pasy\, hamak\, duety\, kategoria open 
+ (inne sztuki cyrkowe)\, improwizacja i mini spektakl. Grupy wiekowe 7–9\
+ , 10–13\, 14–17 i 18+. Czas występu do 4:00.\n\nZapisy przez Competit
+  zamknęły się 30.09.2026\, ale warto przyjść kibicować.\n\nZapisy: h
+ ttps://competit.pl/w/4830/\n\nSzczegóły: https://aerial.cyrkarium.com/ca
+ lendar/?e=viii-artystyczny-turniej-aerialowy-basic-438abdba
+URL:https://aerial.cyrkarium.com/calendar/?e=viii-artystyczny-turniej-aeria
+ lowy-basic-438abdba
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Projekt Gimnastyka\, ul. Siewna 15 (Vera Sport\, I piętro)\, Łó
+ dź
+GEO:51.7592;19.456
+END:VEVENT
+BEGIN:VEVENT
+UID:e5bd9e8d-1b6c-4e9a-91a1-47ee0d480f43@aerial.cyrkarium.com
+DTSTAMP:20261202T193849Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:🎄 Mikołajkowy Aerial Meeting w AkroSPOT
+DESCRIPTION:Prowadzi: Fryderyk Adamczak\, Filip Bogusławski\n\nOrganizator
+ : AkroSPOT\n\nCześć Trenerzy instruktorzy oraz pasjonaci akrobatyki powi
+ etrznej!\nSzykujemy coś specjalnego tylko dla Was.\nBez stresu\, bez rywa
+ lizacji\, po prostu przestrzeń i czas dla Aerialowej społeczności z Poz
+ nania i okolic.\nCo w planie?\n🔹 krótkie przywitanie i prezentacja teg
+ o co mamy w planie podczas wydarzenia.\n🔹 Akrospot w wersji sportowej 
+ – pokażemy jej możliwości jako przestrzeni treningowej\n🔹 Akrospot
+  w wersji evetnowej – pokażemy\, jak nasz obiekt działa w odsłonie ev
+ ent/show.\n🎪 Aerial Open Stage\nJednym z punktów naszego wydarzenia b
+ ędzie Aerial Open Stage – przestrzeń do prezentowania własnej…\n\nZ
+ apisy: https://docs.google.com/forms/d/15akPHFWhHO6N-oJFoKUGawUT--8AEGTKPs
+ RX2Kx9V9A/viewform\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?
+ e=mikolajkowy-aerial-meeting-w-akrospot-e5bd9e8d
+URL:https://aerial.cyrkarium.com/calendar/?e=mikolajkowy-aerial-meeting-w-a
+ krospot-e5bd9e8d
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:AkroSPOT Akrobatyka Poznań Górczyn\, ul. Węglowa 1\, Poznań
+GEO:52.4082663;16.9335199
+END:VEVENT
+BEGIN:VEVENT
+UID:9c870ff2-42e3-4b9a-b0b0-94dcdc8daf48@aerial.cyrkarium.com
+DTSTAMP:20261018T091704Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261214
+SUMMARY:II Międzynarodowe Artystyczne Zawody Akrobatyki Powietrznej FLYVOL
+ UTION 2026
+DESCRIPTION:Organizator: Klub Sportowy Em Ka Fly\n\nFLYVOLUTION 2026 ✨ Mi
+ ędzynarodowe Artystyczne Zawody Akrobatyki Powietrznej\, które łączą 
+ pasję\, talent i emocje! 🪽💗 To nie tylko rywalizacja\, ale także s
+ zansa na zdobycie kwalifikacji do Pucharu Świata we Włoszech i reprezent
+ owanie swoich umiejętności na międzynarodowej scenie! 🌍🏆\n\nZapis
+ y: http://panel.emkafly.pl/login.php?fbclid=IwZnRzaAVBbZRwZG9mBGV4dG4DYWVt
+ AjExAHNydGMGYXBwX2lkDzQzNzYyNjMxNjk3Mzc4OAABHvpd84bbFtd1LSMp3gWAh95w6qDlAQ
+ 0IbPLzCI_lHoTkIsF0FMaQhfTF5pyq_aem_GMh8JyHN9HabQUVKRwpDLA\n\nSzczegóły: 
+ https://aerial.cyrkarium.com/calendar/?e=ii-miedzynarodowe-artystyczne-zaw
+ ody-akrobatyki-po-9c870ff2
+URL:https://aerial.cyrkarium.com/calendar/?e=ii-miedzynarodowe-artystyczne-
+ zawody-akrobatyki-po-9c870ff2
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hala Widowiskowo-Sportowa w Kleczewie  ul. Białobrodzka 33 (62-54
+ 0 Kleczew)\, Kleczew
+GEO:52.3707265;18.1779886
+END:VEVENT
+BEGIN:VEVENT
+UID:48232c83-3e4c-4151-a625-55f898246ddf@aerial.cyrkarium.com
+DTSTAMP:20261119T101227Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:Alberto Diaz - Aerial Trapeze / Aerial Straps / Acrodance
+DESCRIPTION:Prowadzi: Alberto Díaz\n\nOrganizator: Fundacja Cyrkarium\n\nR
+ uch jako język\nz Alberto Díazem · Wrocław · 27–28 lutego 2027 r.\n
+ Miejsce: Akademia Akrobatyki Powietrznej\, Wrocław\n@alberto.diazg\n\n„
+ Interesuje mnie moment\, w którym technika cyrkowa przestaje być jedynie
+  umiejętnością\, a staje się ruchem\, obecnością i językiem.”\n\n
+ Warsztaty te łączą technikę aerial\, acrodance i narzędzia performaty
+ wne. Alberto pracuje nad organizacją ciała i zasadami ruchu\, poszukują
+ c sposobów\, by materiał techniczny stał się bardziej dostępny dla ru
+ chu i ekspresji.\n\nDołącz do nas na cały weekend\, by przeżyć pełn
+ ą podróż od podłogi do powietrza\, lub wybierz sesje\, które…\n\nZa
+ pisy: https://pretix.eu/cyrkarium/alberto-diaz/\n\nSzczegóły: https://ae
+ rial.cyrkarium.com/calendar/?e=alberto-diaz-aerial-trapeze-aerial-straps-a
+ crodanc-48232c83
+URL:https://aerial.cyrkarium.com/calendar/?e=alberto-diaz-aerial-trapeze-ae
+ rial-straps-acrodanc-48232c83
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Akademia Akrobatyki Powietrznej\, ul. Przedwiośnie 5A\, Wrocław
+GEO:51.1079;17.0385
+END:VEVENT
+BEGIN:VEVENT
+UID:44001e33-d438-4d94-b15e-36322c69443c@aerial.cyrkarium.com
+DTSTAMP:20261205T084011Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270806
+SUMMARY:AkroCamp z Akro Fly 2027 · obóz letni na Mazurach
+DESCRIPTION:Organizator: Klub Sportowy AKRO FLY\n\nLetni obóz sportowo-art
+ ystyczny na Mazurach dla dzieci i młodzieży w wieku 8–17 lat\, z nocle
+ giem w ośrodku Sport Promotion w Pieckach. W programie szarfy\, koło\, h
+ amak i pasy aerial\, a do tego akrobatyka\, stretching\, choreografia\, st
+ anie na rękach i warsztaty ze strojów i scenografii. Zapraszani są zar
+ ówno początkujący\, jak i osoby już trenujące.\n\nWyjazd i powrót au
+ tokarem z Poznania. Cena zależy od terminu zgłoszenia: 3200 zł do 20.12
+ .2026\, potem 3300 zł\, 3400 zł i 3500 zł. Zapisy przez formularz na st
+ ronie klubu.\n\nZapisy: https://akrofly.pl/akrolato/\n\nSzczegóły: https
+ ://aerial.cyrkarium.com/calendar/?e=akrocamp-z-akro-fly-2027-oboz-letni-na
+ -mazurach-44001e33
+URL:https://aerial.cyrkarium.com/calendar/?e=akrocamp-z-akro-fly-2027-oboz-
+ letni-na-mazurach-44001e33
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Ośrodek Sport Promotion\, Piecki (okolice Mrągowa)\, Piecki
+GEO:53.7491786;21.3412199
+END:VEVENT
+END:VCALENDAR

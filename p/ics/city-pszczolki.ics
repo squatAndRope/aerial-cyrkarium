@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Pszczółki
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:13d6c28b-af18-4c72-86d6-b692345f243c@aerial.cyrkarium.com
+DTSTAMP:20261205T083829Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Świąteczne warsztaty w Skypole Aerial Studio
+DESCRIPTION:Organizator: Skypole Dance Studio\n\nŚwiąteczne warsztaty z c
+ horeografii na kole (aerial hoop) połączone z nagrywkami. 19 grudnia\, 1
+ 9:00–20:30.\n\nCena: 90 zł. Zapisy przez Instagram studia.\n\nZapisy: h
+ ttps://www.instagram.com/skypole.dance.studio/\n\nSzczegóły: https://aer
+ ial.cyrkarium.com/calendar/?e=swiateczne-warsztaty-w-skypole-aerial-studio
+ -13d6c28b
+URL:https://aerial.cyrkarium.com/calendar/?e=swiateczne-warsztaty-w-skypole
+ -aerial-studio-13d6c28b
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Skypole Aerial Studio\, ul. Sportowa 57\, Pszczółki
+GEO:54.1723418;18.6754957
+END:VEVENT
+END:VCALENDAR

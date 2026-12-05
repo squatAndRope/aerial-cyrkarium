@@ -3,6 +3,7 @@
 # Co 6 godzin, po każdej zmianie strony (push na main) i na żądanie (Actions → Run workflow):
 #   tools/sitemap.py    → sitemap.xml
 #   tools/prerender.py  → p/studios/*.html, p/makers/*.html, p/og/**/*.jpg
+#   tools/ics.py        → p/ics/*.ics (kalendarz do subskrypcji) + p/ics/feeds.json
 # Jeśli coś się zmieniło, robi commit na main; Hostinger wdraża go jak zwykle.
 # Commit zrobiony przez GitHub Actions nie uruchamia tego zadania ponownie (bez pętli).
 # Klucz Supabase jest publiczny i leży w config.js, więc żadne sekrety nie są potrzebne.
@@ -36,6 +37,7 @@ jobs:
       - run: pip install pillow==11.3.0
       - run: python tools/sitemap.py
       - run: python tools/prerender.py
+      - run: python tools/ics.py
       - name: Commit
         run: |
           git add -A p sitemap.xml

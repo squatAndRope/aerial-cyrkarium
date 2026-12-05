@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Piecki
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:232574b0-82a9-489f-985a-f7c445dc19cb@aerial.cyrkarium.com
+DTSTAMP:20261119T101227Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270607
+SUMMARY:Aerial Camp - Create Your Own Act
+DESCRIPTION:Prowadzi: Alina Sultanova\n\nOrganizator: Fundacja Cyrkarium\n\
+ nCzterodniowy obóz na Mazurach z Aliną Sultanovą\, poświęcony tworzen
+ iu własnego numeru cyrkowego (ok. 20 godzin zajęć\, pełne wyżywienie\
+ , przyjazd 2 czerwca). Maksymalnie 20 osób. Obecnie działa przedrejestra
+ cja\, ceny i zapisy od stycznia 2027. Źródło: pretix.eu\n\nZapisy: http
+ s://pretix.eu/cyrkarium/aerial-camp/\n\nSzczegóły: https://aerial.cyrkar
+ ium.com/calendar/?e=aerial-camp-create-your-own-act-232574b0
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-camp-create-your-own-ac
+ t-232574b0
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Mazurskie Chaty\, ul. Zwycięstwa 61\, Piecki
+GEO:53.7491786;21.3412199
+END:VEVENT
+BEGIN:VEVENT
+UID:44001e33-d438-4d94-b15e-36322c69443c@aerial.cyrkarium.com
+DTSTAMP:20261205T084011Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270806
+SUMMARY:AkroCamp z Akro Fly 2027 · obóz letni na Mazurach
+DESCRIPTION:Organizator: Klub Sportowy AKRO FLY\n\nLetni obóz sportowo-art
+ ystyczny na Mazurach dla dzieci i młodzieży w wieku 8–17 lat\, z nocle
+ giem w ośrodku Sport Promotion w Pieckach. W programie szarfy\, koło\, h
+ amak i pasy aerial\, a do tego akrobatyka\, stretching\, choreografia\, st
+ anie na rękach i warsztaty ze strojów i scenografii. Zapraszani są zar
+ ówno początkujący\, jak i osoby już trenujące.\n\nWyjazd i powrót au
+ tokarem z Poznania. Cena zależy od terminu zgłoszenia: 3200 zł do 20.12
+ .2026\, potem 3300 zł\, 3400 zł i 3500 zł. Zapisy przez formularz na st
+ ronie klubu.\n\nZapisy: https://akrofly.pl/akrolato/\n\nSzczegóły: https
+ ://aerial.cyrkarium.com/calendar/?e=akrocamp-z-akro-fly-2027-oboz-letni-na
+ -mazurach-44001e33
+URL:https://aerial.cyrkarium.com/calendar/?e=akrocamp-z-akro-fly-2027-oboz-
+ letni-na-mazurach-44001e33
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Ośrodek Sport Promotion\, Piecki (okolice Mrągowa)\, Piecki
+GEO:53.7491786;21.3412199
+END:VEVENT
+BEGIN:VEVENT
+UID:fa6fdac3-9a85-48fd-9a25-20741b4e5b33@aerial.cyrkarium.com
+DTSTAMP:20261018T084941Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270829
+SUMMARY:Obóz rekreacyjno-sportowy
+DESCRIPTION:Organizator: Aerial Elite Akademia Akrobatyki Powietrznej\n\nZa
+ pisy: https://www.facebook.com/share/1JLH55fKZd/\n\nSzczegóły: https://a
+ erial.cyrkarium.com/calendar/?e=oboz-rekreacyjno-sportowy-fa6fdac3
+URL:https://aerial.cyrkarium.com/calendar/?e=oboz-rekreacyjno-sportowy-fa6f
+ dac3
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Piecki
+GEO:53.7491786;21.3412199
+END:VEVENT
+END:VCALENDAR

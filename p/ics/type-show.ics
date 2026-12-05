@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Pokazy
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:a77f2236-d6c1-4b58-9314-41201256ea6f@aerial.cyrkarium.com
+DTSTAMP:20261018T084617Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Super Halloween
+DESCRIPTION:Organizator: Latające Studio\n\n📅 24 października 2026 (so
+ bota)\n🕖 Start: 19:00\n📍 Latające Studio\, ul. Głogowska 152\, Poz
+ nań\nWSTĘP WOLNY - objęty wejściówkami\n\nW tym roku zapraszamy na SU
+ PER pokaz halloweenowy z tematem przewodnim superbohaterów!\nNa scenie zo
+ baczymy bohaterów z supermocami - tych dobrych albo tych złych\, oraz bo
+ haterów\, którzy po prostu są super.\n\nNa scenie zobaczycie:\n🕷️ 
+ akrobatykę powietrzną na aerial hoop i nie tylko\;\n🕸️ choreografie
+  burleskowe i fusion bellydance\;\n👻 klimatyczne występy\, które wpro
+ wadzą Was w lekko straszną\, ale pełną śmiechu atmosferę.\n\nTo noc 
+ dla wszystkich przebierańców i wspólnej…\n\nZapisy: https://www.faceb
+ ook.com/share/1KJRMg5hcx/\n\nSzczegóły: https://aerial.cyrkarium.com/cal
+ endar/?e=super-halloween-a77f2236
+URL:https://aerial.cyrkarium.com/calendar/?e=super-halloween-a77f2236
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Latające Studio\, ul. Głogowska 152\, Poznań
+GEO:52.4006632;16.9197326
+END:VEVENT
+BEGIN:VEVENT
+UID:c31b0197-b70b-48c8-9615-7baf0c15f4dc@aerial.cyrkarium.com
+DTSTAMP:20261125T151322Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Otwarcie studia Move Atelier
+DESCRIPTION:Organizator: Move Atelier\n\nZapraszamy na otwarcie nowego stud
+ ia Aerial w Brzegu:\nOd 18 konkursy\, zabawa\, profesjonalna sesja zdjęci
+ owa na dostępnym sprzęcie Aerial\, ilość zdjec w zależności od iloś
+ ci chętnych i możliwości.\nTort i na koniec Showcase naszych instruktor
+ ek \nNie może Was zabraknąć 🩷 \nWstęp i Atrakcje od 18 są bezpłat
+ ne\n\nZapisy: https://app.fitssey.com/moveatelier\n\nSzczegóły: https://
+ aerial.cyrkarium.com/calendar/?e=otwarcie-studia-move-atelier-c31b0197
+URL:https://aerial.cyrkarium.com/calendar/?e=otwarcie-studia-move-atelier-c
+ 31b0197
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Move Atelier\, Brzeg
+GEO:50.8614882;17.470497
+END:VEVENT
+BEGIN:VEVENT
+UID:e5bd9e8d-1b6c-4e9a-91a1-47ee0d480f43@aerial.cyrkarium.com
+DTSTAMP:20261202T193849Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:🎄 Mikołajkowy Aerial Meeting w AkroSPOT
+DESCRIPTION:Prowadzi: Fryderyk Adamczak\, Filip Bogusławski\n\nOrganizator
+ : AkroSPOT\n\nCześć Trenerzy instruktorzy oraz pasjonaci akrobatyki powi
+ etrznej!\nSzykujemy coś specjalnego tylko dla Was.\nBez stresu\, bez rywa
+ lizacji\, po prostu przestrzeń i czas dla Aerialowej społeczności z Poz
+ nania i okolic.\nCo w planie?\n🔹 krótkie przywitanie i prezentacja teg
+ o co mamy w planie podczas wydarzenia.\n🔹 Akrospot w wersji sportowej 
+ – pokażemy jej możliwości jako przestrzeni treningowej\n🔹 Akrospot
+  w wersji evetnowej – pokażemy\, jak nasz obiekt działa w odsłonie ev
+ ent/show.\n🎪 Aerial Open Stage\nJednym z punktów naszego wydarzenia b
+ ędzie Aerial Open Stage – przestrzeń do prezentowania własnej…\n\nZ
+ apisy: https://docs.google.com/forms/d/15akPHFWhHO6N-oJFoKUGawUT--8AEGTKPs
+ RX2Kx9V9A/viewform\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?
+ e=mikolajkowy-aerial-meeting-w-akrospot-e5bd9e8d
+URL:https://aerial.cyrkarium.com/calendar/?e=mikolajkowy-aerial-meeting-w-a
+ krospot-e5bd9e8d
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:AkroSPOT Akrobatyka Poznań Górczyn\, ul. Węglowa 1\, Poznań
+GEO:52.4082663;16.9335199
+END:VEVENT
+END:VCALENDAR

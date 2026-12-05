@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Starachowice
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:0a84bf60-0354-4fc6-9512-977d19ef3323@aerial.cyrkarium.com
+DTSTAMP:20261025T155855Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+SUMMARY:V Międzynarodowy Turniej Akrobatyki Powietrznej "Przestrzeń Lotu"
+DESCRIPTION:Organizator: Klub Sportowy "Przestrzeń Lotu"\n\nMiędzynarodow
+ y Turniej Akrobatyki Powietrznej "Przestrzeń Lotu"\n\n12.12.2026 - szarfy
+ \, duety na szarfach\n13.12.2026 - szarfy oraz występy na kole\n\nZapisy:
+  https://www.facebook.com/przestrzenlotu\n\nSzczegóły: https://aerial.cy
+ rkarium.com/calendar/?e=v-miedzynarodowy-turniej-akrobatyki-powietrznej-pr
+ -0a84bf60
+URL:https://aerial.cyrkarium.com/calendar/?e=v-miedzynarodowy-turniej-akrob
+ atyki-powietrznej-pr-0a84bf60
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hala Sportowa w Starachowicach\, Starachowice
+GEO:51.0384569;21.0820842
+END:VEVENT
+END:VCALENDAR

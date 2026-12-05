@@ -1,0 +1,127 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Poznań
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:a77f2236-d6c1-4b58-9314-41201256ea6f@aerial.cyrkarium.com
+DTSTAMP:20261018T084617Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Super Halloween
+DESCRIPTION:Organizator: Latające Studio\n\n📅 24 października 2026 (so
+ bota)\n🕖 Start: 19:00\n📍 Latające Studio\, ul. Głogowska 152\, Poz
+ nań\nWSTĘP WOLNY - objęty wejściówkami\n\nW tym roku zapraszamy na SU
+ PER pokaz halloweenowy z tematem przewodnim superbohaterów!\nNa scenie zo
+ baczymy bohaterów z supermocami - tych dobrych albo tych złych\, oraz bo
+ haterów\, którzy po prostu są super.\n\nNa scenie zobaczycie:\n🕷️ 
+ akrobatykę powietrzną na aerial hoop i nie tylko\;\n🕸️ choreografie
+  burleskowe i fusion bellydance\;\n👻 klimatyczne występy\, które wpro
+ wadzą Was w lekko straszną\, ale pełną śmiechu atmosferę.\n\nTo noc 
+ dla wszystkich przebierańców i wspólnej…\n\nZapisy: https://www.faceb
+ ook.com/share/1KJRMg5hcx/\n\nSzczegóły: https://aerial.cyrkarium.com/cal
+ endar/?e=super-halloween-a77f2236
+URL:https://aerial.cyrkarium.com/calendar/?e=super-halloween-a77f2236
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Latające Studio\, ul. Głogowska 152\, Poznań
+GEO:52.4006632;16.9197326
+END:VEVENT
+BEGIN:VEVENT
+UID:5b9c831c-8e27-4dd3-b885-d41e20c72370@aerial.cyrkarium.com
+DTSTAMP:20261119T101227Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261123
+SUMMARY:Nicolas Stocco - Aerial Hoop&Trapeze - Harmonic Motion
+DESCRIPTION:Prowadzi: Nicolas Stocco\n\nOrganizator: Fundacja Cyrkarium\n\n
+ Harmonic Motion to metodologia opracowana dla aerialistów — nauka\, ćw
+ iczenie i optymalizacja techniki na trapezie statycznym\, trapezie taneczn
+ ym i aerial hoop.\n\nGłównym celem warsztatów jest rozwijanie koordynac
+ ji w powietrzu\, co wymaga od naszej fizyczności dostosowania się do pra
+ w fizyki kształtujących nasze ruchy. Będziemy pracować nad optymalizac
+ ją techniki\, skupiając się na budowaniu świadomości dotyczącej poł
+ ożenia łopatek i pracy ze środkiem ciężkości ciała w przestrzeni.\n
+ \nCzego się nauczysz\nBeatsy i dynamika — generowanie mocy\, optymaliza
+ cja\, warianty na rękach/kolanach/łokciach\nKipsy…\n\nZapisy: https://
+ pretix.eu/cyrkarium/nicolas-stocco/\n\nSzczegóły: https://aerial.cyrkari
+ um.com/calendar/?e=nicolas-stocco-aerial-hoop-trapeze-harmonic-motion-5b9c
+ 831c
+URL:https://aerial.cyrkarium.com/calendar/?e=nicolas-stocco-aerial-hoop-tra
+ peze-harmonic-motion-5b9c831c
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:AkroSPOT\, ul. Węglowa 1\, Poznań
+GEO:52.4064;16.9252
+END:VEVENT
+BEGIN:VEVENT
+UID:4c6b7baa-838e-4600-a7d5-45d39c522dbd@aerial.cyrkarium.com
+DTSTAMP:20261026T071348Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261130
+SUMMARY:Kurs Sędziowski PFA 2026/2027
+DESCRIPTION:Organizator: Polska Federacja Aerialu\n\nSzkolenie dla przyszł
+ ych sędziów zawodów aerial prowadzone przez Polską Federację Aerialu.
+  Zapisy otwarte. Źródło: aerialpolska.pl\n\nZapisy: https://aerialpolsk
+ a.pl/kurs-sedziowski\n\nSzczegóły: https://aerial.cyrkarium.com/calendar
+ /?e=kurs-sedziowski-pfa-2026-2027-4c6b7baa
+URL:https://aerial.cyrkarium.com/calendar/?e=kurs-sedziowski-pfa-2026-2027-
+ 4c6b7baa
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Poznań
+GEO:52.4006632;16.9197326
+END:VEVENT
+BEGIN:VEVENT
+UID:e5bd9e8d-1b6c-4e9a-91a1-47ee0d480f43@aerial.cyrkarium.com
+DTSTAMP:20261202T193849Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:🎄 Mikołajkowy Aerial Meeting w AkroSPOT
+DESCRIPTION:Prowadzi: Fryderyk Adamczak\, Filip Bogusławski\n\nOrganizator
+ : AkroSPOT\n\nCześć Trenerzy instruktorzy oraz pasjonaci akrobatyki powi
+ etrznej!\nSzykujemy coś specjalnego tylko dla Was.\nBez stresu\, bez rywa
+ lizacji\, po prostu przestrzeń i czas dla Aerialowej społeczności z Poz
+ nania i okolic.\nCo w planie?\n🔹 krótkie przywitanie i prezentacja teg
+ o co mamy w planie podczas wydarzenia.\n🔹 Akrospot w wersji sportowej 
+ – pokażemy jej możliwości jako przestrzeni treningowej\n🔹 Akrospot
+  w wersji evetnowej – pokażemy\, jak nasz obiekt działa w odsłonie ev
+ ent/show.\n🎪 Aerial Open Stage\nJednym z punktów naszego wydarzenia b
+ ędzie Aerial Open Stage – przestrzeń do prezentowania własnej…\n\nZ
+ apisy: https://docs.google.com/forms/d/15akPHFWhHO6N-oJFoKUGawUT--8AEGTKPs
+ RX2Kx9V9A/viewform\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?
+ e=mikolajkowy-aerial-meeting-w-akrospot-e5bd9e8d
+URL:https://aerial.cyrkarium.com/calendar/?e=mikolajkowy-aerial-meeting-w-a
+ krospot-e5bd9e8d
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:AkroSPOT Akrobatyka Poznań Górczyn\, ul. Węglowa 1\, Poznań
+GEO:52.4082663;16.9335199
+END:VEVENT
+BEGIN:VEVENT
+UID:935f71c8-cfb9-4dfe-8b0d-cf445095f8c3@aerial.cyrkarium.com
+DTSTAMP:20261121T163106Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270621
+SUMMARY:PTAK'27 · Przegląd Tańca Akrobatycznego w Powietrzu
+DESCRIPTION:Organizator: PTAK Poznań · Polska Federacja Aerialu · KS Akr
+ o Fly\n\nSzósta edycja Przeglądu Tańca Akrobatycznego w Powietrzu w Poz
+ naniu: ostatnie kwalifikacje przed Mistrzostwami Polski PFA w sezonie 2026
+ /27\, z nowym systemem sędziowskim PFA.\n\nOprócz kwalifikacji jest Otwa
+ rta Scena dla pasjonatów akrobatyki powietrznej.\n\nRejestracja od 1 styc
+ znia 2027. Regulamin i system oceniania: aerialpolska.pl.\n\nZapisy: https
+ ://www.facebook.com/events/3113450335527785/\n\nSzczegóły: https://aeria
+ l.cyrkarium.com/calendar/?e=ptak-27-przeglad-tanca-akrobatycznego-w-powiet
+ rzu-935f71c8
+URL:https://aerial.cyrkarium.com/calendar/?e=ptak-27-przeglad-tanca-akrobat
+ ycznego-w-powietrzu-935f71c8
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Poznań
+GEO:52.4006632;16.9197326
+END:VEVENT
+END:VCALENDAR

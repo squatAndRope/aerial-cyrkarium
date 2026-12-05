@@ -1,0 +1,151 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Warszawa
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:957a2f30-0c5a-44ba-b4a0-c26b9eb12995@aerial.cyrkarium.com
+DTSTAMP:20261119T101227Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261026
+SUMMARY:Dana Auguštin - AERIAL SILKS
+DESCRIPTION:Prowadzi: Dana Auguštin\n\nOrganizator: Fundacja Cyrkarium\n\n
+ Dwa dni pracy na szarfach z artystką cyrkową z 20-letnim doświadczeniem
+  scenicznym i pedagogicznym. Każdy dzień to trzy połączone moduły: ro
+ zgrzewka mikroruchowa\, trening na szarfach i blok techniczny. Dwa różne
+  tematy — dwa różne dni.\n\nSobota 24.10\, 12:30–15:30 — Back Flag
+ \nOd przygotowań bazowych po zaawansowane warianty. Różne wejścia w ba
+ ck flag\, jego wariacje\, bezpieczna ścieżka do dynamicznych wejść. Pr
+ aca nad ustawieniem i kontrolą.\n\nNiedziela 25.10\, 10:00–13:00 — Dy
+ namika\nBells\, beats i ich warianty. Organizacja ciała\, zarządzanie mo
+ mentem\, efektywne generowanie siły. Progresje\,…\n\nZapisy: https://pr
+ etix.eu/cyrkarium/dana-augustin/\n\nSzczegóły: https://aerial.cyrkarium.
+ com/calendar/?e=dana-augustin-aerial-silks-957a2f30
+URL:https://aerial.cyrkarium.com/calendar/?e=dana-augustin-aerial-silks-957
+ a2f30
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Aerial Dance Studio\, ul. Olbrachta 48/56\, Warszawa
+GEO:52.2297;21.0122
+END:VEVENT
+BEGIN:VEVENT
+UID:3684b432-5ff0-4491-a2bf-3c4f9f7c3f61@aerial.cyrkarium.com
+DTSTAMP:20261124T131046Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:ŚWIĄTECZNE JAM SESSION
+DESCRIPTION:Prowadzi: Wydarzenie otwarte\, budujemy je wspólnie ('do forma
+ lności' Zuzanna Chlebińska)\n\nOrganizator: ZuZu SPOT\n\nCześć\, \nzap
+ raszamy do wzięcia udziału w naszym świątecznym JAM SESSON. Odbędzie 
+ się 6 grudnia w godzinach 16:00-18:00. Jest to otwarta przestrzeń z szar
+ fami\, kołami i fly pole. Super opcja do poznania nowych osób o wspólne
+ j pasji. Poziom od zera do bohatera (open). Na sali budujemy wspierającą
+  atmosferę i wzajemnie wymieniamy się ulubionymi trikami. Masz swój rek
+ wizyt? Napisz do nas na ig. @zuzu.spot i weź go ze sobą!\n\nZapisy: http
+ s://app.fitssey.com/ZuZuSPOT/backoffice.v4/schedule\n\nSzczegóły: https:
+ //aerial.cyrkarium.com/calendar/?e=swiateczne-jam-session-3684b432
+URL:https://aerial.cyrkarium.com/calendar/?e=swiateczne-jam-session-3684b43
+ 2
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:ZuZu SPOT\, Ostródzka 175\, Warszawa
+GEO:52.2333742;21.0711489
+END:VEVENT
+BEGIN:VEVENT
+UID:656701ec-0e8a-4b5e-b6b4-60f17be1976b@aerial.cyrkarium.com
+DTSTAMP:20261123T194708Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:Zima w Powietrzu · półkolonie aerial dla dzieci\, turnus I
+DESCRIPTION:Organizator: Gimnastyka Powietrzna\n\nZimowe półkolonie dla d
+ zieci i młodzieży w wieku 7–13 lat\, codziennie 9:00–17:00: nauka ta
+ ńca na szarfach i kole\, warsztaty cyrkowe\, wyjścia na kręgle i do kin
+ a\, a na koniec turnusu pokaz umiejętności.\n\nMiejsca: FLY SCHOOL (ul. 
+ Zawiszy 14)\, ul. Sokołowska 9 lok. 7 oraz Łomianki (ul. Warszawska 10).
+ \n\nCena 1050 zł za turnus: wyżywienie w ciągu dnia\, wszystkie zajęci
+ a\, atrakcje i ubezpieczenie. Rabaty dla rodzeństwa i osób\, które już
+  były na półkoloniach. Zapisy mailowo\, szczegóły na stronie organiza
+ tora.\n\nZapisy: https://gimnastykapowietrzna.pl/zima-w-powietrzu-2027/\n\
+ nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=zima-w-powietrzu-po
+ lkolonie-aerial-dla-dzieci-turn-656701ec
+URL:https://aerial.cyrkarium.com/calendar/?e=zima-w-powietrzu-polkolonie-ae
+ rial-dla-dzieci-turn-656701ec
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:FLY SCHOOL\, ul. Zawiszy 14 (też ul. Sokołowska 9 i Łomianki)\,
+  Warszawa
+GEO:52.2439833;20.9628238
+END:VEVENT
+BEGIN:VEVENT
+UID:73fe3041-6dd5-4253-ab94-6bb126a5f177@aerial.cyrkarium.com
+DTSTAMP:20261123T194708Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270213
+SUMMARY:Zima w Powietrzu · półkolonie aerial dla dzieci\, turnus II
+DESCRIPTION:Organizator: Gimnastyka Powietrzna\n\nZimowe półkolonie dla d
+ zieci i młodzieży w wieku 7–13 lat\, codziennie 9:00–17:00: nauka ta
+ ńca na szarfach i kole\, warsztaty cyrkowe\, wyjścia na kręgle i do kin
+ a\, a na koniec turnusu pokaz umiejętności.\n\nMiejsca: FLY SCHOOL (ul. 
+ Zawiszy 14) oraz ul. Sokołowska 9 lok. 7.\n\nCena 1050 zł za turnus: wy
+ żywienie w ciągu dnia\, wszystkie zajęcia\, atrakcje i ubezpieczenie. R
+ abaty dla rodzeństwa i osób\, które już były na półkoloniach. Zapis
+ y mailowo\, szczegóły na stronie organizatora.\n\nZapisy: https://gimnas
+ tykapowietrzna.pl/zima-w-powietrzu-2027/\n\nSzczegóły: https://aerial.cy
+ rkarium.com/calendar/?e=zima-w-powietrzu-polkolonie-aerial-dla-dzieci-turn
+ -73fe3041
+URL:https://aerial.cyrkarium.com/calendar/?e=zima-w-powietrzu-polkolonie-ae
+ rial-dla-dzieci-turn-73fe3041
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:FLY SCHOOL\, ul. Zawiszy 14 (też ul. Sokołowska 9)\, Warszawa
+GEO:52.2439833;20.9628238
+END:VEVENT
+BEGIN:VEVENT
+UID:3e23da38-f5b5-4615-a499-d6c1bf7ecc03@aerial.cyrkarium.com
+DTSTAMP:20261109T210437Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+SUMMARY:Kurs instruktorski Aerial Jogi – poziom 1
+DESCRIPTION:Organizator: OMG yoga & aerial / Fitology\n\nDwunastogodzinny\,
+  dwudniowy kurs instruktorski aerial jogi zakończony zadaniem zaliczeniow
+ ym. Przeznaczony dla instruktorów fitness\, jogi i tańca. Zapisy przez s
+ tronę organizatora. Źródło: omgyoga.pl\n\nZapisy: https://omgyoga.pl/k
+ urs-instruktorski-aerial-jogi-poziom-1/\n\nSzczegóły: https://aerial.cyr
+ karium.com/calendar/?e=kurs-instruktorski-aerial-jogi-poziom-1-3e23da38
+URL:https://aerial.cyrkarium.com/calendar/?e=kurs-instruktorski-aerial-jogi
+ -poziom-1-3e23da38
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:FITOLOGY\, ul. Norwida 1\, Warszawa
+GEO:52.2319581;21.0067249
+END:VEVENT
+BEGIN:VEVENT
+UID:24d9bb99-0960-4186-85c9-5295227f19d5@aerial.cyrkarium.com
+DTSTAMP:20261205T084011Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Szkolenie Aerial Yoga Restorative
+DESCRIPTION:Organizator: Fitology\n\nCzterogodzinne szkolenie (12:00–16:0
+ 0) z regeneracyjnej jogi na nisko zawieszonym hamaku. Prowadzi Monika Łaz
+ uk-Żuk\, nauczycielka aerial jogi z 10-letnim stażem. W programie prakty
+ ka\, teoria (anatomia\, przeciwwskazania\, zasady bezpieczeństwa\, metody
+ ka zajęć grupowych i indywidualnych) oraz masaż w chuście. Każdy ucze
+ stnik dostaje manual z blisko 100 pozycjami.\n\nOtwarte dla instruktorów 
+ jogi i aerial jogi oraz dla wszystkich\, którzy chcą pracować z hamakie
+ m. Koszt 590 zł. Szczegóły i kontakt do zapisów na stronie Fitology.\n
+ \nZapisy: https://fitology.pl/kurs-instruktorski-aerial-joga-restorative/\
+ n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=szkolenie-aerial-
+ yoga-restorative-24d9bb99
+URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-aerial-yoga-restorat
+ ive-24d9bb99
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Fitology\, ul. C.K. Norwida 1\, Warszawa
+GEO:52.2333742;21.0711489
+END:VEVENT
+END:VCALENDAR

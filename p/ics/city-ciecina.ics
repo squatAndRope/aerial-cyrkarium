@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Cięcina
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:0adbed03-0c01-4758-be45-eb309aad0251@aerial.cyrkarium.com
+DTSTAMP:20261127T224946Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:Projekt: SZARFA
+DESCRIPTION:Prowadzi: Filip Bogusławski\, Wiktoria Kruczek\, Magdalena Fuc
+ hs\n\nOrganizator: ART ON\n\nProjekt: SZARFA to kameralne 3 dni\, gdzie pr
+ owadzimy 8h warsztatów Aerial Silks. Przez bloki warsztatowe przeprowadzi
+  Was 3-ka Trenerów\, która starannie dobiera materiał na dwóch pozioma
+ ch - średnio-zaawansowanym oraz zaawansowanym. Ćwiczymy w nowoczesnej sa
+ li\, która zapewnia 16 stanowisk z szarfami o wys. roboczej 8-9 metrów.\
+ n\nZapisy: https://arton-studio.com/projekty/#zapisy\n\nSzczegóły: https
+ ://aerial.cyrkarium.com/calendar/?e=projekt-szarfa-0adbed03
+URL:https://aerial.cyrkarium.com/calendar/?e=projekt-szarfa-0adbed03
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Sala Sportowa SP2 w Cięcinie\, ul. Świętej Katarzyny 246\, Cię
+ cina
+GEO:49.6144759;19.1414653
+END:VEVENT
+END:VCALENDAR

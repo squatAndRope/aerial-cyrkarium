@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Gdańsk
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:2dec3e7c-56d8-4243-b48a-2e13049071fb@aerial.cyrkarium.com
+DTSTAMP:20261127T153235Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270213
+SUMMARY:Ferie zimowe 2027 w AKROline Studio · szarfy i koła dla dzieci
+DESCRIPTION:Organizator: AKROline Studio\n\nZimowe półkolonie dla dzieci 
+ i młodzieży w wieku 8–16 lat: 45 godzin opieki\, w tym ponad 10 godzin
+  zajęć w powietrzu na szarfach i kołach. Do tego taniec\, muzyka oraz n
+ inja i parkour w KolekTYw ninja na terenie stoczni.\n\nZapisy mailowo lub 
+ telefonicznie\, dane kontaktowe w poście na Instagramie studia.\n\nZapisy
+ : https://www.instagram.com/akro_line_studio/\n\nSzczegóły: https://aeri
+ al.cyrkarium.com/calendar/?e=ferie-zimowe-2027-w-akroline-studio-szarfy-i-
+ kola-2dec3e7c
+URL:https://aerial.cyrkarium.com/calendar/?e=ferie-zimowe-2027-w-akroline-s
+ tudio-szarfy-i-kola-2dec3e7c
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:AKROline Studio · KolekTYw\, ul. Malarzy 86B (stocznia)\, Gdańsk
+GEO:54.3644556;18.6443724
+END:VEVENT
+END:VCALENDAR

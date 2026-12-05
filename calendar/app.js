@@ -444,6 +444,70 @@
     });
     return b;
   }
+  // ---------------- kalendarz do subskrypcji (pliki .ics robi tools/ics.py co 6 godzin) ----------------
+  let feedsPromise = null, subDlg = null;
+  const loadFeeds = () => (feedsPromise = feedsPromise || fetch("/p/ics/feeds.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : [])).catch(() => []));
+  function feedLabel(f) {
+    if (f.group === "type") return t().types[f.value] || f.label;
+    if (f.group === "disc") return t().disciplines[f.value] || f.label;
+    if (f.group === "all") return t().subAll;
+    return f.label;
+  }
+  async function openSubscribe() {
+    const feeds = await loadFeeds();
+    if (!subDlg) {
+      subDlg = el("dialog", "details subscribe");
+      subDlg.addEventListener("click", (ev) => { if (ev.target === subDlg) subDlg.close(); });
+      subDlg.addEventListener("close", () => document.body.classList.remove("no-scroll"));
+      document.body.appendChild(subDlg);
+    }
+    const dlg = subDlg; dlg.textContent = "";
+    const inner = el("div", "details-inner");
+    const head = el("div", "card-top");
+    const h = el("h2", "ev-title", t().subTitle); h.id = "sub-title"; head.appendChild(h);
+    const x = btn("ghost details-close", null, () => dlg.close()); x.setAttribute("aria-label", t().close); x.innerHTML = CLOSE_ICON;
+    head.appendChild(x); inner.appendChild(head);
+    dlg.setAttribute("aria-labelledby", "sub-title");
+    inner.appendChild(el("p", "small", t().subLede));
+    if (!feeds.length) { inner.appendChild(el("p", "notice bad", t().errLoad || t().errSave)); dlg.appendChild(inner); document.body.classList.add("no-scroll"); dlg.showModal(); return; }
+    // wybór: wszystko / rodzaj / dyscyplina / miasto; domyślnie to, co jest teraz w filtrach
+    const sel = el("select"); sel.setAttribute("aria-label", t().subPick);
+    [["all", null], ["type", t().subByType], ["disc", t().subByDisc], ["city", t().subByCity]].forEach(([g, label]) => {
+      const items = feeds.filter((f) => f.group === g); if (!items.length) return;
+      const parent = label ? el("optgroup") : sel; if (label) { parent.label = label; sel.appendChild(parent); }
+      items.forEach((f) => { const o = el("option", null, feedLabel(f) + " (" + f.count + ")"); o.value = f.key; parent.appendChild(o); });
+    });
+    const f = state.filter, pick = (k) => feeds.find((x) => x.key === k);
+    const cur = (f.city && feeds.find((x) => x.group === "city" && x.value === f.city)) || (f.disc && pick("disc-" + f.disc)) || (f.type && pick("type-" + f.type)) || pick("all");
+    if (cur) sel.value = cur.key;
+    const field = el("label", "field"); field.appendChild(el("span", "small", t().subPick)); field.appendChild(sel); inner.appendChild(field);
+    const acts = el("div", "card-actions sub-actions");
+    const g = el("a", "btn primary", t().subGoogle + " ↗"); g.target = "_blank"; g.rel = "noopener";
+    const ap = el("a", "btn ghost", t().subApple);
+    const cp = btn("ghost", t().subCopy);
+    acts.appendChild(g); acts.appendChild(ap); acts.appendChild(cp); inner.appendChild(acts);
+    inner.appendChild(el("p", "small", t().subHint));
+    const count = (what) => { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "subskrypcja/" + what + "/" + sel.value, title: "Kalendarz do subskrypcji", event: true }); };
+    const update = () => {
+      const feed = feeds.find((x) => x.key === sel.value) || feeds[0];
+      const webcal = feed.url.replace(/^https?:/, "webcal:");
+      g.href = "https://calendar.google.com/calendar/render?cid=" + encodeURIComponent(webcal);
+      ap.href = webcal; cp.dataset.url = feed.url;
+    };
+    sel.addEventListener("change", update); update();
+    g.addEventListener("click", () => count("google")); ap.addEventListener("click", () => count("apple"));
+    cp.addEventListener("click", async () => {
+      count("link");
+      try { await navigator.clipboard.writeText(cp.dataset.url); cp.textContent = t().linkCopied; }
+      catch { window.prompt(t().copyLink, cp.dataset.url); }
+      setTimeout(() => { cp.textContent = t().subCopy; }, 2500);
+    });
+    dlg.appendChild(inner);
+    document.body.classList.add("no-scroll");
+    dlg.showModal(); x.focus();
+  }
+  $("subscribe-btn").addEventListener("click", openSubscribe);
+
   // wejście z linku do wydarzenia: otwórz jego okienko
   let openedFromLink = false;
   function openFromLink() {

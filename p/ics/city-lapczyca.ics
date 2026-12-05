@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Łapczyca
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:ff3a3d7c-2eb2-4ecc-a33f-b62fa7672262@aerial.cyrkarium.com
+DTSTAMP:20261018T081341Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Love to Fly vol. 5 · Ogólnopolski Turniej Tańca i Akrobatyki Pow
+ ietrznej
+DESCRIPTION:Organizator: Klub Sportowy Dance&Fitness House\n\nPiąta edycja
+  turnieju w Łapczycy koło Bochni.\n\nW poprzedniej edycji startowano na 
+ kole i szarfach na czterech poziomach (debiut\, amator\, amator plus\, pro
+ fesjonalista)\, a także w kategoriach open: hamak i inne formy aerial na 
+ własnym sprzęcie. Solo i duety\, od dzieci 6–9 lat po dorosłych.\n\nO
+ płata startowa: solo 280 zł do 10.12.2026\, później 300 zł\; duet 380
+  zł do 10.12.2026\, później 400 zł. Zapisy przez Competit\, liczba mie
+ jsc ograniczona.\n\nZapisy: https://competit.pl/w/4194/\n\nSzczegóły: ht
+ tps://aerial.cyrkarium.com/calendar/?e=love-to-fly-vol-5-ogolnopolski-turn
+ iej-tanca-i-akr-ff3a3d7c
+URL:https://aerial.cyrkarium.com/calendar/?e=love-to-fly-vol-5-ogolnopolski
+ -turniej-tanca-i-akr-ff3a3d7c
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hala sportowa w Łapczycy\, Łapczyca
+GEO:49.960957;20.3781439
+END:VEVENT
+END:VCALENDAR

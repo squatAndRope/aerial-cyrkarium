@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Gorzów Wielkopolski
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:9fc93a40-fd24-4336-ae65-8b9716314cc5@aerial.cyrkarium.com
+DTSTAMP:20261123T203438Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:STARCIE ANIOŁÓW · II Międzynarodowy Turniej Akrobatyki Powietrz
+ nej
+DESCRIPTION:Organizator: Flying Angels\n\nDruga edycja międzynarodowego tu
+ rnieju akrobatyki powietrznej organizowanego przez klub Flying Angels. Trz
+ y dni zawodów. Zapisy trwają od 23 października 2026. Kategorie i regul
+ amin w wydarzeniu na Facebooku.\n\nZapisy: https://www.facebook.com/events
+ /983071884841139/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e
+ =starcie-aniolow-ii-miedzynarodowy-turniej-akrobaty-9fc93a40
+URL:https://aerial.cyrkarium.com/calendar/?e=starcie-aniolow-ii-miedzynarod
+ owy-turniej-akrobaty-9fc93a40
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Szkoła Podstawowa nr 13\, ul. Szwoleżerów 2\, Gorzów Wielkopol
+ ski
+GEO:52.753457;15.2433233
+END:VEVENT
+END:VCALENDAR

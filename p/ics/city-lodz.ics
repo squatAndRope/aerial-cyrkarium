@@ -1,0 +1,504 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Łódź
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:5c359eca-93af-47a1-85e6-aee273507799@aerial.cyrkarium.com
+DTSTAMP:20261018T084233Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261123
+SUMMARY:Spotkanie Pasjonatów Tańca w Powietrzu
+DESCRIPTION:Organizator: Spotkania Pasjonatów Tańca w Powietrzu\n\nWeeken
+ d wspólnych treningów\, wymiany wiedzy i aerialowej atmosfery. Kolejna e
+ dycja po spotkaniu w Gdyni.\n\nW programie: koło (aerial hoop)\, szarfy\,
+  zdrowe i mocne barki (mobilność i przygotowanie motoryczne) oraz taniec
+  na ścianie (vertical dance). Organizatorzy sprawdzają też możliwość
+  dodania counterweight. Do tego wolna przestrzeń na trening własny i wym
+ ianę doświadczeń.\n\nSzczegółowy grafik i instruktorów organizatorzy
+  ogłoszą wkrótce. Liczba miejsc jest ograniczona\, a o rezerwacji decyd
+ uje kolejność wpłat.\n\nWydarzenie na Facebooku: https://www.facebook.c
+ om/events/1132974862484838\n\nZapisy: https://forms.gle/biJKWrKRs2kGz5XZ9\
+ n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=spotkanie-pasjona
+ tow-tanca-w-powietrzu-5c359eca
+URL:https://aerial.cyrkarium.com/calendar/?e=spotkanie-pasjonatow-tanca-w-p
+ owietrzu-5c359eca
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Łódź
+GEO:51.7592;19.456
+END:VEVENT
+BEGIN:VEVENT
+UID:da511f1b-a627-4c2d-ad2f-1f29eb6a7683@aerial.cyrkarium.com
+DTSTAMP:20261018T081208Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261123
+SUMMARY:VIII Artystyczny Turniej Aerialowy PRO
+DESCRIPTION:Organizator: Klub Sportowy Projekt Gimnastyka\n\nÓsma edycja t
+ urnieju artystycznego w Projekcie Gimnastyka\, wersja dla bardziej zaawans
+ owanych: poziomy średniozaawansowany\, pro i stars.\n\nW programie turnie
+ ju: szarfy\, koło\, pasy\, hamak\, duety\, kategoria open (inne sztuki cy
+ rkowe\, np. stanie na rękach\, trapez\, taniec)\, improwizacja i mini spe
+ ktakl. Grupy wiekowe 7–9\, 10–13\, 14–17 i 18+. Czas występu do 4:3
+ 0\, a na poziomie pro do 5:30.\n\nZapisy przez Competit zamknęły się 30
+ .09.2026\, ale warto przyjść kibicować.\n\nZapisy: https://competit.pl/
+ w/5870/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=viii-arty
+ styczny-turniej-aerialowy-pro-da511f1b
+URL:https://aerial.cyrkarium.com/calendar/?e=viii-artystyczny-turniej-aeria
+ lowy-pro-da511f1b
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Projekt Gimnastyka\, ul. Siewna 15 (Vera Sport\, I piętro)\, Łó
+ dź
+GEO:51.7592;19.456
+END:VEVENT
+BEGIN:VEVENT
+UID:2bc4febb-6741-4ab8-b019-997c21642ca3@aerial.cyrkarium.com
+DTSTAMP:20261109T210430Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261130
+SUMMARY:Szkolenie instruktorskie Aerial Hoop Basic
+DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nDwudniowe szkoleni
+ e instruktorskie z koła z legitymacją\, w małych grupach. Od 16 lat\, p
+ o co najmniej roku treningów pole lub aerial. Kolejne terminy: 16–17.01
+ \, 20–21.02\, 6–7.03 i 15–16.05.2027. Zapisy przez stronę organizat
+ ora. Źródło: flyingrose.pl\n\nZapisy: https://www.flyingrose.pl/szkolen
+ ie-instruktorskie-z-legitymacja-Aerial-Hoop-Basic\n\nSzczegóły: https://
+ aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aerial-hoop-basi
+ c-2bc4febb
+URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
+ l-hoop-basic-2bc4febb
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
+GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:edef8b6d-1933-4365-8f71-6df3ccae2f75@aerial.cyrkarium.com
+DTSTAMP:20261121T163015Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Mikołajkowe zajęcia na kole cyrkowym
+DESCRIPTION:Organizator: Lejdis Studio Open Space\n\nMikołajkowe zajęcia 
+ na kole cyrkowym w świątecznym klimacie:\n• 17:30 – lampki\n• 19:4
+ 0 – duety\n\nTego dnia studio prowadzi też mikołajkowe zajęcia pole d
+ ance. Zapisy i ceny w wydarzeniu na Facebooku.\n\nZapisy: https://www.face
+ book.com/events/1465640075546605/\n\nSzczegóły: https://aerial.cyrkarium
+ .com/calendar/?e=mikolajkowe-zajecia-na-kole-cyrkowym-edef8b6d
+URL:https://aerial.cyrkarium.com/calendar/?e=mikolajkowe-zajecia-na-kole-cy
+ rkowym-edef8b6d
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Lejdis Studio Open Space\, ul. Jaracza 40\, Łódź
+GEO:51.7744437;19.4647024
+END:VEVENT
+BEGIN:VEVENT
+UID:9a4b577a-d38c-4376-b47c-37ae022e2220@aerial.cyrkarium.com
+DTSTAMP:20261109T210439Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+SUMMARY:Szkolenie instruktorskie Aerial Silks Basic
+DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nDwudniowe szkoleni
+ e instruktorskie z szarf z legitymacją. Od 16 lat\, po co najmniej roku t
+ reningów. Kolejne terminy: 6–7.02\, 24–25.04 i 22–23.05.2027. Zapis
+ y przez stronę organizatora. Źródło: flyingrose.pl\n\nZapisy: https://
+ www.flyingrose.pl/szkolenie-instruktorskie-z-legitymacja-Aerial-Silks-Basi
+ c\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=szkolenie-instr
+ uktorskie-aerial-silks-basic-9a4b577a
+URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
+ l-silks-basic-9a4b577a
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Łódź
+GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:438abdba-7ae1-41a9-aa1c-7f438e47bb48@aerial.cyrkarium.com
+DTSTAMP:20261018T081208Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+SUMMARY:VIII Artystyczny Turniej Aerialowy BASIC
+DESCRIPTION:Organizator: Klub Sportowy Projekt Gimnastyka\n\nÓsma edycja t
+ urnieju artystycznego w Projekcie Gimnastyka\, wersja dla osób zaczynają
+ cych starty: poziomy debiut\, początkujący i początkujący plus.\n\nW p
+ rogramie turnieju: szarfy\, koło\, pasy\, hamak\, duety\, kategoria open 
+ (inne sztuki cyrkowe)\, improwizacja i mini spektakl. Grupy wiekowe 7–9\
+ , 10–13\, 14–17 i 18+. Czas występu do 4:00.\n\nZapisy przez Competit
+  zamknęły się 30.09.2026\, ale warto przyjść kibicować.\n\nZapisy: h
+ ttps://competit.pl/w/4830/\n\nSzczegóły: https://aerial.cyrkarium.com/ca
+ lendar/?e=viii-artystyczny-turniej-aerialowy-basic-438abdba
+URL:https://aerial.cyrkarium.com/calendar/?e=viii-artystyczny-turniej-aeria
+ lowy-basic-438abdba
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Projekt Gimnastyka\, ul. Siewna 15 (Vera Sport\, I piętro)\, Łó
+ dź
+GEO:51.7592;19.456
+END:VEVENT
+BEGIN:VEVENT
+UID:95b96248-d7ad-437b-b464-8bcd6accdf8d@aerial.cyrkarium.com
+DTSTAMP:20261203T133438Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+SUMMARY:MIKOŁAJKOWA SESJA ZDJĘCIOWA W LEJDIS STUDIO
+DESCRIPTION:Prowadzi: Julia Lewandoska\n\nOrganizator: Lejdis Studio\n\nPrz
+ ed nami wyjątkowy\, świąteczny czas! ✨\n\nJuż 19–20 grudnia zapras
+ zamy Was na wyjątkową mikołajkową sesję zdjęciową w Lejdis Studio! 
+ 📸\n\nPrzygotujemy dla Was magiczną atmosferę\, świąteczną scenogra
+ fię i wyjątkową oprawę\, dzięki którym będziecie mogły zatrzymać 
+ piękne chwile na wyjątkowych kadrach. ❤️\n\n\n📅 Termin: 19–20 g
+ rudnia\n📍 Miejsce: Lejdis Studio\, Łódź\n\nZapisy: https://wydarzeni
+ a.lejdisstudio.com/oferta/mikolajkowa-sesja-zdjeciowa-w-lejdis-studio-2026
+ -12-19\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=mikolajkow
+ a-sesja-zdjeciowa-w-lejdis-studio-95b96248
+URL:https://aerial.cyrkarium.com/calendar/?e=mikolajkowa-sesja-zdjeciowa-w-
+ lejdis-studio-95b96248
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Stefana Jaracza 40\, Łódź
+GEO:51.7687323;19.4569911
+END:VEVENT
+BEGIN:VEVENT
+UID:f3016e3a-d320-4bcc-ba35-ef4baa59ecba@aerial.cyrkarium.com
+DTSTAMP:20261109T184646Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270105
+SUMMARY:NEW YEAR AERIAL MEETING
+DESCRIPTION:Organizator: Fundacja Cyrkarium\n\nSTART THE NEW YEAR WITH US! 
+ The Cyrkarium Foundation invites you to the THIRD EDITION of our New Year'
+ s get-together. This time\, our special guests will be Kate and Jessica fr
+ om Ireland!\n\nGO FLY STUDIO\n📍 Starorudzka 10b\, Łódź\n\nWhat the w
+ eekend looks like\nSaturday — workshops + photo shoot included in the ti
+ cket price (3 photos per person\, a dedicated\, relaxed slot from 3.00 pm 
+ to 4.00 pm for those doing the full programme – but you can also catch t
+ he photographer throughout the day and get yourself a souvenir!)\nSunday 
+ — workshops + Aerial Challenges = competition with prizes\nMonday — a 
+ short\,…\n\nZapisy: https://pretix.eu/cyrkarium/NYAM/\n\nSzczegóły: ht
+ tps://aerial.cyrkarium.com/calendar/?e=new-year-aerial-meeting-f3016e3a
+URL:https://aerial.cyrkarium.com/calendar/?e=new-year-aerial-meeting-f3016e
+ 3a
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:GoFly Studio\, ul. Starorudzka 10b\, Łódź
+GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:9702d99f-6414-4ce3-9784-8e1321fdb936@aerial.cyrkarium.com
+DTSTAMP:20261114T193512Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:Szkolenie instruktorskie Aerial Hoop Basic
+DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nWeekendowe szkolen
+ ie instruktorskie z koła aerial na poziomie podstawowym\, zakończone cer
+ tyfikatem i legitymacją instruktora. Zajęcia w sobotę i niedzielę w go
+ dzinach 9:00–18:30. Wymagany mniej więcej roczny staż treningowy w aer
+ ialu lub pole dance\, przyjmowane są osoby od 16 lat. Grupy liczą od 4 d
+ o 10 osób. Źródło: flyingrose.pl\n\nZapisy: https://www.flyingrose.pl/
+ szkolenie-instruktorskie-z-legitymacja-Aerial-Hoop-Basic\n\nSzczegóły: h
+ ttps://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aerial-ho
+ op-basic-9702d99f
+URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
+ l-hoop-basic-9702d99f
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
+GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:635d51ef-6914-4ba8-a131-06286076169b@aerial.cyrkarium.com
+DTSTAMP:20261121T075922Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:Szkolenie instruktorskie Aerial Silks LEVEL 2
+DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nSzkolenie instrukt
+ orskie z legitymacją z szarf na poziomie średniozaawansowanym. Dwa dni p
+ o 9 godzin (9:00–18:00)\, łącznie 18 godzin z teorią\, praktyką i eg
+ zaminem. Grupy od 4 do 10 osób\, dla absolwentów rabat 100 zł. Źródł
+ o: flyingrose.pl\n\nZapisy: https://www.flyingrose.pl/szkolenie-aerial-sil
+ k-level-2\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=szkolen
+ ie-instruktorskie-aerial-silks-level-2-635d51ef
+URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
+ l-silks-level-2-635d51ef
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Cloud Dance Studio\, ul. Brukowa 6\, Łódź
+GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:503af2df-2dfe-4d2f-93d5-bcf39d80233e@aerial.cyrkarium.com
+DTSTAMP:20261114T193522Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+SUMMARY:Szkolenie instruktorskie Aerial Silks Basic
+DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nWeekendowe szkolen
+ ie instruktorskie z szarf powietrznych na poziomie podstawowym\, zakończo
+ ne certyfikatem i legitymacją instruktora. Zajęcia w sobotę i niedziel
+ ę w godzinach 9:00–18:30. Wymagany mniej więcej roczny staż treningow
+ y w aerialu lub pole dance\, przyjmowane są osoby od 16 lat. Grupy liczą
+  od 4 do 10 osób. Źródło: flyingrose.pl\n\nZapisy: https://www.flyingr
+ ose.pl/szkolenie-instruktorskie-z-legitymacja-Aerial-Silks-Basic\n\nSzczeg
+ óły: https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-a
+ erial-silks-basic-503af2df
+URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
+ l-silks-basic-503af2df
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
+GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:46dbf7f7-62b0-4533-aae2-e2765d1d6468@aerial.cyrkarium.com
+DTSTAMP:20261114T193522Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:Szkolenie instruktorskie Aerial Hoop Basic
+DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nWeekendowe szkolen
+ ie instruktorskie z koła aerial na poziomie podstawowym\, zakończone cer
+ tyfikatem i legitymacją instruktora. Zajęcia w sobotę i niedzielę w go
+ dzinach 9:00–18:30. Wymagany mniej więcej roczny staż treningowy w aer
+ ialu lub pole dance\, przyjmowane są osoby od 16 lat. Grupy liczą od 4 d
+ o 10 osób. Źródło: flyingrose.pl\n\nZapisy: https://www.flyingrose.pl/
+ szkolenie-instruktorskie-z-legitymacja-Aerial-Hoop-Basic\n\nSzczegóły: h
+ ttps://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aerial-ho
+ op-basic-46dbf7f7
+URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
+ l-hoop-basic-46dbf7f7
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
+GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:5a7f9df6-9137-464d-a8b8-d634d8130e8a@aerial.cyrkarium.com
+DTSTAMP:20261025T155207Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:I Otwarte Mistrzostwa PFA
+DESCRIPTION:Organizator: Polska Federacja Aerialu\n\nPierwsze otwarte mistr
+ zostwa Polskiej Federacji Aerialu. Zapisy wkrótce. Źródło: aerialpolsk
+ a.pl\n\nZapisy: https://aerialpolska.pl/Mistrzostwa\n\nSzczegóły: https:
+ //aerial.cyrkarium.com/calendar/?e=i-otwarte-mistrzostwa-pfa-5a7f9df6
+URL:https://aerial.cyrkarium.com/calendar/?e=i-otwarte-mistrzostwa-pfa-5a7f
+ 9df6
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Łódź
+GEO:51.7687323;19.4569911
+END:VEVENT
+BEGIN:VEVENT
+UID:39f024ed-46fe-4d58-a971-1fa75b3257ec@aerial.cyrkarium.com
+DTSTAMP:20261121T075919Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+SUMMARY:Szkolenie instruktorskie Aerial Hoop LEVEL 2
+DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nSzkolenie instrukt
+ orskie z legitymacją z koła napowietrznego na poziomie średniozaawansow
+ anym. Dwa dni w godzinach 9:00–18:00\, łącznie około 18 godzin. Źró
+ dło: flyingrose.pl\n\nZapisy: https://www.flyingrose.pl/szkolenie-aerial-
+ hoop-level-2\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=szko
+ lenie-instruktorskie-aerial-hoop-level-2-39f024ed
+URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
+ l-hoop-level-2-39f024ed
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Cloud Dance Studio\, ul. Brukowa 6\, Łódź
+GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:1472ca96-9e0c-4857-a535-3d63b6b6b2b0@aerial.cyrkarium.com
+DTSTAMP:20261123T094723Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:Vertical Play – Rope & Silks
+DESCRIPTION:Prowadzi: Emmen Jude Donnelly\, Kate Dunne\n\nOrganizator: Fund
+ acja Cyrkarium\n\nVertical Play po raz pierwszy w Polsce! Irlandzkie artys
+ tki powietrzne Emmen Jude Donnelly i Kate Dunne łączą choreografię na 
+ linie i szarfach: nowe przejścia działające na obu przyrządach\, równ
+ owaga\, skręty\, siła w odwróceniach\, węzły\, zrzuty i choreografia 
+ na rozdzielonych szarfach.\n\n4 godziny treningu dziennie\, zajęcia po an
+ gielsku. Dla osób trenujących od około pół roku do kilku lat\; bardzi
+ ej doświadczeni też znajdą wyzwania.\n\nZapisy od 4 stycznia do 5 marca
+  2027. Warsztaty ruszą przy minimum 15 osobach.\n\nZapisy: https://pretix
+ .eu/cyrkarium/vertical-play/\n\nSzczegóły: https://aerial.cyrkarium.com/
+ calendar/?e=vertical-play-rope-silks-1472ca96
+URL:https://aerial.cyrkarium.com/calendar/?e=vertical-play-rope-silks-1472c
+ a96
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:GoFly Studio\, ul. Starorudzka 10b\, Łódź
+GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:19470126-8397-4302-a943-00a862cb36d2@aerial.cyrkarium.com
+DTSTAMP:20261025T155209Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:Kurs Trenerski PFA
+DESCRIPTION:Organizator: Polska Federacja Aerialu\n\nSzkolenie trenerskie P
+ olskiej Federacji Aerialu. Szczegóły i zapisy wkrótce. Źródło: aeria
+ lpolska.pl\n\nZapisy: https://aerialpolska.pl/kalendarz/\n\nSzczegóły: h
+ ttps://aerial.cyrkarium.com/calendar/?e=kurs-trenerski-pfa-19470126
+URL:https://aerial.cyrkarium.com/calendar/?e=kurs-trenerski-pfa-19470126
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Łódź
+GEO:51.7687323;19.4569911
+END:VEVENT
+BEGIN:VEVENT
+UID:bd1b98f0-d871-407f-b635-1822ef0191d3@aerial.cyrkarium.com
+DTSTAMP:20261114T193521Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270426
+SUMMARY:Szkolenie instruktorskie Aerial Silks Basic
+DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nWeekendowe szkolen
+ ie instruktorskie z szarf powietrznych na poziomie podstawowym\, zakończo
+ ne certyfikatem i legitymacją instruktora. Zajęcia w sobotę i niedziel
+ ę w godzinach 9:00–18:30. Wymagany mniej więcej roczny staż treningow
+ y w aerialu lub pole dance\, przyjmowane są osoby od 16 lat. Grupy liczą
+  od 4 do 10 osób. Źródło: flyingrose.pl\n\nZapisy: https://www.flyingr
+ ose.pl/szkolenie-instruktorskie-z-legitymacja-Aerial-Silks-Basic\n\nSzczeg
+ óły: https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-a
+ erial-silks-basic-bd1b98f0
+URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
+ l-silks-basic-bd1b98f0
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
+GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:350c85b2-6622-4f87-90a1-671b4d450848@aerial.cyrkarium.com
+DTSTAMP:20261114T193519Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270517
+SUMMARY:Szkolenie instruktorskie Aerial Hoop Basic
+DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nWeekendowe szkolen
+ ie instruktorskie z koła aerial na poziomie podstawowym\, zakończone cer
+ tyfikatem i legitymacją instruktora. Zajęcia w sobotę i niedzielę w go
+ dzinach 9:00–18:30. Wymagany mniej więcej roczny staż treningowy w aer
+ ialu lub pole dance\, przyjmowane są osoby od 16 lat. Grupy liczą od 4 d
+ o 10 osób. Źródło: flyingrose.pl\n\nZapisy: https://www.flyingrose.pl/
+ szkolenie-instruktorskie-z-legitymacja-Aerial-Hoop-Basic\n\nSzczegóły: h
+ ttps://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aerial-ho
+ op-basic-350c85b2
+URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
+ l-hoop-basic-350c85b2
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
+GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:3b4a2a5c-1c7d-4bb3-be8b-a457fb66a017@aerial.cyrkarium.com
+DTSTAMP:20261114T193516Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270524
+SUMMARY:Szkolenie instruktorskie Aerial Silks Basic
+DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nWeekendowe szkolen
+ ie instruktorskie z szarf powietrznych na poziomie podstawowym\, zakończo
+ ne certyfikatem i legitymacją instruktora. Zajęcia w sobotę i niedziel
+ ę w godzinach 9:00–18:30. Wymagany mniej więcej roczny staż treningow
+ y w aerialu lub pole dance\, przyjmowane są osoby od 16 lat. Grupy liczą
+  od 4 do 10 osób. Źródło: flyingrose.pl\n\nZapisy: https://www.flyingr
+ ose.pl/szkolenie-instruktorskie-z-legitymacja-Aerial-Silks-Basic\n\nSzczeg
+ óły: https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-a
+ erial-silks-basic-3b4a2a5c
+URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
+ l-silks-basic-3b4a2a5c
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
+GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:43823f2b-9be4-47ae-8fbe-1146c81d267d@aerial.cyrkarium.com
+DTSTAMP:20261129T171423Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:IX Artystyczny Turniej Aerialowy Pro
+DESCRIPTION:Organizator: Projekt Gimnastyka\n\nTurniej w kategorii PRO. Jed
+ en z pierwszych turniejów w nowym systemie punktacji PFA. Poziom startu u
+ stalany jest na podstawie karty występu: wybierasz ART albo SPORT i wpisu
+ jesz planowane figury. Punkty z trzech startów w sezonie decydują o kate
+ gorii na wrześniowych II Mistrzostwach PFA.\n\nMogą startować zawodnicy
+  zrzeszeni w PFA (miejsca gwarantowane) i niezrzeszeni (w miarę wolnych m
+ iejsc).\n\nZapisy wyłącznie przez panel.aerialpolska.pl. Regulamin i kom
+ unikat organizacyjny na stronie turnieju\, zasady oceniania na aerialpolsk
+ a.pl/dokumenty.\n\nZapisy: https://www.projektgimnastyka.pl/artystyczny-tu
+ rniej-aerialowy/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=
+ ix-artystyczny-turniej-aerialowy-pro-43823f2b
+URL:https://aerial.cyrkarium.com/calendar/?e=ix-artystyczny-turniej-aerialo
+ wy-pro-43823f2b
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Projekt Gimnastyka\, ul. Siewna 15 (Vera Sport\, I piętro)\, Łó
+ dź
+GEO:51.7592;19.456
+END:VEVENT
+BEGIN:VEVENT
+UID:509f4b10-caff-4605-aacc-1269a59787f5@aerial.cyrkarium.com
+DTSTAMP:20261129T171423Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:IX Artystyczny Turniej Aerialowy Basic
+DESCRIPTION:Organizator: Projekt Gimnastyka\n\nTurniej w kategorii BASIC. J
+ eden z pierwszych turniejów w nowym systemie punktacji PFA. Poziom startu
+  ustalany jest na podstawie karty występu: wybierasz ART albo SPORT i wpi
+ sujesz planowane figury. Punkty z trzech startów w sezonie decydują o ka
+ tegorii na wrześniowych II Mistrzostwach PFA.\n\nMogą startować zawodni
+ cy zrzeszeni w PFA (miejsca gwarantowane) i niezrzeszeni (w miarę wolnych
+  miejsc).\n\nZapisy wyłącznie przez panel.aerialpolska.pl. Regulamin i k
+ omunikat organizacyjny na stronie turnieju\, zasady oceniania na aerialpol
+ ska.pl/dokumenty.\n\nZapisy: https://www.projektgimnastyka.pl/artystyczny-
+ turniej-aerialowy/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?
+ e=ix-artystyczny-turniej-aerialowy-basic-509f4b10
+URL:https://aerial.cyrkarium.com/calendar/?e=ix-artystyczny-turniej-aerialo
+ wy-basic-509f4b10
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Projekt Gimnastyka\, ul. Siewna 15 (Vera Sport\, I piętro)\, Łó
+ dź
+GEO:51.7592;19.456
+END:VEVENT
+BEGIN:VEVENT
+UID:ca1c6083-639b-4418-a55e-82bfc250967a@aerial.cyrkarium.com
+DTSTAMP:20261025T155216Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271122
+SUMMARY:X Artystyczny Turniej Aerialowy Pro
+DESCRIPTION:Organizator: Projekt Gimnastyka\n\nTurniej w kategorii Pro\, kw
+ alifikacje do II Mistrzostw PFA. Zapisy wkrótce. Źródło: aerialpolska.
+ pl\n\nZapisy: https://www.projektgimnastyka.pl/artystyczny-turniej-aerialo
+ wy/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=x-artystyczny
+ -turniej-aerialowy-pro-ca1c6083
+URL:https://aerial.cyrkarium.com/calendar/?e=x-artystyczny-turniej-aerialow
+ y-pro-ca1c6083
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Łódź
+GEO:51.7687323;19.4569911
+END:VEVENT
+BEGIN:VEVENT
+UID:0d119358-a242-472c-8a15-fba6521a33c1@aerial.cyrkarium.com
+DTSTAMP:20261025T155217Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271213
+SUMMARY:X Artystyczny Turniej Aerialowy Basic
+DESCRIPTION:Organizator: Projekt Gimnastyka\n\nTurniej w kategorii Basic\, 
+ kwalifikacje do II Mistrzostw PFA. Zapisy wkrótce. Źródło: aerialpolsk
+ a.pl\n\nZapisy: https://www.projektgimnastyka.pl/artystyczny-turniej-aeria
+ lowy/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=x-artystycz
+ ny-turniej-aerialowy-basic-0d119358
+URL:https://aerial.cyrkarium.com/calendar/?e=x-artystyczny-turniej-aerialow
+ y-basic-0d119358
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Łódź
+GEO:51.7687323;19.4569911
+END:VEVENT
+END:VCALENDAR

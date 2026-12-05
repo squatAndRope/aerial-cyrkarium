@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Bielany Wrocławskie
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:c3391d24-b8b3-42b8-b8ae-7f0d69559f41@aerial.cyrkarium.com
+DTSTAMP:20261119T101227Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Warsztaty szarfowe z Oleną Hawran
+DESCRIPTION:Prowadzi: Olena Hawran\n\nOrganizator: Grupa Magnifica · Centr
+ um Aerial Circus\n\nMikołajkowe warsztaty na szarfie z Oleną Hawran: wyc
+ howanką Ocelot Foundation w Legnicy\, artystką występującą w Szwajcar
+ ii\, Niemczech i na Węgrzech\, prowadzącą własną szkołę akrobatyki 
+ powietrznej w Przemyślu.\n\nNowe elementy\, dynamiczne triki\, technika w
+ ybicia\, kontrola ciała w ruchu\, płynne przejścia i widowiskowe sekwen
+ cje.\n\nBloki do wyboru:\n• 10:00–12:00 Blok I: poziom średniozaawans
+ owany i zaawansowany.\n• 12:15–14:15 Blok II: dla trenerów\, dodatkow
+ o asekuracja w dynamice.\n• 14:45–16:45 Blok III: młodzież 10–16 l
+ at\, która wchodzi na szarfę nakrywką\, ale nie jest jeszcze…\n\nZapi
+ sy: https://www.facebook.com/grupamagnifica\n\nSzczegóły: https://aerial
+ .cyrkarium.com/calendar/?e=warsztaty-szarfowe-z-olena-hawran-c3391d24
+URL:https://aerial.cyrkarium.com/calendar/?e=warsztaty-szarfowe-z-olena-haw
+ ran-c3391d24
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Centrum Aerial Circus\, ul. Wrocławska 7\, Bielany Wrocławskie
+GEO:51.0418903;16.9706201
+END:VEVENT
+END:VCALENDAR

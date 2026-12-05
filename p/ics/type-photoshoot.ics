@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Sesje zdjęciowe
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:d750e2fe-4707-4d6f-8c81-016940e66774@aerial.cyrkarium.com
+DTSTAMP:20261119T101227Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Sesja zdjęciowa jesienna - koło\, szarfa\, flying pole
+DESCRIPTION:Prowadzi: Zuza Libera\n\nOrganizator: Aerial Moon Studio\n\n
+ 🗓️ 25.10.2026r. odbędzie się kolejna już\, aerialowa sesja zdjęci
+ owa w jesiennym klimacie 📸🍁 \n✨ Tym razem do wyboru będą 3\, a n
+ ie 2 sprzęty\, na których będzie można zrobić sobie zdjęcia 📸 \n-
+  koło 💫 \n- szarfa 🎀 \n- latająca rurka\, czyli flying pole 🪄 \
+ n\n❗️Jak zawsze\, zapisujemy tylko po 3 osoby na godzinę\, aby każda
+  miała czas na zapozowanie w ulubionych figurach ✨ \n\n🧚🏻‍♀
+ ️ Na miejscu będzie doświadczona instruktorka Zuza Libera\, która bę
+ dzie Was wspierać na sprzęcie\, pomagać oraz dokręcać w stronę obiek
+ tywu tak\, aby każda figura była ujęta z jak najlepszej strony 😍 \n\
+ n💰280zł \nW cenie otrzymujecie…\n\nZapisy: https://www.instagram.com
+ /marlee.portraits/p/DeJ1BcfCw7q/\n\nSzczegóły: https://aerial.cyrkarium.
+ com/calendar/?e=sesja-zdjeciowa-jesienna-kolo-szarfa-flying-pole-d750e2fe
+URL:https://aerial.cyrkarium.com/calendar/?e=sesja-zdjeciowa-jesienna-kolo-
+ szarfa-flying-pole-d750e2fe
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
+GEO:51.1263106;16.9781963
+END:VEVENT
+BEGIN:VEVENT
+UID:782080a4-a836-4ceb-b240-3c646232692e@aerial.cyrkarium.com
+DTSTAMP:20261123T194708Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Świąteczno-noworoczna sesja zdjęciowa na kole
+DESCRIPTION:Organizator: Space.Gym&Aerial\n\nZłota sesja zdjęciowa w świ
+ ąteczno-noworocznym klimacie na kole (aerial hoop). Start o 9:00.\n\nCena
+ : 90 zł za 3 ujęcia. Tego dnia studio robi też sesję na rurze. Zapisy 
+ przez Instagram studia.\n\nZapisy: https://www.instagram.com/space_gym_aer
+ ial/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=swiateczno-n
+ oworoczna-sesja-zdjeciowa-na-kole-782080a4
+URL:https://aerial.cyrkarium.com/calendar/?e=swiateczno-noworoczna-sesja-zd
+ jeciowa-na-kole-782080a4
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Space.Gym&Aerial\, ul. Portowa 5\, Grudziądz
+GEO:53.4884384;18.7458507
+END:VEVENT
+BEGIN:VEVENT
+UID:95b96248-d7ad-437b-b464-8bcd6accdf8d@aerial.cyrkarium.com
+DTSTAMP:20261203T133438Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+SUMMARY:MIKOŁAJKOWA SESJA ZDJĘCIOWA W LEJDIS STUDIO
+DESCRIPTION:Prowadzi: Julia Lewandoska\n\nOrganizator: Lejdis Studio\n\nPrz
+ ed nami wyjątkowy\, świąteczny czas! ✨\n\nJuż 19–20 grudnia zapras
+ zamy Was na wyjątkową mikołajkową sesję zdjęciową w Lejdis Studio! 
+ 📸\n\nPrzygotujemy dla Was magiczną atmosferę\, świąteczną scenogra
+ fię i wyjątkową oprawę\, dzięki którym będziecie mogły zatrzymać 
+ piękne chwile na wyjątkowych kadrach. ❤️\n\n\n📅 Termin: 19–20 g
+ rudnia\n📍 Miejsce: Lejdis Studio\, Łódź\n\nZapisy: https://wydarzeni
+ a.lejdisstudio.com/oferta/mikolajkowa-sesja-zdjeciowa-w-lejdis-studio-2026
+ -12-19\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=mikolajkow
+ a-sesja-zdjeciowa-w-lejdis-studio-95b96248
+URL:https://aerial.cyrkarium.com/calendar/?e=mikolajkowa-sesja-zdjeciowa-w-
+ lejdis-studio-95b96248
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Stefana Jaracza 40\, Łódź
+GEO:51.7687323;19.4569911
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,148 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Lina
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:4c6b7baa-838e-4600-a7d5-45d39c522dbd@aerial.cyrkarium.com
+DTSTAMP:20261026T071348Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261130
+SUMMARY:Kurs Sędziowski PFA 2026/2027
+DESCRIPTION:Organizator: Polska Federacja Aerialu\n\nSzkolenie dla przyszł
+ ych sędziów zawodów aerial prowadzone przez Polską Federację Aerialu.
+  Zapisy otwarte. Źródło: aerialpolska.pl\n\nZapisy: https://aerialpolsk
+ a.pl/kurs-sedziowski\n\nSzczegóły: https://aerial.cyrkarium.com/calendar
+ /?e=kurs-sedziowski-pfa-2026-2027-4c6b7baa
+URL:https://aerial.cyrkarium.com/calendar/?e=kurs-sedziowski-pfa-2026-2027-
+ 4c6b7baa
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Poznań
+GEO:52.4006632;16.9197326
+END:VEVENT
+BEGIN:VEVENT
+UID:e5bd9e8d-1b6c-4e9a-91a1-47ee0d480f43@aerial.cyrkarium.com
+DTSTAMP:20261202T193849Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:🎄 Mikołajkowy Aerial Meeting w AkroSPOT
+DESCRIPTION:Prowadzi: Fryderyk Adamczak\, Filip Bogusławski\n\nOrganizator
+ : AkroSPOT\n\nCześć Trenerzy instruktorzy oraz pasjonaci akrobatyki powi
+ etrznej!\nSzykujemy coś specjalnego tylko dla Was.\nBez stresu\, bez rywa
+ lizacji\, po prostu przestrzeń i czas dla Aerialowej społeczności z Poz
+ nania i okolic.\nCo w planie?\n🔹 krótkie przywitanie i prezentacja teg
+ o co mamy w planie podczas wydarzenia.\n🔹 Akrospot w wersji sportowej 
+ – pokażemy jej możliwości jako przestrzeni treningowej\n🔹 Akrospot
+  w wersji evetnowej – pokażemy\, jak nasz obiekt działa w odsłonie ev
+ ent/show.\n🎪 Aerial Open Stage\nJednym z punktów naszego wydarzenia b
+ ędzie Aerial Open Stage – przestrzeń do prezentowania własnej…\n\nZ
+ apisy: https://docs.google.com/forms/d/15akPHFWhHO6N-oJFoKUGawUT--8AEGTKPs
+ RX2Kx9V9A/viewform\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?
+ e=mikolajkowy-aerial-meeting-w-akrospot-e5bd9e8d
+URL:https://aerial.cyrkarium.com/calendar/?e=mikolajkowy-aerial-meeting-w-a
+ krospot-e5bd9e8d
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:AkroSPOT Akrobatyka Poznań Górczyn\, ul. Węglowa 1\, Poznań
+GEO:52.4082663;16.9335199
+END:VEVENT
+BEGIN:VEVENT
+UID:9c870ff2-42e3-4b9a-b0b0-94dcdc8daf48@aerial.cyrkarium.com
+DTSTAMP:20261018T091704Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261214
+SUMMARY:II Międzynarodowe Artystyczne Zawody Akrobatyki Powietrznej FLYVOL
+ UTION 2026
+DESCRIPTION:Organizator: Klub Sportowy Em Ka Fly\n\nFLYVOLUTION 2026 ✨ Mi
+ ędzynarodowe Artystyczne Zawody Akrobatyki Powietrznej\, które łączą 
+ pasję\, talent i emocje! 🪽💗 To nie tylko rywalizacja\, ale także s
+ zansa na zdobycie kwalifikacji do Pucharu Świata we Włoszech i reprezent
+ owanie swoich umiejętności na międzynarodowej scenie! 🌍🏆\n\nZapis
+ y: http://panel.emkafly.pl/login.php?fbclid=IwZnRzaAVBbZRwZG9mBGV4dG4DYWVt
+ AjExAHNydGMGYXBwX2lkDzQzNzYyNjMxNjk3Mzc4OAABHvpd84bbFtd1LSMp3gWAh95w6qDlAQ
+ 0IbPLzCI_lHoTkIsF0FMaQhfTF5pyq_aem_GMh8JyHN9HabQUVKRwpDLA\n\nSzczegóły: 
+ https://aerial.cyrkarium.com/calendar/?e=ii-miedzynarodowe-artystyczne-zaw
+ ody-akrobatyki-po-9c870ff2
+URL:https://aerial.cyrkarium.com/calendar/?e=ii-miedzynarodowe-artystyczne-
+ zawody-akrobatyki-po-9c870ff2
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hala Widowiskowo-Sportowa w Kleczewie  ul. Białobrodzka 33 (62-54
+ 0 Kleczew)\, Kleczew
+GEO:52.3707265;18.1779886
+END:VEVENT
+BEGIN:VEVENT
+UID:f3016e3a-d320-4bcc-ba35-ef4baa59ecba@aerial.cyrkarium.com
+DTSTAMP:20261109T184646Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270105
+SUMMARY:NEW YEAR AERIAL MEETING
+DESCRIPTION:Organizator: Fundacja Cyrkarium\n\nSTART THE NEW YEAR WITH US! 
+ The Cyrkarium Foundation invites you to the THIRD EDITION of our New Year'
+ s get-together. This time\, our special guests will be Kate and Jessica fr
+ om Ireland!\n\nGO FLY STUDIO\n📍 Starorudzka 10b\, Łódź\n\nWhat the w
+ eekend looks like\nSaturday — workshops + photo shoot included in the ti
+ cket price (3 photos per person\, a dedicated\, relaxed slot from 3.00 pm 
+ to 4.00 pm for those doing the full programme – but you can also catch t
+ he photographer throughout the day and get yourself a souvenir!)\nSunday 
+ — workshops + Aerial Challenges = competition with prizes\nMonday — a 
+ short\,…\n\nZapisy: https://pretix.eu/cyrkarium/NYAM/\n\nSzczegóły: ht
+ tps://aerial.cyrkarium.com/calendar/?e=new-year-aerial-meeting-f3016e3a
+URL:https://aerial.cyrkarium.com/calendar/?e=new-year-aerial-meeting-f3016e
+ 3a
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:GoFly Studio\, ul. Starorudzka 10b\, Łódź
+GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:2abafc61-683b-4320-94fc-5889eee5f895@aerial.cyrkarium.com
+DTSTAMP:20261119T101227Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+SUMMARY:Dynamic Technique & Entangled Sequences - Rope & Silks
+DESCRIPTION:Prowadzi: Clara Larcher\, Pritta Rajoy\n\nOrganizator: Fundacja
+  Cyrkarium\n\nWeekendowe warsztaty na linie i szarfach z Clarą Larcher i 
+ Prittą Rajoy: dynamika i splątane sekwencje. Dla doświadczonych\, wymag
+ any invert i hip key. Sobota 15:00–20:30\, niedziela 10:00–15:30. Zaj
+ ęcia po angielsku. Źródło: pretix.eu\n\nZapisy: https://pretix.eu/cyrk
+ arium/clara-prritta/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar
+ /?e=dynamic-technique-entangled-sequences-rope-silks-2abafc61
+URL:https://aerial.cyrkarium.com/calendar/?e=dynamic-technique-entangled-se
+ quences-rope-silks-2abafc61
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Akademia Akrobatyki Powietrznej\, Przedwiośnie 5A\, Wrocław
+GEO:51.1089776;17.0326689
+END:VEVENT
+BEGIN:VEVENT
+UID:1472ca96-9e0c-4857-a535-3d63b6b6b2b0@aerial.cyrkarium.com
+DTSTAMP:20261123T094723Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:Vertical Play – Rope & Silks
+DESCRIPTION:Prowadzi: Emmen Jude Donnelly\, Kate Dunne\n\nOrganizator: Fund
+ acja Cyrkarium\n\nVertical Play po raz pierwszy w Polsce! Irlandzkie artys
+ tki powietrzne Emmen Jude Donnelly i Kate Dunne łączą choreografię na 
+ linie i szarfach: nowe przejścia działające na obu przyrządach\, równ
+ owaga\, skręty\, siła w odwróceniach\, węzły\, zrzuty i choreografia 
+ na rozdzielonych szarfach.\n\n4 godziny treningu dziennie\, zajęcia po an
+ gielsku. Dla osób trenujących od około pół roku do kilku lat\; bardzi
+ ej doświadczeni też znajdą wyzwania.\n\nZapisy od 4 stycznia do 5 marca
+  2027. Warsztaty ruszą przy minimum 15 osobach.\n\nZapisy: https://pretix
+ .eu/cyrkarium/vertical-play/\n\nSzczegóły: https://aerial.cyrkarium.com/
+ calendar/?e=vertical-play-rope-silks-1472ca96
+URL:https://aerial.cyrkarium.com/calendar/?e=vertical-play-rope-silks-1472c
+ a96
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:GoFly Studio\, ul. Starorudzka 10b\, Łódź
+GEO:51.7728245;19.478486
+END:VEVENT
+END:VCALENDAR
