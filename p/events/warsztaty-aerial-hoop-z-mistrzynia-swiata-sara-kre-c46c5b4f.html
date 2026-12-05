@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Unbounded:wght@300;500;700&display=swap">
   <!-- Po każdej zmianie w styles.css, i18n.js albo app.js podbij V we wszystkich trzech miejscach (ta sama liczba). -->
-  <link rel="stylesheet" href="styles.css?v=39">
+  <link rel="stylesheet" href="styles.css?v=40">
   <meta property="og:image:alt" content="Warsztaty Aerial Hoop z Mistrzynią Świata Sarą Kreis, 16 sty 2027 · Ząbkowice Śląskie · warsztaty">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "Warsztaty Aerial Hoop z Mistrzynią Świata Sarą Kreis", "url": "https://aerial.cyrkarium.com/calendar/?e=warsztaty-aerial-hoop-z-mistrzynia-swiata-sara-kre-c46c5b4f", "image": "https://aerial.cyrkarium.com/p/og/events/warsztaty-aerial-hoop-z-mistrzynia-swiata-sara-kre-c46c5b4f.jpg", "startDate": "2027-01-16", "endDate": "2027-01-16", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "description": "Warsztaty na kole aerial z mistrzynią świata Sarą Kreis w studiu Słowianka w Ząbkowicach Śląskich. Sobota, 10:00–18:00. Studio zaprasza wszystkich pasjonatów aerial hoop. Szczegóły i zapisy u organizatorów (wydarzenie na Facebooku studia).", "location": {"@type": "Place", "name": "SŁOWIANKA Studio Pole Dance, pl. Marii Skłodowskiej-Curie 1", "address": {"@type": "PostalAddress", "addressLocality": "Ząbkowice Śląskie", "addressCountry": "PL"}}, "performer": [{"@type": "Person", "name": "Sara Kreis"}], "organizer": {"@type": "Organization", "name": "SŁOWIANKA Studio Pole Dance i Beti Hadej", "url": "https://aerial.cyrkarium.com/studios/slowianka-studio-pole-dance-zabkowice-slaskie"}}</script>
   <!-- wygenerowane przez tools/prerender.py, nie edytuj ręcznie -->
@@ -111,6 +111,7 @@
       </div>
       <div class="filters-foot">
         <label class="toggle"><input type="checkbox" id="f-past"> <span data-i="showPast"></span></label>
+        <button type="button" class="btn ghost subscribe-btn" id="subscribe-btn"><span aria-hidden="true">📅</span> <span data-i="subscribeBtn"></span></button>
         <div class="segmented" id="mode-switch" role="group" aria-label="Widok / View" data-aria="ariaView"></div>
       </div>
     </div>
@@ -198,8 +199,8 @@
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <script src="config.js"></script>
-<script src="i18n.js?v=41"></script>
-<script src="app.js?v=41"></script>
+<script src="i18n.js?v=42"></script>
+<script src="app.js?v=42"></script>
 <!-- statystyki odwiedzin bez cookies (GoatCounter, panel: aerial-cyrkarium.goatcounter.com) -->
 <script data-goatcounter="https://aerial-cyrkarium.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
