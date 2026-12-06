@@ -4,7 +4,7 @@
   "group": "all",
   "value": "",
   "label": "Wszystkie wydarzenia",
-  "count": 65,
+  "count": 63,
   "url": "https://aerial.cyrkarium.com/calendar/feed/all.ics"
  },
  {
@@ -20,7 +20,7 @@
   "group": "type",
   "value": "workshop",
   "label": "Warsztaty",
-  "count": 16,
+  "count": 14,
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-workshop.ics"
  },
  {
@@ -76,7 +76,7 @@
   "group": "disc",
   "value": "hoop",
   "label": "Koło",
-  "count": 36,
+  "count": 35,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hoop.ics"
  },
  {
@@ -84,7 +84,7 @@
   "group": "disc",
   "value": "silks",
   "label": "Szarfy",
-  "count": 36,
+  "count": 34,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-silks.ics"
  },
  {
@@ -100,7 +100,7 @@
   "group": "disc",
   "value": "hammock",
   "label": "Hamak",
-  "count": 9,
+  "count": 8,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hammock.ics"
  },
  {
@@ -126,14 +126,6 @@
   "label": "Wiszenie na włosach",
   "count": 2,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hair.ics"
- },
- {
-  "key": "city-bielany-wroclawskie",
-  "group": "city",
-  "value": "Bielany Wrocławskie",
-  "label": "Bielany Wrocławskie",
-  "count": 1,
-  "url": "https://aerial.cyrkarium.com/calendar/feed/city-bielany-wroclawskie.ics"
  },
  {
   "key": "city-ciecina",
@@ -332,7 +324,7 @@
   "group": "city",
   "value": "Wrocław",
   "label": "Wrocław",
-  "count": 8,
+  "count": 7,
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-wroclaw.ics"
  },
  {
