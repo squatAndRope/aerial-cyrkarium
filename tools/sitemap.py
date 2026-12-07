@@ -33,6 +33,15 @@ for ev in get("events", "id,title,date_end,date_start,updated_at", order="date_s
     if (ev.get("date_end") or ev.get("date_start") or "") >= today:
         param = "-".join(x for x in [slugify(ev["title"] or "")[:50].rstrip("-"), ev["id"][:8]] if x)
         urls.append((f"{SITE}/calendar/?e={param}", day(ev["updated_at"]), "0.6"))
+# prowadzący (link jak w kalendarzu: /calendar/?with=<slug>); data = najnowsza zmiana ich wydarzeń
+people = {}
+for ev in get("events", "instructors,updated_at", order="date_start"):
+    for name in ev.get("instructors") or []:
+        key = slugify(name or "")
+        if key:
+            people[key] = max(people.get(key, ""), day(ev["updated_at"]))
+for key, mod in sorted(people.items()):
+    urls.append((f"{SITE}/calendar/?with={key}", mod, "0.5"))
 
 xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for loc, mod, pri in urls:

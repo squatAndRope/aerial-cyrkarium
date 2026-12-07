@@ -4,6 +4,7 @@
 #   p/studios/<slug>.html, p/makers/<slug>.html  kopia index.html z nazwą, miastem, opisem,
 #                                                 adresem kanonicznym i danymi dla Google w nagłówku
 #   p/og/studios/<slug>.jpg, p/og/makers/<slug>.jpg  obrazek podglądu 1200×630 (logo albo pierwsza litera)
+#   p/events/<…>.html, p/people/<slug>.html       wydarzenia i prowadzący (podawane pod /calendar/?e= i ?with=)
 # .htaccess podaje te pliki pod zwykłymi adresami (/studios/<slug>), a strona działa dalej
 # tak samo, bo to ten sam index.html. Pliki usuniętych wpisów są kasowane.
 #
@@ -340,6 +341,43 @@ for ev in events:
     changed += write(OUT / "events" / f"{param}.html",
                      page(f"{ev['title']} · {line2} · Aerial w Polsce", desc, url, img, f"{ev['title']}, {line2}", ld, CAL_TEMPLATE, body))
 
+# prowadzący: /calendar/?with=<slug> → lista wszystkich wydarzeń tej osoby (tylko imię i nazwisko z wydarzeń,
+# bez zdjęć i kontaktów; profil z opisem i zdjęciem instruktor może kiedyś uzupełnić sam)
+today = datetime.date.today().isoformat()
+people = {}
+for ev in get("events", "id,title,type,date_start,date_end,city,instructors,cancelled_at", order="date_start"):
+    for name in dict.fromkeys(x.strip() for x in (ev.get("instructors") or []) if x and x.strip()):
+        key = slugify(name)
+        if key:
+            people.setdefault(key, {"name": name, "events": []})["events"].append(ev)
+for key, person in people.items():
+    name, evs = person["name"], person["events"]
+    up = [e for e in evs if (e.get("date_end") or e["date_start"]) >= today]
+    past = [e for e in evs if (e.get("date_end") or e["date_start"]) < today][::-1]
+    n = len(evs)
+    url = f"{SITE}/calendar/?with={key}"
+    line2 = f"{n} {plural_pl(n, 'wydarzenie', 'wydarzenia', 'wydarzeń')} aerial w kalendarzu"
+    cities_ = list(dict.fromkeys(e["city"] for e in evs if e.get("city")))
+    desc = short(f"{name}: warsztaty i wydarzenia aerial" + (f" ({', '.join(cities_[:4])})" if cities_ else "")
+                 + (f". Najbliższe: {up[0]['title']}, {when(up[0]['date_start'], up[0].get('date_end'))}." if up else "."), 200)
+    img = f"{SITE}/p/og/people/{key}.jpg"
+    ld = {"@context": "https://schema.org", "@type": "Person", "name": name, "url": url}
+
+    def item(e):
+        param = "-".join(x for x in [slugify(e["title"] or "")[:50].rstrip("-"), e["id"][:8]] if x)
+        bits = [when(e["date_start"], e.get("date_end")), e.get("city"), "odwołane" if e.get("cancelled_at") else ""]
+        return f'<li>{a(f"/calendar/?e={param}", e["title"])} · {esc(" · ".join(b for b in bits if b))}</li>'
+    changed += og_image("people", key, name, line2, None)
+    body = static_block([
+        f"<h1>{esc(name)}</h1>",
+        f"<p>Warsztaty i wydarzenia aerial, które prowadzi {esc(name)}.</p>",
+        ("<h2>Nadchodzące</h2><ul>" + "".join(item(e) for e in up) + "</ul>") if up else "",
+        ("<h2>Minione</h2><ul>" + "".join(item(e) for e in past) + "</ul>") if past else "",
+        f"<p>{a('/calendar/', 'Kalendarz wydarzeń aerial')} · {a('/studios/', 'Mapa studiów aerial')}</p>",
+    ])
+    changed += write(OUT / "people" / f"{key}.html",
+                     page(f"{name} · warsztaty aerial · Aerial w Polsce", desc, url, img, f"{name}, {line2}", ld, CAL_TEMPLATE, body))
+
 makers = get("makers", "id,name,city,products,description,website_url,shop_url,instagram_url,facebook_url,logo_path")
 for m in makers:
     slug = maker_slug(makers, m)
@@ -371,7 +409,7 @@ changed += write(MANIFEST, (json.dumps(new_manifest, ensure_ascii=False, indent=
 # pliki po usuniętych albo przemianowanych wpisach
 removed = 0
 for f in OUT.rglob("*"):
-    if f.is_file() and f not in written:
+    if f.is_file() and f not in written and "ics" not in f.relative_to(OUT).parts[:1]:  # p/ics robi tools/ics.py
         f.unlink()
         removed += 1
-print(f"strony profili: {len(studios)} studiów, {len(makers)} producentów, {len(events)} wydarzeń; zmienione pliki: {changed}, usunięte: {removed}")
+print(f"strony profili: {len(studios)} studiów, {len(makers)} producentów, {len(events)} wydarzeń, {len(people)} prowadzących; zmienione pliki: {changed}, usunięte: {removed}")

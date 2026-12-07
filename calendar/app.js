@@ -358,9 +358,18 @@
     return p;
   }
   // filtr „wydarzenia z tą osobą”: pasek nad kalendarzem, adres /calendar/?with=<slug>
+  function setPast(on) { state.filter.past = on; const c = $("f-past"); if (c) c.checked = on; }
+  function personCounts(key) {
+    const today = todayISO(); let up = 0, past = 0;
+    state.events.forEach((e) => { if (peopleOf(e).some((p) => slugify(p) === key)) { if ((e.date_end || e.date_start) < today) past++; else up++; } });
+    return { up, past };
+  }
+  // osoba bez nadchodzących wydarzeń: od razu pokaż jej minione
+  function personPastDefault() { const c = personCounts(slugify(state.filter.with)); setPast(!c.up && c.past > 0); }
   function showPerson(name) {
     if (detailsDlg && detailsDlg.open) detailsDlg.close();
     state.filter.with = slugify(name);
+    personPastDefault();
     history.replaceState(null, "", location.pathname + "?with=" + state.filter.with + location.hash);
     if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "prowadzacy/" + state.filter.with, title: name, event: true });
     if (state.view !== "events") { location.hash = ""; setView("events"); }
@@ -376,8 +385,11 @@
     state.events.some((e) => peopleOf(e).some((p) => { if (slugify(p) === key) { name = p; return true; } return false; }));
     bar.appendChild(el("span", null, t().withBar + " "));
     bar.appendChild(el("strong", null, name));
+    const c = personCounts(key);
+    if (state.filter.past && c.up) bar.appendChild(btn("link", t().withUp(c.up), () => { setPast(false); renderEvents(); }));
+    if (!state.filter.past && c.past) bar.appendChild(btn("link", t().withPast(c.past), () => { setPast(true); renderEvents(); }));
     const x = btn("ghost", t().withAll + " ✕", () => {
-      state.filter.with = "";
+      state.filter.with = ""; setPast(false);
       if (new URLSearchParams(location.search).has("with")) history.replaceState(null, "", location.pathname + location.hash);
       renderEvents();
     });
@@ -1279,6 +1291,7 @@
     state.eventsError = !!error;
     if (error) console.error(error);
     state.events = data || [];
+    if (state.filter.with && !state.withInit) { state.withInit = true; personPastDefault(); }
     renderAll();
     openFromLink();
   }
