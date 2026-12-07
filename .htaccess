@@ -4,6 +4,7 @@ Options -Indexes
 RedirectMatch 404 /\.git
 RedirectMatch 404 ^/supabase(/|$)
 RedirectMatch 404 ^/tools(/|$)
+RedirectMatch 404 ^/docs(/|$)
 RedirectMatch 404 ^/\.github(/|$)
 RedirectMatch 404 (?i)^/(readme|claude)\.md$
 RedirectMatch 404 ^/\.gitignore$
