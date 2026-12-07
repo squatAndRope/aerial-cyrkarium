@@ -710,6 +710,31 @@ LOCATION:SŁOWIANKA Studio Pole Dance\, pl. Marii Skłodowskiej-Curie 1\, Z
 GEO:50.5904544;16.8099741
 END:VEVENT
 BEGIN:VEVENT
+UID:a5ef9783-c39c-439e-a969-6383199d39bc@aerial.cyrkarium.com
+DTSTAMP:20261207T173955Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Warsztaty Aerial Hoop z Olą Tryk
+DESCRIPTION:Prowadzi: Ola Tryk\n\nOrganizator: Studio Miłe\n\nZapraszamy W
+ as na wyjątkowe\nwarsztaty z @ola_tryk 🩷\nOla to tancerka\, aerialistk
+ a i instruktorka tańca w powietrzu\, występuje i współtworzy spektakle
+  taneczne oraz pokazy festiwalowe tańca w powietrzu.\n\nTermin: Sobota 16
+ .01.2027\nPlan warsztatów:\nBlok 1 - Podstawy Dynamiki (Poziom\nśrednioz
+ aawansowany) 12:00-13:30\nBlok 2 - Rolle (Poziom średniozaawansowany) 13:
+ 40-15:10\nBlok 3 - Contemporary Hoop (Wszystkie poziomy) 15:20-16:50\n\nCe
+ na jednego bloku: 170 zł\nJak sie zapisać?\nSamodzielnie przez Fitssey (
+ załóż konto\, odszukaj w grafiku warsztaty z Olą i kliknij \,\,zapisz 
+ się")\nlub\nPoprzez wiadomość do…\n\nZapisy: https://app.fitssey.com/
+ Studio-Mile/frontoffice/login\n\nSzczegóły: https://aerial.cyrkarium.com
+ /calendar/?e=warsztaty-aerial-hoop-z-ola-tryk-a5ef9783
+URL:https://aerial.cyrkarium.com/calendar/?e=warsztaty-aerial-hoop-z-ola-tr
+ yk-a5ef9783
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Studio Miłe\, ul. Wiadukt 5/H4\, 15-001 Białystok\, Białystok
+GEO:53.132398;23.1591679
+END:VEVENT
+BEGIN:VEVENT
 UID:1439931a-0204-423f-95d5-cb8b0e3f127b@aerial.cyrkarium.com
 DTSTAMP:20261201T171434Z
 DTSTART;VALUE=DATE:20270123

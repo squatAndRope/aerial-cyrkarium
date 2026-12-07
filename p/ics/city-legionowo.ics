@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Legionowo
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:b2a582fb-6787-4479-999f-b3856d21b25f@aerial.cyrkarium.com
+DTSTAMP:20261207T185139Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:Kurs instruktorski Aerial Hamak & Aerial Joga · poziom I
+DESCRIPTION:Prowadzi: Maja Opara\n\nOrganizator: MO Studio Treningu\n\nAuto
+ rski kurs instruktorski Mai Opary oparty na 8 latach nauczania dzieci\, m
+ łodzieży i dorosłych. Poziom I (podstawowy): 18 godzin\, ok. 80% prakty
+ ki.\n\nW programie figury i pozycje podstawowe na hamaku\, wejścia\, wyj
+ ścia i przejścia\, asekuracja i profilaktyka kontuzji\, anatomia i biome
+ chanika w akrobatyce powietrznej\, rozgrzewka jako nauka figur\, metodyka 
+ aerial jogi (wysoki i niski hamak\, joga regeneracyjna) oraz praca z dzie
+ ćmi. Materiały szkoleniowe ze spisem figur i certyfikat instruktora.\n\n
+ Poziom II (średniozaawansowany) odbywa się 15–17.01.2027. Cena: 1500 z
+ ł za poziom. Zapisy i płatność…\n\nZapisy: https://majaopara.pl/kurs
+ -instruktorski-aerial-hamak-aerial-hammock-aerial-joga-legionowo-warszawa/
+ \n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=kurs-instruktors
+ ki-aerial-hamak-aerial-joga-poziom-b2a582fb
+URL:https://aerial.cyrkarium.com/calendar/?e=kurs-instruktorski-aerial-hama
+ k-aerial-joga-poziom-b2a582fb
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:MO Studio Treningu\, ul. Zegrzyńska 6 lok. 4\, Legionowo
+GEO:52.403217;20.9490717
+END:VEVENT
+BEGIN:VEVENT
+UID:458acd1e-10a4-47d7-914a-50aa207cc338@aerial.cyrkarium.com
+DTSTAMP:20261207T185139Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270118
+SUMMARY:Kurs instruktorski Aerial Hamak & Aerial Joga · poziom II
+DESCRIPTION:Prowadzi: Maja Opara\n\nOrganizator: MO Studio Treningu\n\nAuto
+ rski kurs instruktorski Mai Opary oparty na 8 latach nauczania dzieci\, m
+ łodzieży i dorosłych. Poziom II (średniozaawansowany): 18 godzin\, ok.
+  80% praktyki.\n\nW programie figury średniozaawansowane na hamaku\, wari
+ acje i przejścia\, progresje i regresje\, tworzenie choreografii\, planow
+ anie zajęć i metodyka nauczania na różnych poziomach\, anatomia i biom
+ echanika\, aerial joga oraz praca z dziećmi. Materiały szkoleniowe i cer
+ tyfikat instruktora.\n\nPoziom I (podstawowy) odbywa się 8–10.01.2027. 
+ Cena: 1500 zł za poziom. Zapisy i płatność na stronie studia.\n\nZapis
+ y: https://majaopara.pl/kurs-instruktorski-aerial-hamak-aerial-hammock-aer
+ ial-joga-legionowo-warszawa/\n\nSzczegóły: https://aerial.cyrkarium.com/
+ calendar/?e=kurs-instruktorski-aerial-hamak-aerial-joga-poziom-458acd1e
+URL:https://aerial.cyrkarium.com/calendar/?e=kurs-instruktorski-aerial-hama
+ k-aerial-joga-poziom-458acd1e
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:MO Studio Treningu\, ul. Zegrzyńska 6 lok. 4\, Legionowo
+GEO:52.403217;20.9490717
+END:VEVENT
+END:VCALENDAR

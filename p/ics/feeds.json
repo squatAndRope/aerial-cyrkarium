@@ -4,7 +4,7 @@
   "group": "all",
   "value": "",
   "label": "Wszystkie wydarzenia",
-  "count": 59,
+  "count": 62,
   "url": "https://aerial.cyrkarium.com/calendar/feed/all.ics"
  },
  {
@@ -20,7 +20,7 @@
   "group": "type",
   "value": "workshop",
   "label": "Warsztaty",
-  "count": 14,
+  "count": 15,
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-workshop.ics"
  },
  {
@@ -28,7 +28,7 @@
   "group": "type",
   "value": "course",
   "label": "Kursy i szkolenia",
-  "count": 16,
+  "count": 18,
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-course.ics"
  },
  {
@@ -60,7 +60,7 @@
   "group": "disc",
   "value": "hoop",
   "label": "Koło",
-  "count": 32,
+  "count": 33,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hoop.ics"
  },
  {
@@ -84,7 +84,7 @@
   "group": "disc",
   "value": "hammock",
   "label": "Hamak",
-  "count": 6,
+  "count": 8,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hammock.ics"
  },
  {
@@ -110,6 +110,14 @@
   "label": "Wiszenie na włosach",
   "count": 1,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hair.ics"
+ },
+ {
+  "key": "city-bialystok",
+  "group": "city",
+  "value": "Białystok",
+  "label": "Białystok",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-bialystok.ics"
  },
  {
   "key": "city-ciecina",
@@ -182,6 +190,14 @@
   "label": "Łapczyca",
   "count": 1,
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-lapczyca.ics"
+ },
+ {
+  "key": "city-legionowo",
+  "group": "city",
+  "value": "Legionowo",
+  "label": "Legionowo",
+  "count": 2,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-legionowo.ics"
  },
  {
   "key": "city-lodz",
