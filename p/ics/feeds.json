@@ -4,7 +4,7 @@
   "group": "all",
   "value": "",
   "label": "Wszystkie wydarzenia",
-  "count": 62,
+  "count": 64,
   "url": "https://aerial.cyrkarium.com/calendar/feed/all.ics"
  },
  {
@@ -44,7 +44,7 @@
   "group": "type",
   "value": "camp",
   "label": "Obozy i intensywy",
-  "count": 9,
+  "count": 10,
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-camp.ics"
  },
  {
@@ -52,7 +52,7 @@
   "group": "type",
   "value": "photoshoot",
   "label": "Sesje zdjęciowe",
-  "count": 2,
+  "count": 3,
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-photoshoot.ics"
  },
  {
@@ -60,7 +60,7 @@
   "group": "disc",
   "value": "hoop",
   "label": "Koło",
-  "count": 33,
+  "count": 35,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hoop.ics"
  },
  {
@@ -68,7 +68,7 @@
   "group": "disc",
   "value": "silks",
   "label": "Szarfy",
-  "count": 30,
+  "count": 31,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-silks.ics"
  },
  {
@@ -84,7 +84,7 @@
   "group": "disc",
   "value": "hammock",
   "label": "Hamak",
-  "count": 8,
+  "count": 9,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hammock.ics"
  },
  {
@@ -320,11 +320,19 @@
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-warszawa.ics"
  },
  {
+  "key": "city-wisla",
+  "group": "city",
+  "value": "Wisła",
+  "label": "Wisła",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-wisla.ics"
+ },
+ {
   "key": "city-wroclaw",
   "group": "city",
   "value": "Wrocław",
   "label": "Wrocław",
-  "count": 7,
+  "count": 8,
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-wroclaw.ics"
  },
  {

@@ -216,6 +216,28 @@ LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
 GEO:51.1263106;16.9781963
 END:VEVENT
 BEGIN:VEVENT
+UID:6ea2475f-c63a-4116-9ba3-d8d08fe0b4e9@aerial.cyrkarium.com
+DTSTAMP:20261211T105657Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Świąteczna Sesja Aerialowa na kole
+DESCRIPTION:Organizator: Moje Kadry Fotografia\n\nŚwiąteczna sesja zdjęc
+ iowa na kole we Wrocławiu. Koło ozdobione jak cukrowa laska\, lampki\, w
+ ielki lizak i inne świąteczne dodatki. Fotografka pomaga ustawić figury
+  i dobrać ujęcia\, więc sesja jest dla każdego: i dla osób trenujący
+ ch od lat\, i dla zaczynających przygodę z aerial hoop.\n\nPakiety\, cen
+ y\, godziny i miejsce: w wiadomości do Moje Kadry na Instagramie lub Face
+ booku.\n\nZapisy: https://www.instagram.com/mojekadry_fotografia/\n\nSzcze
+ góły: https://aerial.cyrkarium.com/calendar/?e=swiateczna-sesja-aerialow
+ a-na-kole-6ea2475f
+URL:https://aerial.cyrkarium.com/calendar/?e=swiateczna-sesja-aerialowa-na-
+ kole-6ea2475f
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Wrocław
+GEO:51.1079;17.0385
+END:VEVENT
+BEGIN:VEVENT
 UID:8323f00f-9f4e-497e-9792-a0b15fad9b9f@aerial.cyrkarium.com
 DTSTAMP:20261203T161423Z
 DTSTART;VALUE=DATE:20261219

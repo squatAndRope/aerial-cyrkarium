@@ -9,6 +9,31 @@ X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:34507d13-13e3-45eb-94eb-a8850b58ae61@aerial.cyrkarium.com
+DTSTAMP:20261211T105630Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270123
+SUMMARY:Aerial Winter Camp 2027 · Wisła (akrobatyka powietrzna i narty)
+DESCRIPTION:Organizator: Klub Sportowy FlyingYoga\n\nZimowy obóz dla dziew
+ czynek w Wiśle\, 6 noclegów w centrum miasta. Codziennie 90 minut akroba
+ tyki powietrznej (szarfy\, koła\, hamaki) i 30 minut stretchingu\, a do t
+ ego 4 dni nauki jazdy na nartach z karnetem. Nie trzeba mieć doświadczen
+ ia ani w akrobatyce\, ani w narciarstwie: zajęcia są w małych grupach\,
+  dopasowane do poziomu.\n\nW programie także aquapark\, lodowisko\, bal p
+ rzebierańców\, karaoke\, wieczór talentów i pamiątkowa sesja zdjęcio
+ wa. Telefony tylko przez godzinę dziennie.\n\nCena 3090 zł\, w promocji 
+ świątecznej 2690 zł przy zapisie do 16 grudnia 2026. Cena nie obejmuje 
+ dojazdu ani…\n\nZapisy: https://www.flyingyogapl.com/#oboz-zimowy\n\nSzc
+ zegóły: https://aerial.cyrkarium.com/calendar/?e=aerial-winter-camp-2027
+ -wisla-akrobatyka-powietrzn-34507d13
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-winter-camp-2027-wisla-
+ akrobatyka-powietrzn-34507d13
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Wisła\, nocleg w centrum miasta\, Wisła
+GEO:49.6357259;18.9101831
+END:VEVENT
+BEGIN:VEVENT
 UID:e94fbcea-91f2-4ea1-a790-f247bd535c02@aerial.cyrkarium.com
 DTSTAMP:20261121T163015Z
 DTSTART;VALUE=DATE:20270129
