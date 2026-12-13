@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Katowice
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:c525884c-db62-4948-a372-b172972b4c4d@aerial.cyrkarium.com
+DTSTAMP:20261031T122631Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Warsztat aerial & gym
+DESCRIPTION:Organizator: Uni gim\n\nSzarfy od podstaw. Warsztat wzbogacony 
+ o bazę gimnastyczną aby w bezpieczny sposób przygotować ciało do nieb
+ ezpiecznych ewolucji w powietrzu.\n\nZapisy: https://unigim.pl/ewo-gim/gra
+ fik-zajec-dla-doroslych/\n\nSzczegóły: https://aerial.cyrkarium.com/cale
+ ndar/?e=warsztat-aerial-gym-c525884c
+URL:https://aerial.cyrkarium.com/calendar/?e=warsztat-aerial-gym-c525884c
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Kościuszki 104\, Katowice\, Katowice
+GEO:50.2598987;19.0215852
+END:VEVENT
+BEGIN:VEVENT
+UID:77f5a5b7-5c31-4c91-acfc-000f960e8a22@aerial.cyrkarium.com
+DTSTAMP:20261213T125113Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Aerial & Gym
+DESCRIPTION:Prowadzi: Jadwiga Krowiak Patryk Rabstajn\n\nOrganizator: Ewo g
+ im\n\nWarsztaty z szarfy. Podział na grupy dla osób początkujących\, a
+ le też średniozaawansowanych. Warsztat wzbogacony o wiedzę trenera gimn
+ astyki z bazy gimnastycznej i podstaw muscle up i siłówki. Dwóch trener
+ ów\, podwójny trening\, podwójna zabawa.\n\nZapisy: https://unigim.pl/e
+ wo-gim/grafik-zajec-dla-doroslych/\n\nSzczegóły: https://aerial.cyrkariu
+ m.com/calendar/?e=aerial-gym-77f5a5b7
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-gym-77f5a5b7
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Ewo gim Kościuszki 104\, Katowice\, Katowice
+GEO:50.2598987;19.0215852
+END:VEVENT
+BEGIN:VEVENT
+UID:c3411715-538e-4465-b441-b22d4d7325d7@aerial.cyrkarium.com
+DTSTAMP:20261213T091245Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Warsztaty Aerial & Gym · szarfa od zera i dla ćwiczących
+DESCRIPTION:Prowadzi: Jadwiga Krowiak\, Patryk Rabstajn\n\nOrganizator: Uni
+  Gim\n\nNowa edycja przedświątecznych warsztatów na szarfie połączony
+ ch z przygotowaniem gimnastycznym\, 18:00–20:30. Dwa poziomy: od zera dl
+ a początkujących oraz dla osób średniozaawansowanych\, które już ćw
+ iczą. Baza gimnastyczna pomaga bezpiecznie przygotować ciało do ewolucj
+ i w powietrzu.\n\nProwadzą Jadwiga Krowiak i Patryk Rabstajn. Zapisy i sz
+ czegóły u organizatora.\n\nZapisy: https://unigim.pl/ewo-gim/grafik-zaje
+ c-dla-doroslych/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=
+ warsztaty-aerial-gym-szarfa-od-zera-i-dla-cwiczacy-c3411715
+URL:https://aerial.cyrkarium.com/calendar/?e=warsztaty-aerial-gym-szarfa-od
+ -zera-i-dla-cwiczacy-c3411715
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Sala gimnastyczna Ewo Gim (Basen Brynów)\, ul. Kościuszki 104\, 
+ Katowice
+GEO:50.2598987;19.0215852
+END:VEVENT
+END:VCALENDAR

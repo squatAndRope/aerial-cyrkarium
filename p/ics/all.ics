@@ -939,6 +939,48 @@ LOCATION:Skypole Aerial Studio\, ul. Sportowa 57\, Pszczółki
 GEO:54.1723418;18.6754957
 END:VEVENT
 BEGIN:VEVENT
+UID:77f5a5b7-5c31-4c91-acfc-000f960e8a22@aerial.cyrkarium.com
+DTSTAMP:20261213T125113Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Aerial & Gym
+DESCRIPTION:Prowadzi: Jadwiga Krowiak Patryk Rabstajn\n\nOrganizator: Ewo g
+ im\n\nWarsztaty z szarfy. Podział na grupy dla osób początkujących\, a
+ le też średniozaawansowanych. Warsztat wzbogacony o wiedzę trenera gimn
+ astyki z bazy gimnastycznej i podstaw muscle up i siłówki. Dwóch trener
+ ów\, podwójny trening\, podwójna zabawa.\n\nZapisy: https://unigim.pl/e
+ wo-gim/grafik-zajec-dla-doroslych/\n\nSzczegóły: https://aerial.cyrkariu
+ m.com/calendar/?e=aerial-gym-77f5a5b7
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-gym-77f5a5b7
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Ewo gim Kościuszki 104\, Katowice\, Katowice
+GEO:50.2598987;19.0215852
+END:VEVENT
+BEGIN:VEVENT
+UID:c3411715-538e-4465-b441-b22d4d7325d7@aerial.cyrkarium.com
+DTSTAMP:20261213T091245Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Warsztaty Aerial & Gym · szarfa od zera i dla ćwiczących
+DESCRIPTION:Prowadzi: Jadwiga Krowiak\, Patryk Rabstajn\n\nOrganizator: Uni
+  Gim\n\nNowa edycja przedświątecznych warsztatów na szarfie połączony
+ ch z przygotowaniem gimnastycznym\, 18:00–20:30. Dwa poziomy: od zera dl
+ a początkujących oraz dla osób średniozaawansowanych\, które już ćw
+ iczą. Baza gimnastyczna pomaga bezpiecznie przygotować ciało do ewolucj
+ i w powietrzu.\n\nProwadzą Jadwiga Krowiak i Patryk Rabstajn. Zapisy i sz
+ czegóły u organizatora.\n\nZapisy: https://unigim.pl/ewo-gim/grafik-zaje
+ c-dla-doroslych/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=
+ warsztaty-aerial-gym-szarfa-od-zera-i-dla-cwiczacy-c3411715
+URL:https://aerial.cyrkarium.com/calendar/?e=warsztaty-aerial-gym-szarfa-od
+ -zera-i-dla-cwiczacy-c3411715
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Sala gimnastyczna Ewo Gim (Basen Brynów)\, ul. Kościuszki 104\, 
+ Katowice
+GEO:50.2598987;19.0215852
+END:VEVENT
+BEGIN:VEVENT
 UID:f3016e3a-d320-4bcc-ba35-ef4baa59ecba@aerial.cyrkarium.com
 DTSTAMP:20261109T184646Z
 DTSTART;VALUE=DATE:20270102
@@ -1175,6 +1217,28 @@ LOCATION:Wisła\, nocleg w centrum miasta\, Wisła
 GEO:49.6357259;18.9101831
 END:VEVENT
 BEGIN:VEVENT
+UID:042f81e1-8331-4305-8bb2-0172508fc040@aerial.cyrkarium.com
+DTSTAMP:20261213T080705Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270123
+SUMMARY:Zimowe półkolonie akrobatyczne w GoFly · I turnus
+DESCRIPTION:Organizator: GoFly Studio\n\nPięciodniowe zimowe półkolonie 
+ dla dzieci w GoFly Studio\, codziennie 8:00–16:00. W programie akrobatyk
+ a\, trampoliny\, szarfy\, koła i hamaki\, taniec oraz gry i zabawy. Wyży
+ wienie w cenie (śniadanie\, obiad\, podwieczorek).\n\n1000 zł za turnus\
+ , 1900 zł za oba turnusy\; zniżka 50 zł za turnus przy zapisie rodzeńs
+ twa. Drugi turnus: 25–29 stycznia 2027. Zapisy przez formularz na stroni
+ e studia.\n\nZapisy: https://goflystudio.pl/event/zimowe-polkolonie-akroba
+ tyczno-gimnastyczne-i-turnus/\n\nSzczegóły: https://aerial.cyrkarium.com
+ /calendar/?e=zimowe-polkolonie-akrobatyczne-w-gofly-i-turnus-042f81e1
+URL:https://aerial.cyrkarium.com/calendar/?e=zimowe-polkolonie-akrobatyczne
+ -w-gofly-i-turnus-042f81e1
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:GoFly Studio\, ul. Starorudzka 10b\, Łódź
+GEO:51.7150853;19.4384287
+END:VEVENT
+BEGIN:VEVENT
 UID:635d51ef-6914-4ba8-a131-06286076169b@aerial.cyrkarium.com
 DTSTAMP:20261121T075922Z
 DTSTART;VALUE=DATE:20270123
@@ -1217,6 +1281,29 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Euforia Pole Dance\, ul. Grodzka 7\, Szczecin
 GEO:53.4285;14.5528
+END:VEVENT
+BEGIN:VEVENT
+UID:927c4ee7-4660-4cdd-8a9b-58a838d3cb95@aerial.cyrkarium.com
+DTSTAMP:20261213T080705Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270130
+SUMMARY:Zimowe półkolonie akrobatyczne w GoFly · II turnus
+DESCRIPTION:Organizator: GoFly Studio\n\nDrugi turnus zimowych półkolonii
+  dla dzieci w GoFly Studio\, codziennie 8:00–16:00. W programie akrobaty
+ ka\, trampoliny\, szarfy\, koła i hamaki\, taniec oraz gry i zabawy. Wyż
+ ywienie w cenie (śniadanie\, obiad\, podwieczorek).\n\n1000 zł za turnus
+ \, 1900 zł za oba turnusy\; zniżka 50 zł za turnus przy zapisie rodzeń
+ stwa. Pierwszy turnus: 18–22 stycznia 2027. Zapisy przez formularz na st
+ ronie studia.\n\nZapisy: https://goflystudio.pl/event/zimowe-polkolonie-gi
+ mnastyczno-akrobatyczne-ii-turnus/\n\nSzczegóły: https://aerial.cyrkariu
+ m.com/calendar/?e=zimowe-polkolonie-akrobatyczne-w-gofly-ii-turnus-927c4ee
+ 7
+URL:https://aerial.cyrkarium.com/calendar/?e=zimowe-polkolonie-akrobatyczne
+ -w-gofly-ii-turnus-927c4ee7
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:GoFly Studio\, ul. Starorudzka 10b\, Łódź
+GEO:51.7150853;19.4384287
 END:VEVENT
 BEGIN:VEVENT
 UID:ff3a3d7c-2eb2-4ecc-a33f-b62fa7672262@aerial.cyrkarium.com

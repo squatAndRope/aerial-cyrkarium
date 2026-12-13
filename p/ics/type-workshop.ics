@@ -504,6 +504,48 @@ LOCATION:Skypole Aerial Studio\, ul. Sportowa 57\, Pszczółki
 GEO:54.1723418;18.6754957
 END:VEVENT
 BEGIN:VEVENT
+UID:77f5a5b7-5c31-4c91-acfc-000f960e8a22@aerial.cyrkarium.com
+DTSTAMP:20261213T125113Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Aerial & Gym
+DESCRIPTION:Prowadzi: Jadwiga Krowiak Patryk Rabstajn\n\nOrganizator: Ewo g
+ im\n\nWarsztaty z szarfy. Podział na grupy dla osób początkujących\, a
+ le też średniozaawansowanych. Warsztat wzbogacony o wiedzę trenera gimn
+ astyki z bazy gimnastycznej i podstaw muscle up i siłówki. Dwóch trener
+ ów\, podwójny trening\, podwójna zabawa.\n\nZapisy: https://unigim.pl/e
+ wo-gim/grafik-zajec-dla-doroslych/\n\nSzczegóły: https://aerial.cyrkariu
+ m.com/calendar/?e=aerial-gym-77f5a5b7
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-gym-77f5a5b7
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Ewo gim Kościuszki 104\, Katowice\, Katowice
+GEO:50.2598987;19.0215852
+END:VEVENT
+BEGIN:VEVENT
+UID:c3411715-538e-4465-b441-b22d4d7325d7@aerial.cyrkarium.com
+DTSTAMP:20261213T091245Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Warsztaty Aerial & Gym · szarfa od zera i dla ćwiczących
+DESCRIPTION:Prowadzi: Jadwiga Krowiak\, Patryk Rabstajn\n\nOrganizator: Uni
+  Gim\n\nNowa edycja przedświątecznych warsztatów na szarfie połączony
+ ch z przygotowaniem gimnastycznym\, 18:00–20:30. Dwa poziomy: od zera dl
+ a początkujących oraz dla osób średniozaawansowanych\, które już ćw
+ iczą. Baza gimnastyczna pomaga bezpiecznie przygotować ciało do ewolucj
+ i w powietrzu.\n\nProwadzą Jadwiga Krowiak i Patryk Rabstajn. Zapisy i sz
+ czegóły u organizatora.\n\nZapisy: https://unigim.pl/ewo-gim/grafik-zaje
+ c-dla-doroslych/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=
+ warsztaty-aerial-gym-szarfa-od-zera-i-dla-cwiczacy-c3411715
+URL:https://aerial.cyrkarium.com/calendar/?e=warsztaty-aerial-gym-szarfa-od
+ -zera-i-dla-cwiczacy-c3411715
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Sala gimnastyczna Ewo Gim (Basen Brynów)\, ul. Kościuszki 104\, 
+ Katowice
+GEO:50.2598987;19.0215852
+END:VEVENT
+BEGIN:VEVENT
 UID:f3016e3a-d320-4bcc-ba35-ef4baa59ecba@aerial.cyrkarium.com
 DTSTAMP:20261109T184646Z
 DTSTART;VALUE=DATE:20270102

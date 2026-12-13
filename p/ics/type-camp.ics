@@ -34,6 +34,51 @@ LOCATION:Wisła\, nocleg w centrum miasta\, Wisła
 GEO:49.6357259;18.9101831
 END:VEVENT
 BEGIN:VEVENT
+UID:042f81e1-8331-4305-8bb2-0172508fc040@aerial.cyrkarium.com
+DTSTAMP:20261213T080705Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270123
+SUMMARY:Zimowe półkolonie akrobatyczne w GoFly · I turnus
+DESCRIPTION:Organizator: GoFly Studio\n\nPięciodniowe zimowe półkolonie 
+ dla dzieci w GoFly Studio\, codziennie 8:00–16:00. W programie akrobatyk
+ a\, trampoliny\, szarfy\, koła i hamaki\, taniec oraz gry i zabawy. Wyży
+ wienie w cenie (śniadanie\, obiad\, podwieczorek).\n\n1000 zł za turnus\
+ , 1900 zł za oba turnusy\; zniżka 50 zł za turnus przy zapisie rodzeńs
+ twa. Drugi turnus: 25–29 stycznia 2027. Zapisy przez formularz na stroni
+ e studia.\n\nZapisy: https://goflystudio.pl/event/zimowe-polkolonie-akroba
+ tyczno-gimnastyczne-i-turnus/\n\nSzczegóły: https://aerial.cyrkarium.com
+ /calendar/?e=zimowe-polkolonie-akrobatyczne-w-gofly-i-turnus-042f81e1
+URL:https://aerial.cyrkarium.com/calendar/?e=zimowe-polkolonie-akrobatyczne
+ -w-gofly-i-turnus-042f81e1
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:GoFly Studio\, ul. Starorudzka 10b\, Łódź
+GEO:51.7150853;19.4384287
+END:VEVENT
+BEGIN:VEVENT
+UID:927c4ee7-4660-4cdd-8a9b-58a838d3cb95@aerial.cyrkarium.com
+DTSTAMP:20261213T080705Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270130
+SUMMARY:Zimowe półkolonie akrobatyczne w GoFly · II turnus
+DESCRIPTION:Organizator: GoFly Studio\n\nDrugi turnus zimowych półkolonii
+  dla dzieci w GoFly Studio\, codziennie 8:00–16:00. W programie akrobaty
+ ka\, trampoliny\, szarfy\, koła i hamaki\, taniec oraz gry i zabawy. Wyż
+ ywienie w cenie (śniadanie\, obiad\, podwieczorek).\n\n1000 zł za turnus
+ \, 1900 zł za oba turnusy\; zniżka 50 zł za turnus przy zapisie rodzeń
+ stwa. Pierwszy turnus: 18–22 stycznia 2027. Zapisy przez formularz na st
+ ronie studia.\n\nZapisy: https://goflystudio.pl/event/zimowe-polkolonie-gi
+ mnastyczno-akrobatyczne-ii-turnus/\n\nSzczegóły: https://aerial.cyrkariu
+ m.com/calendar/?e=zimowe-polkolonie-akrobatyczne-w-gofly-ii-turnus-927c4ee
+ 7
+URL:https://aerial.cyrkarium.com/calendar/?e=zimowe-polkolonie-akrobatyczne
+ -w-gofly-ii-turnus-927c4ee7
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:GoFly Studio\, ul. Starorudzka 10b\, Łódź
+GEO:51.7150853;19.4384287
+END:VEVENT
+BEGIN:VEVENT
 UID:e94fbcea-91f2-4ea1-a790-f247bd535c02@aerial.cyrkarium.com
 DTSTAMP:20261121T163015Z
 DTSTART;VALUE=DATE:20270129
