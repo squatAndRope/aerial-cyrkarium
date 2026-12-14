@@ -35,6 +35,24 @@ LOCATION:Euforia Pole Dance\, ul.Grodzka 7\, Szczecin
 GEO:53.4285;14.5528
 END:VEVENT
 BEGIN:VEVENT
+UID:4c6b7baa-838e-4600-a7d5-45d39c522dbd@aerial.cyrkarium.com
+DTSTAMP:20261026T071348Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261130
+SUMMARY:Kurs Sędziowski PFA 2026/2027
+DESCRIPTION:Organizator: Polska Federacja Aerialu\n\nSzkolenie dla przyszł
+ ych sędziów zawodów aerial prowadzone przez Polską Federację Aerialu.
+  Zapisy otwarte. Źródło: aerialpolska.pl\n\nZapisy: https://aerialpolsk
+ a.pl/kurs-sedziowski\n\nSzczegóły: https://aerial.cyrkarium.com/calendar
+ /?e=kurs-sedziowski-pfa-2026-2027-4c6b7baa
+URL:https://aerial.cyrkarium.com/calendar/?e=kurs-sedziowski-pfa-2026-2027-
+ 4c6b7baa
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Poznań
+GEO:52.4006632;16.9197326
+END:VEVENT
+BEGIN:VEVENT
 UID:2bc4febb-6741-4ab8-b019-997c21642ca3@aerial.cyrkarium.com
 DTSTAMP:20261109T210430Z
 DTSTART;VALUE=DATE:20261128
@@ -54,24 +72,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
 GEO:51.7728245;19.478486
-END:VEVENT
-BEGIN:VEVENT
-UID:4c6b7baa-838e-4600-a7d5-45d39c522dbd@aerial.cyrkarium.com
-DTSTAMP:20261026T071348Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261130
-SUMMARY:Kurs Sędziowski PFA 2026/2027
-DESCRIPTION:Organizator: Polska Federacja Aerialu\n\nSzkolenie dla przyszł
- ych sędziów zawodów aerial prowadzone przez Polską Federację Aerialu.
-  Zapisy otwarte. Źródło: aerialpolska.pl\n\nZapisy: https://aerialpolsk
- a.pl/kurs-sedziowski\n\nSzczegóły: https://aerial.cyrkarium.com/calendar
- /?e=kurs-sedziowski-pfa-2026-2027-4c6b7baa
-URL:https://aerial.cyrkarium.com/calendar/?e=kurs-sedziowski-pfa-2026-2027-
- 4c6b7baa
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Poznań
-GEO:52.4006632;16.9197326
 END:VEVENT
 BEGIN:VEVENT
 UID:67c0ad58-a0ee-48e6-be29-0e71cc779b20@aerial.cyrkarium.com
@@ -193,26 +193,6 @@ LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
 GEO:51.7728245;19.478486
 END:VEVENT
 BEGIN:VEVENT
-UID:635d51ef-6914-4ba8-a131-06286076169b@aerial.cyrkarium.com
-DTSTAMP:20261121T075922Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270125
-SUMMARY:Szkolenie instruktorskie Aerial Silks LEVEL 2
-DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nSzkolenie instrukt
- orskie z legitymacją z szarf na poziomie średniozaawansowanym. Dwa dni p
- o 9 godzin (9:00–18:00)\, łącznie 18 godzin z teorią\, praktyką i eg
- zaminem. Grupy od 4 do 10 osób\, dla absolwentów rabat 100 zł. Źródł
- o: flyingrose.pl\n\nZapisy: https://www.flyingrose.pl/szkolenie-aerial-sil
- k-level-2\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=szkolen
- ie-instruktorskie-aerial-silks-level-2-635d51ef
-URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
- l-silks-level-2-635d51ef
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Cloud Dance Studio\, ul. Brukowa 6\, Łódź
-GEO:51.7728245;19.478486
-END:VEVENT
-BEGIN:VEVENT
 UID:1439931a-0204-423f-95d5-cb8b0e3f127b@aerial.cyrkarium.com
 DTSTAMP:20261201T171434Z
 DTSTART;VALUE=DATE:20270123
@@ -235,6 +215,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Euforia Pole Dance\, ul. Grodzka 7\, Szczecin
 GEO:53.4285;14.5528
+END:VEVENT
+BEGIN:VEVENT
+UID:635d51ef-6914-4ba8-a131-06286076169b@aerial.cyrkarium.com
+DTSTAMP:20261121T075922Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:Szkolenie instruktorskie Aerial Silks LEVEL 2
+DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nSzkolenie instrukt
+ orskie z legitymacją z szarf na poziomie średniozaawansowanym. Dwa dni p
+ o 9 godzin (9:00–18:00)\, łącznie 18 godzin z teorią\, praktyką i eg
+ zaminem. Grupy od 4 do 10 osób\, dla absolwentów rabat 100 zł. Źródł
+ o: flyingrose.pl\n\nZapisy: https://www.flyingrose.pl/szkolenie-aerial-sil
+ k-level-2\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=szkolen
+ ie-instruktorskie-aerial-silks-level-2-635d51ef
+URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
+ l-silks-level-2-635d51ef
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Cloud Dance Studio\, ul. Brukowa 6\, Łódź
+GEO:51.7728245;19.478486
 END:VEVENT
 BEGIN:VEVENT
 UID:503af2df-2dfe-4d2f-93d5-bcf39d80233e@aerial.cyrkarium.com
@@ -308,25 +308,6 @@ LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
 GEO:51.7728245;19.478486
 END:VEVENT
 BEGIN:VEVENT
-UID:3e23da38-f5b5-4615-a499-d6c1bf7ecc03@aerial.cyrkarium.com
-DTSTAMP:20261109T210437Z
-DTSTART;VALUE=DATE:20270306
-DTEND;VALUE=DATE:20270308
-SUMMARY:Kurs instruktorski Aerial Jogi – poziom 1
-DESCRIPTION:Organizator: OMG yoga & aerial / Fitology\n\nDwunastogodzinny\,
-  dwudniowy kurs instruktorski aerial jogi zakończony zadaniem zaliczeniow
- ym. Przeznaczony dla instruktorów fitness\, jogi i tańca. Zapisy przez s
- tronę organizatora. Źródło: omgyoga.pl\n\nZapisy: https://omgyoga.pl/k
- urs-instruktorski-aerial-jogi-poziom-1/\n\nSzczegóły: https://aerial.cyr
- karium.com/calendar/?e=kurs-instruktorski-aerial-jogi-poziom-1-3e23da38
-URL:https://aerial.cyrkarium.com/calendar/?e=kurs-instruktorski-aerial-jogi
- -poziom-1-3e23da38
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:FITOLOGY\, ul. Norwida 1\, Warszawa
-GEO:52.2319581;21.0067249
-END:VEVENT
-BEGIN:VEVENT
 UID:39f024ed-46fe-4d58-a971-1fa75b3257ec@aerial.cyrkarium.com
 DTSTAMP:20261121T075919Z
 DTSTART;VALUE=DATE:20270306
@@ -344,6 +325,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Cloud Dance Studio\, ul. Brukowa 6\, Łódź
 GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:3e23da38-f5b5-4615-a499-d6c1bf7ecc03@aerial.cyrkarium.com
+DTSTAMP:20261109T210437Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+SUMMARY:Kurs instruktorski Aerial Jogi – poziom 1
+DESCRIPTION:Organizator: OMG yoga & aerial / Fitology\n\nDwunastogodzinny\,
+  dwudniowy kurs instruktorski aerial jogi zakończony zadaniem zaliczeniow
+ ym. Przeznaczony dla instruktorów fitness\, jogi i tańca. Zapisy przez s
+ tronę organizatora. Źródło: omgyoga.pl\n\nZapisy: https://omgyoga.pl/k
+ urs-instruktorski-aerial-jogi-poziom-1/\n\nSzczegóły: https://aerial.cyr
+ karium.com/calendar/?e=kurs-instruktorski-aerial-jogi-poziom-1-3e23da38
+URL:https://aerial.cyrkarium.com/calendar/?e=kurs-instruktorski-aerial-jogi
+ -poziom-1-3e23da38
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:FITOLOGY\, ul. Norwida 1\, Warszawa
+GEO:52.2319581;21.0067249
 END:VEVENT
 BEGIN:VEVENT
 UID:2599c3dc-8a03-410c-8637-f5af91359b1c@aerial.cyrkarium.com
@@ -457,26 +457,6 @@ LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
 GEO:51.7728245;19.478486
 END:VEVENT
 BEGIN:VEVENT
-UID:ee5c82bf-458a-4061-ba06-f676c50ff7f8@aerial.cyrkarium.com
-DTSTAMP:20261109T210436Z
-DTSTART;VALUE=DATE:20270522
-DTEND;VALUE=DATE:20270621
-SUMMARY:Akademia Instruktora Aerial Silks – kurs bazowy 2027
-DESCRIPTION:Organizator: CaliBase\n\nKurs instruktorski z szarf zakończony
-  egzaminem i certyfikatem. Trzy zjazdy: 22–23.05\, 5–6.06 i 19–20.06
- .2027. Wymagany co najmniej rok regularnych treningów. Cena rośnie po 28
- .02 i 30.04.2027. Źródło: calibase.pl\n\nZapisy: https://calibase.pl/pr
- odukt/akademia-instruktora-aerial-silks-kurs-bazowy/\n\nSzczegóły: https
- ://aerial.cyrkarium.com/calendar/?e=akademia-instruktora-aerial-silks-kurs
- -bazowy-2027-ee5c82bf
-URL:https://aerial.cyrkarium.com/calendar/?e=akademia-instruktora-aerial-si
- lks-kurs-bazowy-2027-ee5c82bf
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Studio Double Power\, ul. Pafalu 6/2\, Świdnica
-GEO:50.8424835;16.4870549
-END:VEVENT
-BEGIN:VEVENT
 UID:3b4a2a5c-1c7d-4bb3-be8b-a457fb66a017@aerial.cyrkarium.com
 DTSTAMP:20261114T193516Z
 DTSTART;VALUE=DATE:20270522
@@ -497,6 +477,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
 GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:ee5c82bf-458a-4061-ba06-f676c50ff7f8@aerial.cyrkarium.com
+DTSTAMP:20261109T210436Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270621
+SUMMARY:Akademia Instruktora Aerial Silks – kurs bazowy 2027
+DESCRIPTION:Organizator: CaliBase\n\nKurs instruktorski z szarf zakończony
+  egzaminem i certyfikatem. Trzy zjazdy: 22–23.05\, 5–6.06 i 19–20.06
+ .2027. Wymagany co najmniej rok regularnych treningów. Cena rośnie po 28
+ .02 i 30.04.2027. Źródło: calibase.pl\n\nZapisy: https://calibase.pl/pr
+ odukt/akademia-instruktora-aerial-silks-kurs-bazowy/\n\nSzczegóły: https
+ ://aerial.cyrkarium.com/calendar/?e=akademia-instruktora-aerial-silks-kurs
+ -bazowy-2027-ee5c82bf
+URL:https://aerial.cyrkarium.com/calendar/?e=akademia-instruktora-aerial-si
+ lks-kurs-bazowy-2027-ee5c82bf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Studio Double Power\, ul. Pafalu 6/2\, Świdnica
+GEO:50.8424835;16.4870549
 END:VEVENT
 BEGIN:VEVENT
 UID:f84af67d-9558-4b23-b40f-b776399d3215@aerial.cyrkarium.com

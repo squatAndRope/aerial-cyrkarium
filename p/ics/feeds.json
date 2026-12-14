@@ -4,7 +4,7 @@
   "group": "all",
   "value": "",
   "label": "Wszystkie wydarzenia",
-  "count": 67,
+  "count": 62,
   "url": "https://aerial.cyrkarium.com/calendar/feed/all.ics"
  },
  {
@@ -12,7 +12,7 @@
   "group": "type",
   "value": "competition",
   "label": "Zawody",
-  "count": 17,
+  "count": 15,
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-competition.ics"
  },
  {
@@ -20,7 +20,7 @@
   "group": "type",
   "value": "workshop",
   "label": "Warsztaty",
-  "count": 16,
+  "count": 14,
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-workshop.ics"
  },
  {
@@ -52,7 +52,7 @@
   "group": "type",
   "value": "photoshoot",
   "label": "Sesje zdjęciowe",
-  "count": 3,
+  "count": 2,
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-photoshoot.ics"
  },
  {
@@ -60,7 +60,7 @@
   "group": "disc",
   "value": "hoop",
   "label": "Koło",
-  "count": 37,
+  "count": 33,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hoop.ics"
  },
  {
@@ -68,7 +68,7 @@
   "group": "disc",
   "value": "silks",
   "label": "Szarfy",
-  "count": 34,
+  "count": 32,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-silks.ics"
  },
  {
@@ -76,7 +76,7 @@
   "group": "disc",
   "value": "rope",
   "label": "Lina",
-  "count": 4,
+  "count": 3,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-rope.ics"
  },
  {
@@ -84,7 +84,7 @@
   "group": "disc",
   "value": "hammock",
   "label": "Hamak",
-  "count": 11,
+  "count": 10,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hammock.ics"
  },
  {
@@ -92,7 +92,7 @@
   "group": "disc",
   "value": "trapeze",
   "label": "Trapez",
-  "count": 3,
+  "count": 2,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-trapeze.ics"
  },
  {
@@ -100,16 +100,8 @@
   "group": "disc",
   "value": "straps",
   "label": "Pasy",
-  "count": 3,
+  "count": 2,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-straps.ics"
- },
- {
-  "key": "disc-hair",
-  "group": "disc",
-  "value": "hair",
-  "label": "Wiszenie na włosach",
-  "count": 1,
-  "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hair.ics"
  },
  {
   "key": "city-bialystok",
@@ -118,6 +110,14 @@
   "label": "Białystok",
   "count": 1,
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-bialystok.ics"
+ },
+ {
+  "key": "city-brzeg",
+  "group": "city",
+  "value": "Brzeg",
+  "label": "Brzeg",
+  "count": 2,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-brzeg.ics"
  },
  {
   "key": "city-ciecina",
@@ -164,7 +164,7 @@
   "group": "city",
   "value": "Katowice",
   "label": "Katowice",
-  "count": 2,
+  "count": 1,
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-katowice.ics"
  },
  {
@@ -174,22 +174,6 @@
   "label": "Kielce",
   "count": 2,
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-kielce.ics"
- },
- {
-  "key": "city-kleczew",
-  "group": "city",
-  "value": "Kleczew",
-  "label": "Kleczew",
-  "count": 1,
-  "url": "https://aerial.cyrkarium.com/calendar/feed/city-kleczew.ics"
- },
- {
-  "key": "city-krakow",
-  "group": "city",
-  "value": "Kraków",
-  "label": "Kraków",
-  "count": 2,
-  "url": "https://aerial.cyrkarium.com/calendar/feed/city-krakow.ics"
  },
  {
   "key": "city-lapczyca",
@@ -272,14 +256,6 @@
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-rokietnica.ics"
  },
  {
-  "key": "city-starachowice",
-  "group": "city",
-  "value": "Starachowice",
-  "label": "Starachowice",
-  "count": 1,
-  "url": "https://aerial.cyrkarium.com/calendar/feed/city-starachowice.ics"
- },
- {
   "key": "city-strzelce-krajenskie",
   "group": "city",
   "value": "Strzelce Krajeńskie",
@@ -340,7 +316,7 @@
   "group": "city",
   "value": "Wrocław",
   "label": "Wrocław",
-  "count": 7,
+  "count": 5,
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-wroclaw.ics"
  },
  {
