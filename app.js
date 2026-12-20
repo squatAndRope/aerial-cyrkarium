@@ -801,7 +801,24 @@
     set("n-studios", publicStudios().length, state.loaded);
     set("n-listings", state.listings.filter(isLive).length, state.listingsLoaded);
     set("n-makers", state.makers.filter((m) => m.status === "approved").length, state.makersLoaded);
+    renderVisits();
   }
+
+  // Licznik odwiedzin z GoatCountera (publiczny licznik serwisu aerial-cyrkarium, bez danych o osobach).
+  // Gdy GoatCounter nie odpowie, linijka po prostu się nie pokazuje.
+  let visits = null;
+  function renderVisits() {
+    const box = $("home-visits");
+    if (!box || !visits) return;
+    const forms = t().homeVisits;
+    const form = forms[new Intl.PluralRules(lang).select(visits)] || forms.other;
+    box.textContent = form.replace("{n}", visits.toLocaleString(t().locale));
+    box.hidden = false;
+  }
+  fetch("https://aerial-cyrkarium.goatcounter.com/counter/TOTAL.json")
+    .then((r) => (r.ok ? r.json() : null))
+    .then((d) => { const n = d && parseInt(String(d.count).replace(/\D/g, ""), 10); if (n > 0) { visits = n; renderVisits(); } })
+    .catch(() => {});
 
   // ---------------- 5b. Ogłoszenia ----------------
   // kategoria (czego dotyczy) + rodzaj (co robi autor), np. [Sprzęt i stroje] Sprzedam

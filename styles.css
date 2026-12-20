@@ -373,3 +373,7 @@ button.link { background: none; border: 0; padding: 0; cursor: pointer; text-dec
 /* „Najbliżej mnie” */
 .near-me { white-space: nowrap; }
 .near-me[aria-pressed="true"] { background: var(--plum); border-color: var(--plum); color: #FFFFFF; }
+
+/* licznik odwiedzin na stronie głównej (GoatCounter) */
+.lead p.visits { margin-top: 4px; font-weight: 600; color: var(--green); }
+@media (prefers-color-scheme: dark) { .lead p.visits { color: var(--lime); } }

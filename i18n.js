@@ -20,6 +20,7 @@ window.AC_TEXTS = {
 
     // strona główna
     homeTitle: "Wszystko o aerialu w Polsce",
+    homeVisits: {"one": "Zajrzeliście do nas już {n} raz", "few": "Zajrzeliście do nas już {n} razy", "many": "Zajrzeliście do nas już {n} razy", "other": "Zajrzeliście do nas już {n} razy"}, // licznik GoatCounter (aerial-cyrkarium), {n} = liczba odwiedzin
     homeLede: "Gdzie trenować, na jakie wydarzenia jechać, u kogo kupić sprzęt i z kim stworzyć duet. Zbieramy to w jednym miejscu razem ze społecznością. Prowadzi Fundacja Cyrkarium.",
     tileCal: "Kalendarz wydarzeń",
     tileCalText: "Zawody, warsztaty, festiwale i obozy w całej Polsce.",
@@ -401,6 +402,7 @@ window.AC_TEXTS = {
     privacy: "Privacy policy",
 
     homeTitle: "Everything aerial in Poland",
+    homeVisits: {"one": "You've visited us {n} time", "other": "You've visited us {n} times"}, // licznik GoatCounter (aerial-cyrkarium), {n} = liczba odwiedzin
     homeLede: "Where to train, which events to go to, who makes the gear and where to find a duo partner. Gathered in one place together with the community. Run by Fundacja Cyrkarium.",
     tileCal: "Events calendar",
     tileCalText: "Competitions, workshops, festivals and camps across Poland.",
@@ -769,6 +771,7 @@ window.AC_TEXTS = {
     privacy: "Політика конфіденційності",
 
     homeTitle: "Усе про aerial у Польщі",
+    homeVisits: {"one": "Ви зазирнули до нас уже {n} раз", "few": "Ви зазирнули до нас уже {n} рази", "many": "Ви зазирнули до нас уже {n} разів", "other": "Ви зазирнули до нас уже {n} раза"}, // licznik GoatCounter (aerial-cyrkarium), {n} = liczba odwiedzin
     homeLede: "Де тренуватися, на які події їхати, хто виготовляє спорядження і де знайти партнера для дуету. Зібрано в одному місці разом зі спільнотою. Проєкт Fundacja Cyrkarium.",
     tileCal: "Календар подій",
     tileCalText: "Змагання, воркшопи, фестивалі й табори по всій Польщі.",
