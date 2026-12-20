@@ -9,25 +9,6 @@ X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:3a2d55b9-cd73-4a39-969b-78743653387c@aerial.cyrkarium.com
-DTSTAMP:20261125T151320Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Zajęcia próbne Aerial Hoop
-DESCRIPTION:Prowadzi: Jessica Bach\n\nOrganizator: Move Atelier\n\nJuż 28 
- listopada o 13:00 odbędą się zajęcia próbne z Kół Cyrkowych z Jessi
- ką za jedyne 10 zł z okazji otwarcia studia. Poznaj Move i chodź sprawd
- zić czy te zajęcia są dla ciebie✨\nIlość miejsc: 6\n\nZapisy: https
- ://app.fitssey.com/moveatelier\n\nSzczegóły: https://aerial.cyrkarium.co
- m/calendar/?e=zajecia-probne-aerial-hoop-3a2d55b9
-URL:https://aerial.cyrkarium.com/calendar/?e=zajecia-probne-aerial-hoop-3a2
- d55b9
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Move Atelier\, Plac Dworcowy 3\, Brzeg
-GEO:50.8614882;17.470497
-END:VEVENT
-BEGIN:VEVENT
 UID:4ff6e9f2-f460-470c-b4c4-7a61e4321ef9@aerial.cyrkarium.com
 DTSTAMP:20261125T151318Z
 DTSTART;VALUE=DATE:20261128
@@ -42,6 +23,25 @@ DESCRIPTION:Prowadzi: Wiktoria Sucharska\n\nOrganizator: Move Atelier\n\nJu
  alendar/?e=zajecia-probne-aerial-silks-4ff6e9f2
 URL:https://aerial.cyrkarium.com/calendar/?e=zajecia-probne-aerial-silks-4f
  f6e9f2
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Move Atelier\, Plac Dworcowy 3\, Brzeg
+GEO:50.8614882;17.470497
+END:VEVENT
+BEGIN:VEVENT
+UID:3a2d55b9-cd73-4a39-969b-78743653387c@aerial.cyrkarium.com
+DTSTAMP:20261125T151320Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Zajęcia próbne Aerial Hoop
+DESCRIPTION:Prowadzi: Jessica Bach\n\nOrganizator: Move Atelier\n\nJuż 28 
+ listopada o 13:00 odbędą się zajęcia próbne z Kół Cyrkowych z Jessi
+ ką za jedyne 10 zł z okazji otwarcia studia. Poznaj Move i chodź sprawd
+ zić czy te zajęcia są dla ciebie✨\nIlość miejsc: 6\n\nZapisy: https
+ ://app.fitssey.com/moveatelier\n\nSzczegóły: https://aerial.cyrkarium.co
+ m/calendar/?e=zajecia-probne-aerial-hoop-3a2d55b9
+URL:https://aerial.cyrkarium.com/calendar/?e=zajecia-probne-aerial-hoop-3a2
+ d55b9
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Move Atelier\, Plac Dworcowy 3\, Brzeg

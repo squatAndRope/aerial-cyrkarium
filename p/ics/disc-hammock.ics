@@ -103,6 +103,29 @@ LOCATION:Poznań
 GEO:52.4006632;16.9197326
 END:VEVENT
 BEGIN:VEVENT
+UID:438abdba-7ae1-41a9-aa1c-7f438e47bb48@aerial.cyrkarium.com
+DTSTAMP:20261018T081208Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+SUMMARY:VIII Artystyczny Turniej Aerialowy BASIC
+DESCRIPTION:Organizator: Klub Sportowy Projekt Gimnastyka\n\nÓsma edycja t
+ urnieju artystycznego w Projekcie Gimnastyka\, wersja dla osób zaczynają
+ cych starty: poziomy debiut\, początkujący i początkujący plus.\n\nW p
+ rogramie turnieju: szarfy\, koło\, pasy\, hamak\, duety\, kategoria open 
+ (inne sztuki cyrkowe)\, improwizacja i mini spektakl. Grupy wiekowe 7–9\
+ , 10–13\, 14–17 i 18+. Czas występu do 4:00.\n\nZapisy przez Competit
+  zamknęły się 30.09.2026\, ale warto przyjść kibicować.\n\nZapisy: h
+ ttps://competit.pl/w/4830/\n\nSzczegóły: https://aerial.cyrkarium.com/ca
+ lendar/?e=viii-artystyczny-turniej-aerialowy-basic-438abdba
+URL:https://aerial.cyrkarium.com/calendar/?e=viii-artystyczny-turniej-aeria
+ lowy-basic-438abdba
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Projekt Gimnastyka\, ul. Siewna 15 (Vera Sport\, I piętro)\, Łó
+ dź
+GEO:51.7592;19.456
+END:VEVENT
+BEGIN:VEVENT
 UID:9142cbb8-9726-4ce3-91d2-75fd54380ffb@aerial.cyrkarium.com
 DTSTAMP:20261119T101227Z
 DTSTART;VALUE=DATE:20261205
@@ -125,29 +148,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Kiełczowska 191/9\, Wrocław
 GEO:51.1263106;16.9781963
-END:VEVENT
-BEGIN:VEVENT
-UID:438abdba-7ae1-41a9-aa1c-7f438e47bb48@aerial.cyrkarium.com
-DTSTAMP:20261018T081208Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261207
-SUMMARY:VIII Artystyczny Turniej Aerialowy BASIC
-DESCRIPTION:Organizator: Klub Sportowy Projekt Gimnastyka\n\nÓsma edycja t
- urnieju artystycznego w Projekcie Gimnastyka\, wersja dla osób zaczynają
- cych starty: poziomy debiut\, początkujący i początkujący plus.\n\nW p
- rogramie turnieju: szarfy\, koło\, pasy\, hamak\, duety\, kategoria open 
- (inne sztuki cyrkowe)\, improwizacja i mini spektakl. Grupy wiekowe 7–9\
- , 10–13\, 14–17 i 18+. Czas występu do 4:00.\n\nZapisy przez Competit
-  zamknęły się 30.09.2026\, ale warto przyjść kibicować.\n\nZapisy: h
- ttps://competit.pl/w/4830/\n\nSzczegóły: https://aerial.cyrkarium.com/ca
- lendar/?e=viii-artystyczny-turniej-aerialowy-basic-438abdba
-URL:https://aerial.cyrkarium.com/calendar/?e=viii-artystyczny-turniej-aeria
- lowy-basic-438abdba
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Projekt Gimnastyka\, ul. Siewna 15 (Vera Sport\, I piętro)\, Łó
- dź
-GEO:51.7592;19.456
 END:VEVENT
 BEGIN:VEVENT
 UID:e5bd9e8d-1b6c-4e9a-91a1-47ee0d480f43@aerial.cyrkarium.com

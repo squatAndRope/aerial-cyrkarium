@@ -355,22 +355,6 @@ LOCATION:Cloud Dance Studio\, ul. Brukowa 6\, Łódź
 GEO:51.7728245;19.478486
 END:VEVENT
 BEGIN:VEVENT
-UID:19470126-8397-4302-a943-00a862cb36d2@aerial.cyrkarium.com
-DTSTAMP:20261025T155209Z
-DTSTART;VALUE=DATE:20270403
-DTEND;VALUE=DATE:20270405
-SUMMARY:Kurs Trenerski PFA
-DESCRIPTION:Organizator: Polska Federacja Aerialu\n\nSzkolenie trenerskie P
- olskiej Federacji Aerialu. Szczegóły i zapisy wkrótce. Źródło: aeria
- lpolska.pl\n\nZapisy: https://aerialpolska.pl/kalendarz/\n\nSzczegóły: h
- ttps://aerial.cyrkarium.com/calendar/?e=kurs-trenerski-pfa-19470126
-URL:https://aerial.cyrkarium.com/calendar/?e=kurs-trenerski-pfa-19470126
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Łódź
-GEO:51.7687323;19.4569911
-END:VEVENT
-BEGIN:VEVENT
 UID:1472ca96-9e0c-4857-a535-3d63b6b6b2b0@aerial.cyrkarium.com
 DTSTAMP:20261123T094723Z
 DTSTART;VALUE=DATE:20270403
@@ -393,6 +377,22 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:GoFly Studio\, ul. Starorudzka 10b\, Łódź
 GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:19470126-8397-4302-a943-00a862cb36d2@aerial.cyrkarium.com
+DTSTAMP:20261025T155209Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:Kurs Trenerski PFA
+DESCRIPTION:Organizator: Polska Federacja Aerialu\n\nSzkolenie trenerskie P
+ olskiej Federacji Aerialu. Szczegóły i zapisy wkrótce. Źródło: aeria
+ lpolska.pl\n\nZapisy: https://aerialpolska.pl/kalendarz/\n\nSzczegóły: h
+ ttps://aerial.cyrkarium.com/calendar/?e=kurs-trenerski-pfa-19470126
+URL:https://aerial.cyrkarium.com/calendar/?e=kurs-trenerski-pfa-19470126
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Łódź
+GEO:51.7687323;19.4569911
 END:VEVENT
 BEGIN:VEVENT
 UID:bd1b98f0-d871-407f-b635-1822ef0191d3@aerial.cyrkarium.com

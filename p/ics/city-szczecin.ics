@@ -105,29 +105,6 @@ LOCATION:Euforia Pole Dance\, Grodzka 7\, Szczecin
 GEO:53.4298114;14.5928676
 END:VEVENT
 BEGIN:VEVENT
-UID:1f4ac54f-c2f6-470d-a220-7d29395f5787@aerial.cyrkarium.com
-DTSTAMP:20261220T103818Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270125
-SUMMARY:KURS INSTRUKTORA AERIAL HOOP - POZIOM II
-DESCRIPTION:Prowadzi: Anna Fysz\n\nOrganizator: Pole & Physio Szkolenia\n\n
- - Anatomia\n- Prewencja urazów i kontuzji\n- Technika elementów - zwisy 
- (np. na łokciach\, stawie skokowym\, ścięgnie Achillesa\, biodrach)\, m
- eathook\, zaawansowane figury na górnej obręczy\n- Tricki\, combosy\, dr
- opy\, zjazdy\, rolle\, przechwyty\n- Progresja figur siłowych\, ćwiczeni
- a akcesoryjne\, wzmacnianie na kole i z wykorzystaniem innych sprzętów\n
- \nZapisy: https://www.polephysioszkolenia.pl/pl/p/Kurs-instruktora-aerial-
- hoop-poziom-II-23-24.01.-Szczecin-1500-zl-/94\n\nSzczegóły: https://aeri
- al.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-hoop-poziom-ii-1f4ac5
- 4f
-URL:https://aerial.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-hoop-p
- oziom-ii-1f4ac54f
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Euforia Pole Dance\, Grodzka 7\, Szczecin
-GEO:53.4298114;14.5928676
-END:VEVENT
-BEGIN:VEVENT
 UID:1439931a-0204-423f-95d5-cb8b0e3f127b@aerial.cyrkarium.com
 DTSTAMP:20261201T171434Z
 DTSTART;VALUE=DATE:20270123
@@ -150,6 +127,29 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Euforia Pole Dance\, ul. Grodzka 7\, Szczecin
 GEO:53.4285;14.5528
+END:VEVENT
+BEGIN:VEVENT
+UID:1f4ac54f-c2f6-470d-a220-7d29395f5787@aerial.cyrkarium.com
+DTSTAMP:20261220T103818Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:KURS INSTRUKTORA AERIAL HOOP - POZIOM II
+DESCRIPTION:Prowadzi: Anna Fysz\n\nOrganizator: Pole & Physio Szkolenia\n\n
+ - Anatomia\n- Prewencja urazów i kontuzji\n- Technika elementów - zwisy 
+ (np. na łokciach\, stawie skokowym\, ścięgnie Achillesa\, biodrach)\, m
+ eathook\, zaawansowane figury na górnej obręczy\n- Tricki\, combosy\, dr
+ opy\, zjazdy\, rolle\, przechwyty\n- Progresja figur siłowych\, ćwiczeni
+ a akcesoryjne\, wzmacnianie na kole i z wykorzystaniem innych sprzętów\n
+ \nZapisy: https://www.polephysioszkolenia.pl/pl/p/Kurs-instruktora-aerial-
+ hoop-poziom-II-23-24.01.-Szczecin-1500-zl-/94\n\nSzczegóły: https://aeri
+ al.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-hoop-poziom-ii-1f4ac5
+ 4f
+URL:https://aerial.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-hoop-p
+ oziom-ii-1f4ac54f
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Euforia Pole Dance\, Grodzka 7\, Szczecin
+GEO:53.4298114;14.5928676
 END:VEVENT
 BEGIN:VEVENT
 UID:20f20dd1-991a-4af5-819b-000d190656a6@aerial.cyrkarium.com

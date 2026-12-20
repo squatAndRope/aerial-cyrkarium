@@ -252,24 +252,6 @@ LOCATION:ul. Portowa 5\, Grudziądz
 GEO:53.4884384;18.7458507
 END:VEVENT
 BEGIN:VEVENT
-UID:724ed7f9-3479-4256-9bec-cce1e9a7901c@aerial.cyrkarium.com
-DTSTAMP:20261123T203438Z
-DTSTART;VALUE=DATE:20270320
-DTEND;VALUE=DATE:20270322
-SUMMARY:AERIALHOLIC Rokietnica 2027
-DESCRIPTION:Organizator: Poledanceholic Rokietnica\n\nOgólnopolskie zawody
-  aerial w Rokietnicy pod Poznaniem\, od organizatorów Poledanceholic. Dwa
-  dni zawodów. Kategorie i zapisy w wydarzeniu na Facebooku.\n\nZapisy: ht
- tps://www.facebook.com/events/1125356149836237/\n\nSzczegóły: https://ae
- rial.cyrkarium.com/calendar/?e=aerialholic-rokietnica-2027-724ed7f9
-URL:https://aerial.cyrkarium.com/calendar/?e=aerialholic-rokietnica-2027-72
- 4ed7f9
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Rokietnicki Ośrodek Sportu\, ul. Szamotulska 29\, Rokietnica
-GEO:52.5129953;16.7412196
-END:VEVENT
-BEGIN:VEVENT
 UID:0d980d8b-deff-411d-847e-48b2029b8eeb@aerial.cyrkarium.com
 DTSTAMP:20261123T203438Z
 DTSTART;VALUE=DATE:20270320
@@ -287,6 +269,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Strzelce Krajeńskie
 GEO:52.8785785;15.5326861
+END:VEVENT
+BEGIN:VEVENT
+UID:724ed7f9-3479-4256-9bec-cce1e9a7901c@aerial.cyrkarium.com
+DTSTAMP:20261123T203438Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:AERIALHOLIC Rokietnica 2027
+DESCRIPTION:Organizator: Poledanceholic Rokietnica\n\nOgólnopolskie zawody
+  aerial w Rokietnicy pod Poznaniem\, od organizatorów Poledanceholic. Dwa
+  dni zawodów. Kategorie i zapisy w wydarzeniu na Facebooku.\n\nZapisy: ht
+ tps://www.facebook.com/events/1125356149836237/\n\nSzczegóły: https://ae
+ rial.cyrkarium.com/calendar/?e=aerialholic-rokietnica-2027-724ed7f9
+URL:https://aerial.cyrkarium.com/calendar/?e=aerialholic-rokietnica-2027-72
+ 4ed7f9
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Rokietnicki Ośrodek Sportu\, ul. Szamotulska 29\, Rokietnica
+GEO:52.5129953;16.7412196
 END:VEVENT
 BEGIN:VEVENT
 UID:91ce77c6-4aa8-46fb-abe8-bde81bd3a5b2@aerial.cyrkarium.com

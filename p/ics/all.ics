@@ -9,30 +9,6 @@ X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:a77f2236-d6c1-4b58-9314-41201256ea6f@aerial.cyrkarium.com
-DTSTAMP:20261018T084617Z
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261025
-SUMMARY:Super Halloween
-DESCRIPTION:Organizator: Latające Studio\n\n📅 24 października 2026 (so
- bota)\n🕖 Start: 19:00\n📍 Latające Studio\, ul. Głogowska 152\, Poz
- nań\nWSTĘP WOLNY - objęty wejściówkami\n\nW tym roku zapraszamy na SU
- PER pokaz halloweenowy z tematem przewodnim superbohaterów!\nNa scenie zo
- baczymy bohaterów z supermocami - tych dobrych albo tych złych\, oraz bo
- haterów\, którzy po prostu są super.\n\nNa scenie zobaczycie:\n🕷️ 
- akrobatykę powietrzną na aerial hoop i nie tylko\;\n🕸️ choreografie
-  burleskowe i fusion bellydance\;\n👻 klimatyczne występy\, które wpro
- wadzą Was w lekko straszną\, ale pełną śmiechu atmosferę.\n\nTo noc 
- dla wszystkich przebierańców i wspólnej…\n\nZapisy: https://www.faceb
- ook.com/share/1KJRMg5hcx/\n\nSzczegóły: https://aerial.cyrkarium.com/cal
- endar/?e=super-halloween-a77f2236
-URL:https://aerial.cyrkarium.com/calendar/?e=super-halloween-a77f2236
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Latające Studio\, ul. Głogowska 152\, Poznań
-GEO:52.4006632;16.9197326
-END:VEVENT
-BEGIN:VEVENT
 UID:9b1a597f-92c3-4724-8932-7baf31cd953c@aerial.cyrkarium.com
 DTSTAMP:20261023T101729Z
 DTSTART;VALUE=DATE:20261024
@@ -102,6 +78,30 @@ LOCATION:Aerial Dance Studio\, ul. Olbrachta 48/56\, Warszawa
 GEO:52.2297;21.0122
 END:VEVENT
 BEGIN:VEVENT
+UID:a77f2236-d6c1-4b58-9314-41201256ea6f@aerial.cyrkarium.com
+DTSTAMP:20261018T084617Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Super Halloween
+DESCRIPTION:Organizator: Latające Studio\n\n📅 24 października 2026 (so
+ bota)\n🕖 Start: 19:00\n📍 Latające Studio\, ul. Głogowska 152\, Poz
+ nań\nWSTĘP WOLNY - objęty wejściówkami\n\nW tym roku zapraszamy na SU
+ PER pokaz halloweenowy z tematem przewodnim superbohaterów!\nNa scenie zo
+ baczymy bohaterów z supermocami - tych dobrych albo tych złych\, oraz bo
+ haterów\, którzy po prostu są super.\n\nNa scenie zobaczycie:\n🕷️ 
+ akrobatykę powietrzną na aerial hoop i nie tylko\;\n🕸️ choreografie
+  burleskowe i fusion bellydance\;\n👻 klimatyczne występy\, które wpro
+ wadzą Was w lekko straszną\, ale pełną śmiechu atmosferę.\n\nTo noc 
+ dla wszystkich przebierańców i wspólnej…\n\nZapisy: https://www.faceb
+ ook.com/share/1KJRMg5hcx/\n\nSzczegóły: https://aerial.cyrkarium.com/cal
+ endar/?e=super-halloween-a77f2236
+URL:https://aerial.cyrkarium.com/calendar/?e=super-halloween-a77f2236
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Latające Studio\, ul. Głogowska 152\, Poznań
+GEO:52.4006632;16.9197326
+END:VEVENT
+BEGIN:VEVENT
 UID:d750e2fe-4707-4d6f-8c81-016940e66774@aerial.cyrkarium.com
 DTSTAMP:20261119T101227Z
 DTSTART;VALUE=DATE:20261025
@@ -122,6 +122,52 @@ DESCRIPTION:Prowadzi: Zuza Libera\n\nOrganizator: Aerial Moon Studio\n\n
  com/calendar/?e=sesja-zdjeciowa-jesienna-kolo-szarfa-flying-pole-d750e2fe
 URL:https://aerial.cyrkarium.com/calendar/?e=sesja-zdjeciowa-jesienna-kolo-
  szarfa-flying-pole-d750e2fe
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
+GEO:51.1263106;16.9781963
+END:VEVENT
+BEGIN:VEVENT
+UID:d5a08498-554f-4d98-96db-18a9b9db5330@aerial.cyrkarium.com
+DTSTAMP:20261109T184646Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Halloweenowe Aerial Silks z Wiktorią - podstawa
+DESCRIPTION:Organizator: Aerial Moon Studio\n\n👻 Straszne rzeczy w naszy
+ m studiu! 🎃\n\nCzekają na Was specjalne halloweenowe zajęcia z high h
+ eels\, koła oraz szarf 🤸🏼‍♀️ Będzie specjalna choreografia i
+  straszne figurki (nie tylko w wykonaniu 😉)\, a to wszystko w klimatycz
+ nie udekorowanym studiu. Za to na Was liczymy\, że zobaczymy Was w najstr
+ aszniejszych przebraniach 🧟‍♀️ W końcu co to za zajęcia\, bez m
+ ożliwości zrobienia pamiątkowych zdjęć na koniec! Przygotujcie się j
+ ak najlepiej 💜\n\nZapisy: https://zapisy.activenow.pl/aerial-moon-studi
+ o-wydarzenia/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=hal
+ loweenowe-aerial-silks-z-wiktoria-podstawa-d5a08498
+URL:https://aerial.cyrkarium.com/calendar/?e=halloweenowe-aerial-silks-z-wi
+ ktoria-podstawa-d5a08498
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
+GEO:51.1263106;16.9781963
+END:VEVENT
+BEGIN:VEVENT
+UID:ff59d66f-a232-4229-97a2-e39dbf7b8de8@aerial.cyrkarium.com
+DTSTAMP:20261119T101227Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Halloweenowy Aerial Hoop z Zuzą - podstawa
+DESCRIPTION:Prowadzi: Zuza Libera\n\nOrganizator: Aerial Moon Studio\n\n
+ 👻 Straszne rzeczy w naszym studiu! 🎃\n\nCzekają na Was specjalne ha
+ lloweenowe zajęcia z high heels\, koła oraz szarf 🤸🏼‍♀️ Będ
+ zie specjalna choreografia i straszne figurki (nie tylko w wykonaniu 😉)
+ \, a to wszystko w klimatycznie udekorowanym studiu. Za to na Was liczymy\
+ , że zobaczymy Was w najstraszniejszych przebraniach 🧟‍♀️ W koń
+ cu co to za zajęcia\, bez możliwości zrobienia pamiątkowych zdjęć na
+  koniec! Przygotujcie się jak najlepiej 💜\n\nZapisy: https://zapisy.ac
+ tivenow.pl/aerial-moon-studio-wydarzenia/\n\nSzczegóły: https://aerial.c
+ yrkarium.com/calendar/?e=halloweenowy-aerial-hoop-z-zuza-podstawa-ff59d66f
+URL:https://aerial.cyrkarium.com/calendar/?e=halloweenowy-aerial-hoop-z-zuz
+ a-podstawa-ff59d66f
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
@@ -175,52 +221,6 @@ LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
 GEO:51.1263106;16.9781963
 END:VEVENT
 BEGIN:VEVENT
-UID:d5a08498-554f-4d98-96db-18a9b9db5330@aerial.cyrkarium.com
-DTSTAMP:20261109T184646Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-SUMMARY:Halloweenowe Aerial Silks z Wiktorią - podstawa
-DESCRIPTION:Organizator: Aerial Moon Studio\n\n👻 Straszne rzeczy w naszy
- m studiu! 🎃\n\nCzekają na Was specjalne halloweenowe zajęcia z high h
- eels\, koła oraz szarf 🤸🏼‍♀️ Będzie specjalna choreografia i
-  straszne figurki (nie tylko w wykonaniu 😉)\, a to wszystko w klimatycz
- nie udekorowanym studiu. Za to na Was liczymy\, że zobaczymy Was w najstr
- aszniejszych przebraniach 🧟‍♀️ W końcu co to za zajęcia\, bez m
- ożliwości zrobienia pamiątkowych zdjęć na koniec! Przygotujcie się j
- ak najlepiej 💜\n\nZapisy: https://zapisy.activenow.pl/aerial-moon-studi
- o-wydarzenia/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=hal
- loweenowe-aerial-silks-z-wiktoria-podstawa-d5a08498
-URL:https://aerial.cyrkarium.com/calendar/?e=halloweenowe-aerial-silks-z-wi
- ktoria-podstawa-d5a08498
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
-GEO:51.1263106;16.9781963
-END:VEVENT
-BEGIN:VEVENT
-UID:ff59d66f-a232-4229-97a2-e39dbf7b8de8@aerial.cyrkarium.com
-DTSTAMP:20261119T101227Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-SUMMARY:Halloweenowy Aerial Hoop z Zuzą - podstawa
-DESCRIPTION:Prowadzi: Zuza Libera\n\nOrganizator: Aerial Moon Studio\n\n
- 👻 Straszne rzeczy w naszym studiu! 🎃\n\nCzekają na Was specjalne ha
- lloweenowe zajęcia z high heels\, koła oraz szarf 🤸🏼‍♀️ Będ
- zie specjalna choreografia i straszne figurki (nie tylko w wykonaniu 😉)
- \, a to wszystko w klimatycznie udekorowanym studiu. Za to na Was liczymy\
- , że zobaczymy Was w najstraszniejszych przebraniach 🧟‍♀️ W koń
- cu co to za zajęcia\, bez możliwości zrobienia pamiątkowych zdjęć na
-  koniec! Przygotujcie się jak najlepiej 💜\n\nZapisy: https://zapisy.ac
- tivenow.pl/aerial-moon-studio-wydarzenia/\n\nSzczegóły: https://aerial.c
- yrkarium.com/calendar/?e=halloweenowy-aerial-hoop-z-zuza-podstawa-ff59d66f
-URL:https://aerial.cyrkarium.com/calendar/?e=halloweenowy-aerial-hoop-z-zuz
- a-podstawa-ff59d66f
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
-GEO:51.1263106;16.9781963
-END:VEVENT
-BEGIN:VEVENT
 UID:e5ffb113-1524-4487-83c3-f2352bb51e59@aerial.cyrkarium.com
 DTSTAMP:20261119T101227Z
 DTSTART;VALUE=DATE:20261114
@@ -243,6 +243,23 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Spółdzielców 26\, Konin
 GEO:52.2301933;18.2521112
+END:VEVENT
+BEGIN:VEVENT
+UID:c525884c-db62-4948-a372-b172972b4c4d@aerial.cyrkarium.com
+DTSTAMP:20261031T122631Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Warsztat aerial & gym
+DESCRIPTION:Organizator: Uni gim\n\nSzarfy od podstaw. Warsztat wzbogacony 
+ o bazę gimnastyczną aby w bezpieczny sposób przygotować ciało do nieb
+ ezpiecznych ewolucji w powietrzu.\n\nZapisy: https://unigim.pl/ewo-gim/gra
+ fik-zajec-dla-doroslych/\n\nSzczegóły: https://aerial.cyrkarium.com/cale
+ ndar/?e=warsztat-aerial-gym-c525884c
+URL:https://aerial.cyrkarium.com/calendar/?e=warsztat-aerial-gym-c525884c
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Kościuszki 104\, Katowice\, Katowice
+GEO:50.2598987;19.0215852
 END:VEVENT
 BEGIN:VEVENT
 UID:41369449-cf10-40a3-892e-f243c0ced053@aerial.cyrkarium.com
@@ -269,23 +286,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Euforia Pole Dance\, ul.Grodzka 7\, Szczecin
 GEO:53.4285;14.5528
-END:VEVENT
-BEGIN:VEVENT
-UID:c525884c-db62-4948-a372-b172972b4c4d@aerial.cyrkarium.com
-DTSTAMP:20261031T122631Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261115
-SUMMARY:Warsztat aerial & gym
-DESCRIPTION:Organizator: Uni gim\n\nSzarfy od podstaw. Warsztat wzbogacony 
- o bazę gimnastyczną aby w bezpieczny sposób przygotować ciało do nieb
- ezpiecznych ewolucji w powietrzu.\n\nZapisy: https://unigim.pl/ewo-gim/gra
- fik-zajec-dla-doroslych/\n\nSzczegóły: https://aerial.cyrkarium.com/cale
- ndar/?e=warsztat-aerial-gym-c525884c
-URL:https://aerial.cyrkarium.com/calendar/?e=warsztat-aerial-gym-c525884c
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Kościuszki 104\, Katowice\, Katowice
-GEO:50.2598987;19.0215852
 END:VEVENT
 BEGIN:VEVENT
 UID:32612c80-c4c7-408b-a6c2-bcd547510599@aerial.cyrkarium.com
@@ -339,32 +339,6 @@ LOCATION:Łódź
 GEO:51.7592;19.456
 END:VEVENT
 BEGIN:VEVENT
-UID:5b9c831c-8e27-4dd3-b885-d41e20c72370@aerial.cyrkarium.com
-DTSTAMP:20261119T101227Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261123
-SUMMARY:Nicolas Stocco - Aerial Hoop&Trapeze - Harmonic Motion
-DESCRIPTION:Prowadzi: Nicolas Stocco\n\nOrganizator: Fundacja Cyrkarium\n\n
- Harmonic Motion to metodologia opracowana dla aerialistów — nauka\, ćw
- iczenie i optymalizacja techniki na trapezie statycznym\, trapezie taneczn
- ym i aerial hoop.\n\nGłównym celem warsztatów jest rozwijanie koordynac
- ji w powietrzu\, co wymaga od naszej fizyczności dostosowania się do pra
- w fizyki kształtujących nasze ruchy. Będziemy pracować nad optymalizac
- ją techniki\, skupiając się na budowaniu świadomości dotyczącej poł
- ożenia łopatek i pracy ze środkiem ciężkości ciała w przestrzeni.\n
- \nCzego się nauczysz\nBeatsy i dynamika — generowanie mocy\, optymaliza
- cja\, warianty na rękach/kolanach/łokciach\nKipsy…\n\nZapisy: https://
- pretix.eu/cyrkarium/nicolas-stocco/\n\nSzczegóły: https://aerial.cyrkari
- um.com/calendar/?e=nicolas-stocco-aerial-hoop-trapeze-harmonic-motion-5b9c
- 831c
-URL:https://aerial.cyrkarium.com/calendar/?e=nicolas-stocco-aerial-hoop-tra
- peze-harmonic-motion-5b9c831c
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:AkroSPOT\, ul. Węglowa 1\, Poznań
-GEO:52.4064;16.9252
-END:VEVENT
-BEGIN:VEVENT
 UID:da511f1b-a627-4c2d-ad2f-1f29eb6a7683@aerial.cyrkarium.com
 DTSTAMP:20261018T081208Z
 DTSTART;VALUE=DATE:20261121
@@ -409,43 +383,69 @@ LOCATION:Flamingo Pole Dance Studio\, ul. 3 Maja 2\, Oława
 GEO:50.9464292;17.296311
 END:VEVENT
 BEGIN:VEVENT
-UID:3a2d55b9-cd73-4a39-969b-78743653387c@aerial.cyrkarium.com
-DTSTAMP:20261125T151320Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Zajęcia próbne Aerial Hoop
-DESCRIPTION:Prowadzi: Jessica Bach\n\nOrganizator: Move Atelier\n\nJuż 28 
- listopada o 13:00 odbędą się zajęcia próbne z Kół Cyrkowych z Jessi
- ką za jedyne 10 zł z okazji otwarcia studia. Poznaj Move i chodź sprawd
- zić czy te zajęcia są dla ciebie✨\nIlość miejsc: 6\n\nZapisy: https
- ://app.fitssey.com/moveatelier\n\nSzczegóły: https://aerial.cyrkarium.co
- m/calendar/?e=zajecia-probne-aerial-hoop-3a2d55b9
-URL:https://aerial.cyrkarium.com/calendar/?e=zajecia-probne-aerial-hoop-3a2
- d55b9
+UID:5b9c831c-8e27-4dd3-b885-d41e20c72370@aerial.cyrkarium.com
+DTSTAMP:20261119T101227Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261123
+SUMMARY:Nicolas Stocco - Aerial Hoop&Trapeze - Harmonic Motion
+DESCRIPTION:Prowadzi: Nicolas Stocco\n\nOrganizator: Fundacja Cyrkarium\n\n
+ Harmonic Motion to metodologia opracowana dla aerialistów — nauka\, ćw
+ iczenie i optymalizacja techniki na trapezie statycznym\, trapezie taneczn
+ ym i aerial hoop.\n\nGłównym celem warsztatów jest rozwijanie koordynac
+ ji w powietrzu\, co wymaga od naszej fizyczności dostosowania się do pra
+ w fizyki kształtujących nasze ruchy. Będziemy pracować nad optymalizac
+ ją techniki\, skupiając się na budowaniu świadomości dotyczącej poł
+ ożenia łopatek i pracy ze środkiem ciężkości ciała w przestrzeni.\n
+ \nCzego się nauczysz\nBeatsy i dynamika — generowanie mocy\, optymaliza
+ cja\, warianty na rękach/kolanach/łokciach\nKipsy…\n\nZapisy: https://
+ pretix.eu/cyrkarium/nicolas-stocco/\n\nSzczegóły: https://aerial.cyrkari
+ um.com/calendar/?e=nicolas-stocco-aerial-hoop-trapeze-harmonic-motion-5b9c
+ 831c
+URL:https://aerial.cyrkarium.com/calendar/?e=nicolas-stocco-aerial-hoop-tra
+ peze-harmonic-motion-5b9c831c
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-LOCATION:Move Atelier\, Plac Dworcowy 3\, Brzeg
-GEO:50.8614882;17.470497
+LOCATION:AkroSPOT\, ul. Węglowa 1\, Poznań
+GEO:52.4064;16.9252
 END:VEVENT
 BEGIN:VEVENT
-UID:4ff6e9f2-f460-470c-b4c4-7a61e4321ef9@aerial.cyrkarium.com
-DTSTAMP:20261125T151318Z
+UID:2bc4febb-6741-4ab8-b019-997c21642ca3@aerial.cyrkarium.com
+DTSTAMP:20261109T210430Z
 DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Zajęcia próbne Aerial Silks
-DESCRIPTION:Prowadzi: Wiktoria Sucharska\n\nOrganizator: Move Atelier\n\nJu
- ż 28 listopada o 14:00 oraz 15:00 odbędą się zajęcia próbne z Szarf 
- Akrobatycznych z Wiktorią za jedyne 10 zł z okazji otwarcia studia. Pozn
- aj Move i chodź sprawdzić czy te zajęcia są dla ciebie✨\nIlość mie
- jsc na kazdą godzinę: 6\nNie ma co się zastanawiać\n\nZapisy: https://
- app.fitssey.com/moveatelier\n\nSzczegóły: https://aerial.cyrkarium.com/c
- alendar/?e=zajecia-probne-aerial-silks-4ff6e9f2
-URL:https://aerial.cyrkarium.com/calendar/?e=zajecia-probne-aerial-silks-4f
- f6e9f2
+DTEND;VALUE=DATE:20261130
+SUMMARY:Szkolenie instruktorskie Aerial Hoop Basic
+DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nDwudniowe szkoleni
+ e instruktorskie z koła z legitymacją\, w małych grupach. Od 16 lat\, p
+ o co najmniej roku treningów pole lub aerial. Kolejne terminy: 16–17.01
+ \, 20–21.02\, 6–7.03 i 15–16.05.2027. Zapisy przez stronę organizat
+ ora. Źródło: flyingrose.pl\n\nZapisy: https://www.flyingrose.pl/szkolen
+ ie-instruktorskie-z-legitymacja-Aerial-Hoop-Basic\n\nSzczegóły: https://
+ aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aerial-hoop-basi
+ c-2bc4febb
+URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
+ l-hoop-basic-2bc4febb
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-LOCATION:Move Atelier\, Plac Dworcowy 3\, Brzeg
-GEO:50.8614882;17.470497
+LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
+GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:4c6b7baa-838e-4600-a7d5-45d39c522dbd@aerial.cyrkarium.com
+DTSTAMP:20261026T071348Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261130
+SUMMARY:Kurs Sędziowski PFA 2026/2027
+DESCRIPTION:Organizator: Polska Federacja Aerialu\n\nSzkolenie dla przyszł
+ ych sędziów zawodów aerial prowadzone przez Polską Federację Aerialu.
+  Zapisy otwarte. Źródło: aerialpolska.pl\n\nZapisy: https://aerialpolsk
+ a.pl/kurs-sedziowski\n\nSzczegóły: https://aerial.cyrkarium.com/calendar
+ /?e=kurs-sedziowski-pfa-2026-2027-4c6b7baa
+URL:https://aerial.cyrkarium.com/calendar/?e=kurs-sedziowski-pfa-2026-2027-
+ 4c6b7baa
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Poznań
+GEO:52.4006632;16.9197326
 END:VEVENT
 BEGIN:VEVENT
 UID:67c0ad58-a0ee-48e6-be29-0e71cc779b20@aerial.cyrkarium.com
@@ -474,43 +474,43 @@ LOCATION:Euforia Pole Dance\, Grodzka 7\, Szczecin
 GEO:53.4285;14.5528
 END:VEVENT
 BEGIN:VEVENT
-UID:4c6b7baa-838e-4600-a7d5-45d39c522dbd@aerial.cyrkarium.com
-DTSTAMP:20261026T071348Z
+UID:4ff6e9f2-f460-470c-b4c4-7a61e4321ef9@aerial.cyrkarium.com
+DTSTAMP:20261125T151318Z
 DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261130
-SUMMARY:Kurs Sędziowski PFA 2026/2027
-DESCRIPTION:Organizator: Polska Federacja Aerialu\n\nSzkolenie dla przyszł
- ych sędziów zawodów aerial prowadzone przez Polską Federację Aerialu.
-  Zapisy otwarte. Źródło: aerialpolska.pl\n\nZapisy: https://aerialpolsk
- a.pl/kurs-sedziowski\n\nSzczegóły: https://aerial.cyrkarium.com/calendar
- /?e=kurs-sedziowski-pfa-2026-2027-4c6b7baa
-URL:https://aerial.cyrkarium.com/calendar/?e=kurs-sedziowski-pfa-2026-2027-
- 4c6b7baa
+DTEND;VALUE=DATE:20261129
+SUMMARY:Zajęcia próbne Aerial Silks
+DESCRIPTION:Prowadzi: Wiktoria Sucharska\n\nOrganizator: Move Atelier\n\nJu
+ ż 28 listopada o 14:00 oraz 15:00 odbędą się zajęcia próbne z Szarf 
+ Akrobatycznych z Wiktorią za jedyne 10 zł z okazji otwarcia studia. Pozn
+ aj Move i chodź sprawdzić czy te zajęcia są dla ciebie✨\nIlość mie
+ jsc na kazdą godzinę: 6\nNie ma co się zastanawiać\n\nZapisy: https://
+ app.fitssey.com/moveatelier\n\nSzczegóły: https://aerial.cyrkarium.com/c
+ alendar/?e=zajecia-probne-aerial-silks-4ff6e9f2
+URL:https://aerial.cyrkarium.com/calendar/?e=zajecia-probne-aerial-silks-4f
+ f6e9f2
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-LOCATION:Poznań
-GEO:52.4006632;16.9197326
+LOCATION:Move Atelier\, Plac Dworcowy 3\, Brzeg
+GEO:50.8614882;17.470497
 END:VEVENT
 BEGIN:VEVENT
-UID:2bc4febb-6741-4ab8-b019-997c21642ca3@aerial.cyrkarium.com
-DTSTAMP:20261109T210430Z
+UID:3a2d55b9-cd73-4a39-969b-78743653387c@aerial.cyrkarium.com
+DTSTAMP:20261125T151320Z
 DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261130
-SUMMARY:Szkolenie instruktorskie Aerial Hoop Basic
-DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nDwudniowe szkoleni
- e instruktorskie z koła z legitymacją\, w małych grupach. Od 16 lat\, p
- o co najmniej roku treningów pole lub aerial. Kolejne terminy: 16–17.01
- \, 20–21.02\, 6–7.03 i 15–16.05.2027. Zapisy przez stronę organizat
- ora. Źródło: flyingrose.pl\n\nZapisy: https://www.flyingrose.pl/szkolen
- ie-instruktorskie-z-legitymacja-Aerial-Hoop-Basic\n\nSzczegóły: https://
- aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aerial-hoop-basi
- c-2bc4febb
-URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
- l-hoop-basic-2bc4febb
+DTEND;VALUE=DATE:20261129
+SUMMARY:Zajęcia próbne Aerial Hoop
+DESCRIPTION:Prowadzi: Jessica Bach\n\nOrganizator: Move Atelier\n\nJuż 28 
+ listopada o 13:00 odbędą się zajęcia próbne z Kół Cyrkowych z Jessi
+ ką za jedyne 10 zł z okazji otwarcia studia. Poznaj Move i chodź sprawd
+ zić czy te zajęcia są dla ciebie✨\nIlość miejsc: 6\n\nZapisy: https
+ ://app.fitssey.com/moveatelier\n\nSzczegóły: https://aerial.cyrkarium.co
+ m/calendar/?e=zajecia-probne-aerial-hoop-3a2d55b9
+URL:https://aerial.cyrkarium.com/calendar/?e=zajecia-probne-aerial-hoop-3a2
+ d55b9
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
-GEO:51.7728245;19.478486
+LOCATION:Move Atelier\, Plac Dworcowy 3\, Brzeg
+GEO:50.8614882;17.470497
 END:VEVENT
 BEGIN:VEVENT
 UID:c31b0197-b70b-48c8-9615-7baf0c15f4dc@aerial.cyrkarium.com
@@ -572,28 +572,29 @@ LOCATION:Łódź
 GEO:51.7728245;19.478486
 END:VEVENT
 BEGIN:VEVENT
-UID:9142cbb8-9726-4ce3-91d2-75fd54380ffb@aerial.cyrkarium.com
+UID:c3391d24-b8b3-42b8-b8ae-7f0d69559f41@aerial.cyrkarium.com
 DTSTAMP:20261119T101227Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:Warsztaty Anatomia szpagatu w aerialu z Emilią Lewicką
-DESCRIPTION:Prowadzi: Emilia Lewicka\n\nOrganizator: White Swan Studio Tań
- ca i Akrobatyki Powietrznej\n\nHej! \nZapraszamy na warsztaty anatomii szp
- agatu w aerialu z Emilią Lewicką (@limia2302)! \nDowiesz się co ogranic
- za Twój szpagat\, jak skutecznie pracować nad mobilnością\, jakie ćwi
- czenia wykonywać na podłodze\, aby bezpiecznie przenieść pełny zakres
-  na sprzęt. \nDla osób\, które dopiero marzą o szpagacie\, także dla 
- tych\, którzy robią szpagat i chcą nad nim pracować. \nKażda uczestni
- czka dostaje workbook z częścią teoretyczną i miejscem na notatki wła
- sne oraz certyfikat.\n\nZapisy: https://facebook.com/studiotancawhiteswan\
- n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=warsztaty-anatomi
- a-szpagatu-w-aerialu-z-emilia-lew-9142cbb8
-URL:https://aerial.cyrkarium.com/calendar/?e=warsztaty-anatomia-szpagatu-w-
- aerialu-z-emilia-lew-9142cbb8
+SUMMARY:Warsztaty szarfowe z Oleną Hawran
+DESCRIPTION:Prowadzi: Olena Hawran\n\nOrganizator: Grupa Magnifica · Centr
+ um Aerial Circus\n\nMikołajkowe warsztaty na szarfie z Oleną Hawran: wyc
+ howanką Ocelot Foundation w Legnicy\, artystką występującą w Szwajcar
+ ii\, Niemczech i na Węgrzech\, prowadzącą własną szkołę akrobatyki 
+ powietrznej w Przemyślu.\n\nNowe elementy\, dynamiczne triki\, technika w
+ ybicia\, kontrola ciała w ruchu\, płynne przejścia i widowiskowe sekwen
+ cje.\n\nBloki do wyboru:\n• 10:00–12:00 Blok I: poziom średniozaawans
+ owany i zaawansowany.\n• 12:15–14:15 Blok II: dla trenerów\, dodatkow
+ o asekuracja w dynamice.\n• 14:45–16:45 Blok III: młodzież 10–16 l
+ at\, która wchodzi na szarfę nakrywką\, ale nie jest jeszcze…\n\nZapi
+ sy: https://www.facebook.com/grupamagnifica\n\nSzczegóły: https://aerial
+ .cyrkarium.com/calendar/?e=warsztaty-szarfowe-z-olena-hawran-c3391d24
+URL:https://aerial.cyrkarium.com/calendar/?e=warsztaty-szarfowe-z-olena-haw
+ ran-c3391d24
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-LOCATION:Kiełczowska 191/9\, Wrocław
-GEO:51.1263106;16.9781963
+LOCATION:Centrum Aerial Circus\, ul. Wrocławska 7\, Bielany Wrocławskie
+GEO:51.0418903;16.9706201
 END:VEVENT
 BEGIN:VEVENT
 UID:438abdba-7ae1-41a9-aa1c-7f438e47bb48@aerial.cyrkarium.com
@@ -619,29 +620,28 @@ LOCATION:Projekt Gimnastyka\, ul. Siewna 15 (Vera Sport\, I piętro)\, Łó
 GEO:51.7592;19.456
 END:VEVENT
 BEGIN:VEVENT
-UID:c3391d24-b8b3-42b8-b8ae-7f0d69559f41@aerial.cyrkarium.com
+UID:9142cbb8-9726-4ce3-91d2-75fd54380ffb@aerial.cyrkarium.com
 DTSTAMP:20261119T101227Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:Warsztaty szarfowe z Oleną Hawran
-DESCRIPTION:Prowadzi: Olena Hawran\n\nOrganizator: Grupa Magnifica · Centr
- um Aerial Circus\n\nMikołajkowe warsztaty na szarfie z Oleną Hawran: wyc
- howanką Ocelot Foundation w Legnicy\, artystką występującą w Szwajcar
- ii\, Niemczech i na Węgrzech\, prowadzącą własną szkołę akrobatyki 
- powietrznej w Przemyślu.\n\nNowe elementy\, dynamiczne triki\, technika w
- ybicia\, kontrola ciała w ruchu\, płynne przejścia i widowiskowe sekwen
- cje.\n\nBloki do wyboru:\n• 10:00–12:00 Blok I: poziom średniozaawans
- owany i zaawansowany.\n• 12:15–14:15 Blok II: dla trenerów\, dodatkow
- o asekuracja w dynamice.\n• 14:45–16:45 Blok III: młodzież 10–16 l
- at\, która wchodzi na szarfę nakrywką\, ale nie jest jeszcze…\n\nZapi
- sy: https://www.facebook.com/grupamagnifica\n\nSzczegóły: https://aerial
- .cyrkarium.com/calendar/?e=warsztaty-szarfowe-z-olena-hawran-c3391d24
-URL:https://aerial.cyrkarium.com/calendar/?e=warsztaty-szarfowe-z-olena-haw
- ran-c3391d24
+SUMMARY:Warsztaty Anatomia szpagatu w aerialu z Emilią Lewicką
+DESCRIPTION:Prowadzi: Emilia Lewicka\n\nOrganizator: White Swan Studio Tań
+ ca i Akrobatyki Powietrznej\n\nHej! \nZapraszamy na warsztaty anatomii szp
+ agatu w aerialu z Emilią Lewicką (@limia2302)! \nDowiesz się co ogranic
+ za Twój szpagat\, jak skutecznie pracować nad mobilnością\, jakie ćwi
+ czenia wykonywać na podłodze\, aby bezpiecznie przenieść pełny zakres
+  na sprzęt. \nDla osób\, które dopiero marzą o szpagacie\, także dla 
+ tych\, którzy robią szpagat i chcą nad nim pracować. \nKażda uczestni
+ czka dostaje workbook z częścią teoretyczną i miejscem na notatki wła
+ sne oraz certyfikat.\n\nZapisy: https://facebook.com/studiotancawhiteswan\
+ n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=warsztaty-anatomi
+ a-szpagatu-w-aerialu-z-emilia-lew-9142cbb8
+URL:https://aerial.cyrkarium.com/calendar/?e=warsztaty-anatomia-szpagatu-w-
+ aerialu-z-emilia-lew-9142cbb8
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-LOCATION:Centrum Aerial Circus\, ul. Wrocławska 7\, Bielany Wrocławskie
-GEO:51.0418903;16.9706201
+LOCATION:Kiełczowska 191/9\, Wrocław
+GEO:51.1263106;16.9781963
 END:VEVENT
 BEGIN:VEVENT
 UID:3684b432-5ff0-4491-a2bf-3c4f9f7c3f61@aerial.cyrkarium.com
@@ -717,6 +717,25 @@ LOCATION:Hala Widowiskowo-Sportowa w Kleczewie  ul. Białobrodzka 33 (62-54
 GEO:52.3707265;18.1779886
 END:VEVENT
 BEGIN:VEVENT
+UID:0a84bf60-0354-4fc6-9512-977d19ef3323@aerial.cyrkarium.com
+DTSTAMP:20261025T155855Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261214
+SUMMARY:V Międzynarodowy Turniej Akrobatyki Powietrznej "Przestrzeń Lotu"
+DESCRIPTION:Organizator: Klub Sportowy "Przestrzeń Lotu"\n\nMiędzynarodow
+ y Turniej Akrobatyki Powietrznej "Przestrzeń Lotu"\n\n12.12.2026 - szarfy
+ \, duety na szarfach\n13.12.2026 - szarfy oraz występy na kole\n\nZapisy:
+  https://www.facebook.com/przestrzenlotu\n\nSzczegóły: https://aerial.cy
+ rkarium.com/calendar/?e=v-miedzynarodowy-turniej-akrobatyki-powietrznej-pr
+ -0a84bf60
+URL:https://aerial.cyrkarium.com/calendar/?e=v-miedzynarodowy-turniej-akrob
+ atyki-powietrznej-pr-0a84bf60
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hala Sportowa w Starachowicach\, Starachowice
+GEO:51.0384569;21.0820842
+END:VEVENT
+BEGIN:VEVENT
 UID:8a6f6477-5dca-4f18-80d6-b407b132dee3@aerial.cyrkarium.com
 DTSTAMP:20261203T161425Z
 DTSTART;VALUE=DATE:20261212
@@ -740,45 +759,28 @@ LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
 GEO:51.1263106;16.9781963
 END:VEVENT
 BEGIN:VEVENT
-UID:0a84bf60-0354-4fc6-9512-977d19ef3323@aerial.cyrkarium.com
-DTSTAMP:20261025T155855Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261214
-SUMMARY:V Międzynarodowy Turniej Akrobatyki Powietrznej "Przestrzeń Lotu"
-DESCRIPTION:Organizator: Klub Sportowy "Przestrzeń Lotu"\n\nMiędzynarodow
- y Turniej Akrobatyki Powietrznej "Przestrzeń Lotu"\n\n12.12.2026 - szarfy
- \, duety na szarfach\n13.12.2026 - szarfy oraz występy na kole\n\nZapisy:
-  https://www.facebook.com/przestrzenlotu\n\nSzczegóły: https://aerial.cy
- rkarium.com/calendar/?e=v-miedzynarodowy-turniej-akrobatyki-powietrznej-pr
- -0a84bf60
-URL:https://aerial.cyrkarium.com/calendar/?e=v-miedzynarodowy-turniej-akrob
- atyki-powietrznej-pr-0a84bf60
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Hala Sportowa w Starachowicach\, Starachowice
-GEO:51.0384569;21.0820842
-END:VEVENT
-BEGIN:VEVENT
-UID:6ea2475f-c63a-4116-9ba3-d8d08fe0b4e9@aerial.cyrkarium.com
-DTSTAMP:20261211T105657Z
+UID:2f518ba9-97d0-45f0-b9fb-078b2e15cab7@aerial.cyrkarium.com
+DTSTAMP:20261119T101227Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Świąteczna Sesja Aerialowa na kole
-DESCRIPTION:Organizator: Moje Kadry Fotografia\n\nŚwiąteczna sesja zdjęc
- iowa na kole we Wrocławiu. Koło ozdobione jak cukrowa laska\, lampki\, w
- ielki lizak i inne świąteczne dodatki. Fotografka pomaga ustawić figury
-  i dobrać ujęcia\, więc sesja jest dla każdego: i dla osób trenujący
- ch od lat\, i dla zaczynających przygodę z aerial hoop.\n\nPakiety\, cen
- y\, godziny i miejsce: w wiadomości do Moje Kadry na Instagramie lub Face
- booku.\n\nZapisy: https://www.instagram.com/mojekadry_fotografia/\n\nSzcze
- góły: https://aerial.cyrkarium.com/calendar/?e=swiateczna-sesja-aerialow
- a-na-kole-6ea2475f
-URL:https://aerial.cyrkarium.com/calendar/?e=swiateczna-sesja-aerialowa-na-
- kole-6ea2475f
+SUMMARY:(nie)winny stretching z Asią
+DESCRIPTION:Prowadzi: Asia Rudny\n\nOrganizator: Aerial Moon Studio\n\nWcho
+ dzimy w ten zimowy czas na ciepło! 🥰\nZapraszamy na (nie)winny stretch
+ ing\, czyli zajęcia\, na których zadbasz o relaks ciała i duszy pod oki
+ em Asi Rudny 🍷\n\nZajęcia trwają 90 minut i są na poziomie open\, wi
+ ęc nie musisz się o nic martwić ✨ Dla każdego uczestnika zostanie pr
+ zygotowany specjalny napój\, który ogrzeje Was od środka i zrelaksuje W
+ aszą duszę.  Preferencje każdego zostaną uwzględnione w przygotowaniu
+  tego ciepłego naparu. 😊\n\nCena za zajęcia to 80 zł.\n\nZapisy: htt
+ ps://zapisy.activenow.pl/aerial-moon-studio-wydarzenia/\n\nSzczegóły: ht
+ tps://aerial.cyrkarium.com/calendar/?e=nie-winny-stretching-z-asia-2f518ba
+ 9
+URL:https://aerial.cyrkarium.com/calendar/?e=nie-winny-stretching-z-asia-2f
+ 518ba9
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-LOCATION:Wrocław
-GEO:51.1079;17.0385
+LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
+GEO:51.1263106;16.9781963
 END:VEVENT
 BEGIN:VEVENT
 UID:5baef6d9-57bd-4a63-9022-a1f8f8b3c4df@aerial.cyrkarium.com
@@ -831,70 +833,26 @@ LOCATION:HEAVEN Aerial Dance Studio Kraków\, Kraków
 GEO:50.0469432;19.9971534
 END:VEVENT
 BEGIN:VEVENT
-UID:2f518ba9-97d0-45f0-b9fb-078b2e15cab7@aerial.cyrkarium.com
-DTSTAMP:20261119T101227Z
+UID:6ea2475f-c63a-4116-9ba3-d8d08fe0b4e9@aerial.cyrkarium.com
+DTSTAMP:20261211T105657Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:(nie)winny stretching z Asią
-DESCRIPTION:Prowadzi: Asia Rudny\n\nOrganizator: Aerial Moon Studio\n\nWcho
- dzimy w ten zimowy czas na ciepło! 🥰\nZapraszamy na (nie)winny stretch
- ing\, czyli zajęcia\, na których zadbasz o relaks ciała i duszy pod oki
- em Asi Rudny 🍷\n\nZajęcia trwają 90 minut i są na poziomie open\, wi
- ęc nie musisz się o nic martwić ✨ Dla każdego uczestnika zostanie pr
- zygotowany specjalny napój\, który ogrzeje Was od środka i zrelaksuje W
- aszą duszę.  Preferencje każdego zostaną uwzględnione w przygotowaniu
-  tego ciepłego naparu. 😊\n\nCena za zajęcia to 80 zł.\n\nZapisy: htt
- ps://zapisy.activenow.pl/aerial-moon-studio-wydarzenia/\n\nSzczegóły: ht
- tps://aerial.cyrkarium.com/calendar/?e=nie-winny-stretching-z-asia-2f518ba
- 9
-URL:https://aerial.cyrkarium.com/calendar/?e=nie-winny-stretching-z-asia-2f
- 518ba9
+SUMMARY:Świąteczna Sesja Aerialowa na kole
+DESCRIPTION:Organizator: Moje Kadry Fotografia\n\nŚwiąteczna sesja zdjęc
+ iowa na kole we Wrocławiu. Koło ozdobione jak cukrowa laska\, lampki\, w
+ ielki lizak i inne świąteczne dodatki. Fotografka pomaga ustawić figury
+  i dobrać ujęcia\, więc sesja jest dla każdego: i dla osób trenujący
+ ch od lat\, i dla zaczynających przygodę z aerial hoop.\n\nPakiety\, cen
+ y\, godziny i miejsce: w wiadomości do Moje Kadry na Instagramie lub Face
+ booku.\n\nZapisy: https://www.instagram.com/mojekadry_fotografia/\n\nSzcze
+ góły: https://aerial.cyrkarium.com/calendar/?e=swiateczna-sesja-aerialow
+ a-na-kole-6ea2475f
+URL:https://aerial.cyrkarium.com/calendar/?e=swiateczna-sesja-aerialowa-na-
+ kole-6ea2475f
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
-GEO:51.1263106;16.9781963
-END:VEVENT
-BEGIN:VEVENT
-UID:13d6c28b-af18-4c72-86d6-b692345f243c@aerial.cyrkarium.com
-DTSTAMP:20261205T083829Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Świąteczne warsztaty w Skypole Aerial Studio
-DESCRIPTION:Organizator: Skypole Dance Studio\n\nŚwiąteczne warsztaty z c
- horeografii na kole (aerial hoop) połączone z nagrywkami. 19 grudnia\, 1
- 9:00–20:30.\n\nCena: 90 zł. Zapisy przez Instagram studia.\n\nZapisy: h
- ttps://www.instagram.com/skypole.dance.studio/\n\nSzczegóły: https://aer
- ial.cyrkarium.com/calendar/?e=swiateczne-warsztaty-w-skypole-aerial-studio
- -13d6c28b
-URL:https://aerial.cyrkarium.com/calendar/?e=swiateczne-warsztaty-w-skypole
- -aerial-studio-13d6c28b
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Skypole Aerial Studio\, ul. Sportowa 57\, Pszczółki
-GEO:54.1723418;18.6754957
-END:VEVENT
-BEGIN:VEVENT
-UID:8323f00f-9f4e-497e-9792-a0b15fad9b9f@aerial.cyrkarium.com
-DTSTAMP:20261203T161423Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Christmas Silks z Wiktorią
-DESCRIPTION:Prowadzi: Wiktoria Sucharska\n\nOrganizator: Aerial Moon Studio
- \n\n🎄 Czas na świąteczny klimat w Aerial Moon Studio! 🎄\n\nRazem z
-  Wiktorią zapraszamy Was na zajęcia na szarfach w świątecznej\, zimowe
- j atmosferze. Spokojnie\, zimno Wam nie będzie - rozgrzejecie się nowymi
-  figurkami z naszą Mikołajką\, więc mamy nadzieję\, że przez cały r
- ok byliście grzeczni. 😉 Wpadnijcie do nas między lepieniem pierogów 
- a pakowaniem prezentów i poczujmy razem grudniowe święto w powietrzu! 
- 💜\n\n🕰 90 minut\n💰 80 zł\n\nZapisy: https://zapisy.activenow.pl/
- aerial-moon-studio-wydarzenia/\n\nSzczegóły: https://aerial.cyrkarium.co
- m/calendar/?e=christmas-silks-z-wiktoria-8323f00f
-URL:https://aerial.cyrkarium.com/calendar/?e=christmas-silks-z-wiktoria-832
- 3f00f
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
-GEO:51.1263106;16.9781963
+LOCATION:Wrocław
+GEO:51.1079;17.0385
 END:VEVENT
 BEGIN:VEVENT
 UID:782080a4-a836-4ceb-b240-3c646232692e@aerial.cyrkarium.com
@@ -937,6 +895,48 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Stefana Jaracza 40\, Łódź
 GEO:51.7687323;19.4569911
+END:VEVENT
+BEGIN:VEVENT
+UID:8323f00f-9f4e-497e-9792-a0b15fad9b9f@aerial.cyrkarium.com
+DTSTAMP:20261203T161423Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Christmas Silks z Wiktorią
+DESCRIPTION:Prowadzi: Wiktoria Sucharska\n\nOrganizator: Aerial Moon Studio
+ \n\n🎄 Czas na świąteczny klimat w Aerial Moon Studio! 🎄\n\nRazem z
+  Wiktorią zapraszamy Was na zajęcia na szarfach w świątecznej\, zimowe
+ j atmosferze. Spokojnie\, zimno Wam nie będzie - rozgrzejecie się nowymi
+  figurkami z naszą Mikołajką\, więc mamy nadzieję\, że przez cały r
+ ok byliście grzeczni. 😉 Wpadnijcie do nas między lepieniem pierogów 
+ a pakowaniem prezentów i poczujmy razem grudniowe święto w powietrzu! 
+ 💜\n\n🕰 90 minut\n💰 80 zł\n\nZapisy: https://zapisy.activenow.pl/
+ aerial-moon-studio-wydarzenia/\n\nSzczegóły: https://aerial.cyrkarium.co
+ m/calendar/?e=christmas-silks-z-wiktoria-8323f00f
+URL:https://aerial.cyrkarium.com/calendar/?e=christmas-silks-z-wiktoria-832
+ 3f00f
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
+GEO:51.1263106;16.9781963
+END:VEVENT
+BEGIN:VEVENT
+UID:13d6c28b-af18-4c72-86d6-b692345f243c@aerial.cyrkarium.com
+DTSTAMP:20261205T083829Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Świąteczne warsztaty w Skypole Aerial Studio
+DESCRIPTION:Organizator: Skypole Dance Studio\n\nŚwiąteczne warsztaty z c
+ horeografii na kole (aerial hoop) połączone z nagrywkami. 19 grudnia\, 1
+ 9:00–20:30.\n\nCena: 90 zł. Zapisy przez Instagram studia.\n\nZapisy: h
+ ttps://www.instagram.com/skypole.dance.studio/\n\nSzczegóły: https://aer
+ ial.cyrkarium.com/calendar/?e=swiateczne-warsztaty-w-skypole-aerial-studio
+ -13d6c28b
+URL:https://aerial.cyrkarium.com/calendar/?e=swiateczne-warsztaty-w-skypole
+ -aerial-studio-13d6c28b
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Skypole Aerial Studio\, ul. Sportowa 57\, Pszczółki
+GEO:54.1723418;18.6754957
 END:VEVENT
 BEGIN:VEVENT
 UID:77f5a5b7-5c31-4c91-acfc-000f960e8a22@aerial.cyrkarium.com
@@ -1192,50 +1192,26 @@ LOCATION:MO Studio Treningu\, ul. Zegrzyńska 6 lok. 4\, Legionowo
 GEO:52.403217;20.9490717
 END:VEVENT
 BEGIN:VEVENT
-UID:5e568254-a5fa-481e-8cec-5060f8924d2b@aerial.cyrkarium.com
-DTSTAMP:20261220T080201Z
+UID:c46c5b4f-2b24-4255-9994-c8ee0cca47d5@aerial.cyrkarium.com
+DTSTAMP:20261120T191617Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:II Kurs Sędziowski PFA
-DESCRIPTION:Organizator: Polska Federacja Aerialu\n\nJednodniowe szkolenie 
- dla przyszłych sędziów zawodów aerialowych: system oceniania PFA\, tec
- hnika i wykonanie\, trudność\, artyzm\, potrącenia oraz praktyka sędzi
- owania. Wieczorem egzamin praktyczny. Wybrani absolwenci mogą sędziować
-  I Otwarte Mistrzostwa PFA (5–7 marca 2027\, Łódź). Szczegóły i zap
- isy na stronie Polskiej Federacji Aerialu.\n\nZapisy: https://aerialpolska
- .pl/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=ii-kurs-sedz
- iowski-pfa-5e568254
-URL:https://aerial.cyrkarium.com/calendar/?e=ii-kurs-sedziowski-pfa-5e56825
- 4
+SUMMARY:Warsztaty Aerial Hoop z Mistrzynią Świata Sarą Kreis
+DESCRIPTION:Prowadzi: Sara Kreis\n\nOrganizator: SŁOWIANKA Studio Pole Dan
+ ce i Beti Hadej\n\nWarsztaty na kole aerial z mistrzynią świata Sarą Kr
+ eis w studiu Słowianka w Ząbkowicach Śląskich. Sobota\, 10:00–18:00.
+  Studio zaprasza wszystkich pasjonatów aerial hoop. Szczegóły i zapisy 
+ u organizatorów (wydarzenie na Facebooku studia).\n\nZapisy: https://www.
+ instagram.com/slowianka.studio.poledance/\n\nSzczegóły: https://aerial.c
+ yrkarium.com/calendar/?e=warsztaty-aerial-hoop-z-mistrzynia-swiata-sara-kr
+ e-c46c5b4f
+URL:https://aerial.cyrkarium.com/calendar/?e=warsztaty-aerial-hoop-z-mistrz
+ ynia-swiata-sara-kre-c46c5b4f
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-LOCATION:Poznań
-GEO:52.4006632;16.9197326
-END:VEVENT
-BEGIN:VEVENT
-UID:34507d13-13e3-45eb-94eb-a8850b58ae61@aerial.cyrkarium.com
-DTSTAMP:20261211T105630Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270123
-SUMMARY:Aerial Winter Camp 2027 · Wisła (akrobatyka powietrzna i narty)
-DESCRIPTION:Organizator: Klub Sportowy FlyingYoga\n\nZimowy obóz dla dziew
- czynek w Wiśle\, 6 noclegów w centrum miasta. Codziennie 90 minut akroba
- tyki powietrznej (szarfy\, koła\, hamaki) i 30 minut stretchingu\, a do t
- ego 4 dni nauki jazdy na nartach z karnetem. Nie trzeba mieć doświadczen
- ia ani w akrobatyce\, ani w narciarstwie: zajęcia są w małych grupach\,
-  dopasowane do poziomu.\n\nW programie także aquapark\, lodowisko\, bal p
- rzebierańców\, karaoke\, wieczór talentów i pamiątkowa sesja zdjęcio
- wa. Telefony tylko przez godzinę dziennie.\n\nCena 3090 zł\, w promocji 
- świątecznej 2690 zł przy zapisie do 16 grudnia 2026. Cena nie obejmuje 
- dojazdu ani…\n\nZapisy: https://www.flyingyogapl.com/#oboz-zimowy\n\nSzc
- zegóły: https://aerial.cyrkarium.com/calendar/?e=aerial-winter-camp-2027
- -wisla-akrobatyka-powietrzn-34507d13
-URL:https://aerial.cyrkarium.com/calendar/?e=aerial-winter-camp-2027-wisla-
- akrobatyka-powietrzn-34507d13
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Wisła\, nocleg w centrum miasta\, Wisła
-GEO:49.6357259;18.9101831
+LOCATION:SŁOWIANKA Studio Pole Dance\, pl. Marii Skłodowskiej-Curie 1\, Z
+ ąbkowice Śląskie
+GEO:50.5904544;16.8099741
 END:VEVENT
 BEGIN:VEVENT
 UID:a5ef9783-c39c-439e-a969-6383199d39bc@aerial.cyrkarium.com
@@ -1263,26 +1239,50 @@ LOCATION:Studio Miłe\, ul. Wiadukt 5/H4\, 15-001 Białystok\, Białystok
 GEO:53.132398;23.1591679
 END:VEVENT
 BEGIN:VEVENT
-UID:c46c5b4f-2b24-4255-9994-c8ee0cca47d5@aerial.cyrkarium.com
-DTSTAMP:20261120T191617Z
+UID:34507d13-13e3-45eb-94eb-a8850b58ae61@aerial.cyrkarium.com
+DTSTAMP:20261211T105630Z
 DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-SUMMARY:Warsztaty Aerial Hoop z Mistrzynią Świata Sarą Kreis
-DESCRIPTION:Prowadzi: Sara Kreis\n\nOrganizator: SŁOWIANKA Studio Pole Dan
- ce i Beti Hadej\n\nWarsztaty na kole aerial z mistrzynią świata Sarą Kr
- eis w studiu Słowianka w Ząbkowicach Śląskich. Sobota\, 10:00–18:00.
-  Studio zaprasza wszystkich pasjonatów aerial hoop. Szczegóły i zapisy 
- u organizatorów (wydarzenie na Facebooku studia).\n\nZapisy: https://www.
- instagram.com/slowianka.studio.poledance/\n\nSzczegóły: https://aerial.c
- yrkarium.com/calendar/?e=warsztaty-aerial-hoop-z-mistrzynia-swiata-sara-kr
- e-c46c5b4f
-URL:https://aerial.cyrkarium.com/calendar/?e=warsztaty-aerial-hoop-z-mistrz
- ynia-swiata-sara-kre-c46c5b4f
+DTEND;VALUE=DATE:20270123
+SUMMARY:Aerial Winter Camp 2027 · Wisła (akrobatyka powietrzna i narty)
+DESCRIPTION:Organizator: Klub Sportowy FlyingYoga\n\nZimowy obóz dla dziew
+ czynek w Wiśle\, 6 noclegów w centrum miasta. Codziennie 90 minut akroba
+ tyki powietrznej (szarfy\, koła\, hamaki) i 30 minut stretchingu\, a do t
+ ego 4 dni nauki jazdy na nartach z karnetem. Nie trzeba mieć doświadczen
+ ia ani w akrobatyce\, ani w narciarstwie: zajęcia są w małych grupach\,
+  dopasowane do poziomu.\n\nW programie także aquapark\, lodowisko\, bal p
+ rzebierańców\, karaoke\, wieczór talentów i pamiątkowa sesja zdjęcio
+ wa. Telefony tylko przez godzinę dziennie.\n\nCena 3090 zł\, w promocji 
+ świątecznej 2690 zł przy zapisie do 16 grudnia 2026. Cena nie obejmuje 
+ dojazdu ani…\n\nZapisy: https://www.flyingyogapl.com/#oboz-zimowy\n\nSzc
+ zegóły: https://aerial.cyrkarium.com/calendar/?e=aerial-winter-camp-2027
+ -wisla-akrobatyka-powietrzn-34507d13
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-winter-camp-2027-wisla-
+ akrobatyka-powietrzn-34507d13
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-LOCATION:SŁOWIANKA Studio Pole Dance\, pl. Marii Skłodowskiej-Curie 1\, Z
- ąbkowice Śląskie
-GEO:50.5904544;16.8099741
+LOCATION:Wisła\, nocleg w centrum miasta\, Wisła
+GEO:49.6357259;18.9101831
+END:VEVENT
+BEGIN:VEVENT
+UID:5e568254-a5fa-481e-8cec-5060f8924d2b@aerial.cyrkarium.com
+DTSTAMP:20261220T080201Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:II Kurs Sędziowski PFA
+DESCRIPTION:Organizator: Polska Federacja Aerialu\n\nJednodniowe szkolenie 
+ dla przyszłych sędziów zawodów aerialowych: system oceniania PFA\, tec
+ hnika i wykonanie\, trudność\, artyzm\, potrącenia oraz praktyka sędzi
+ owania. Wieczorem egzamin praktyczny. Wybrani absolwenci mogą sędziować
+  I Otwarte Mistrzostwa PFA (5–7 marca 2027\, Łódź). Szczegóły i zap
+ isy na stronie Polskiej Federacji Aerialu.\n\nZapisy: https://aerialpolska
+ .pl/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=ii-kurs-sedz
+ iowski-pfa-5e568254
+URL:https://aerial.cyrkarium.com/calendar/?e=ii-kurs-sedziowski-pfa-5e56825
+ 4
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Poznań
+GEO:52.4006632;16.9197326
 END:VEVENT
 BEGIN:VEVENT
 UID:042f81e1-8331-4305-8bb2-0172508fc040@aerial.cyrkarium.com
@@ -1305,29 +1305,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:GoFly Studio\, ul. Starorudzka 10b\, Łódź
 GEO:51.7150853;19.4384287
-END:VEVENT
-BEGIN:VEVENT
-UID:1f4ac54f-c2f6-470d-a220-7d29395f5787@aerial.cyrkarium.com
-DTSTAMP:20261220T103818Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270125
-SUMMARY:KURS INSTRUKTORA AERIAL HOOP - POZIOM II
-DESCRIPTION:Prowadzi: Anna Fysz\n\nOrganizator: Pole & Physio Szkolenia\n\n
- - Anatomia\n- Prewencja urazów i kontuzji\n- Technika elementów - zwisy 
- (np. na łokciach\, stawie skokowym\, ścięgnie Achillesa\, biodrach)\, m
- eathook\, zaawansowane figury na górnej obręczy\n- Tricki\, combosy\, dr
- opy\, zjazdy\, rolle\, przechwyty\n- Progresja figur siłowych\, ćwiczeni
- a akcesoryjne\, wzmacnianie na kole i z wykorzystaniem innych sprzętów\n
- \nZapisy: https://www.polephysioszkolenia.pl/pl/p/Kurs-instruktora-aerial-
- hoop-poziom-II-23-24.01.-Szczecin-1500-zl-/94\n\nSzczegóły: https://aeri
- al.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-hoop-poziom-ii-1f4ac5
- 4f
-URL:https://aerial.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-hoop-p
- oziom-ii-1f4ac54f
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Euforia Pole Dance\, Grodzka 7\, Szczecin
-GEO:53.4298114;14.5928676
 END:VEVENT
 BEGIN:VEVENT
 UID:635d51ef-6914-4ba8-a131-06286076169b@aerial.cyrkarium.com
@@ -1374,6 +1351,29 @@ LOCATION:Euforia Pole Dance\, ul. Grodzka 7\, Szczecin
 GEO:53.4285;14.5528
 END:VEVENT
 BEGIN:VEVENT
+UID:1f4ac54f-c2f6-470d-a220-7d29395f5787@aerial.cyrkarium.com
+DTSTAMP:20261220T103818Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:KURS INSTRUKTORA AERIAL HOOP - POZIOM II
+DESCRIPTION:Prowadzi: Anna Fysz\n\nOrganizator: Pole & Physio Szkolenia\n\n
+ - Anatomia\n- Prewencja urazów i kontuzji\n- Technika elementów - zwisy 
+ (np. na łokciach\, stawie skokowym\, ścięgnie Achillesa\, biodrach)\, m
+ eathook\, zaawansowane figury na górnej obręczy\n- Tricki\, combosy\, dr
+ opy\, zjazdy\, rolle\, przechwyty\n- Progresja figur siłowych\, ćwiczeni
+ a akcesoryjne\, wzmacnianie na kole i z wykorzystaniem innych sprzętów\n
+ \nZapisy: https://www.polephysioszkolenia.pl/pl/p/Kurs-instruktora-aerial-
+ hoop-poziom-II-23-24.01.-Szczecin-1500-zl-/94\n\nSzczegóły: https://aeri
+ al.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-hoop-poziom-ii-1f4ac5
+ 4f
+URL:https://aerial.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-hoop-p
+ oziom-ii-1f4ac54f
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Euforia Pole Dance\, Grodzka 7\, Szczecin
+GEO:53.4298114;14.5928676
+END:VEVENT
+BEGIN:VEVENT
 UID:927c4ee7-4660-4cdd-8a9b-58a838d3cb95@aerial.cyrkarium.com
 DTSTAMP:20261213T080705Z
 DTSTART;VALUE=DATE:20270125
@@ -1416,26 +1416,6 @@ LOCATION:Park Trampolin GOjump\, ul. Jana Długosza 59-75\, Wrocław
 GEO:51.1358662;17.0673254
 END:VEVENT
 BEGIN:VEVENT
-UID:e94fbcea-91f2-4ea1-a790-f247bd535c02@aerial.cyrkarium.com
-DTSTAMP:20261121T163015Z
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270201
-SUMMARY:Aerial & Chill · Winter Pole Camp Szczyrk 2027
-DESCRIPTION:Organizator: Aerial & Chill\n\nZimowy obóz w górach: pole dan
- ce\, exotic\, aerial hoop\, aerial silks\, stretching i salsa\, a do tego 
- snowboard\, narty\, sauna i odpoczynek. Limitowana edycja 2027\, zapisy ot
- warte. Szczegóły\, cena i miejsce w wydarzeniu na Facebooku.\n\nZapisy: 
- https://www.facebook.com/events/1392739012660074/\n\nSzczegóły: https://
- aerial.cyrkarium.com/calendar/?e=aerial-chill-winter-pole-camp-szczyrk-202
- 7-e94fbcea
-URL:https://aerial.cyrkarium.com/calendar/?e=aerial-chill-winter-pole-camp-
- szczyrk-2027-e94fbcea
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Szczyrk
-GEO:49.7165976;19.0254613
-END:VEVENT
-BEGIN:VEVENT
 UID:ff3a3d7c-2eb2-4ecc-a33f-b62fa7672262@aerial.cyrkarium.com
 DTSTAMP:20261018T081341Z
 DTSTART;VALUE=DATE:20270129
@@ -1458,6 +1438,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Hala sportowa w Łapczycy\, Łapczyca
 GEO:49.960957;20.3781439
+END:VEVENT
+BEGIN:VEVENT
+UID:e94fbcea-91f2-4ea1-a790-f247bd535c02@aerial.cyrkarium.com
+DTSTAMP:20261121T163015Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Aerial & Chill · Winter Pole Camp Szczyrk 2027
+DESCRIPTION:Organizator: Aerial & Chill\n\nZimowy obóz w górach: pole dan
+ ce\, exotic\, aerial hoop\, aerial silks\, stretching i salsa\, a do tego 
+ snowboard\, narty\, sauna i odpoczynek. Limitowana edycja 2027\, zapisy ot
+ warte. Szczegóły\, cena i miejsce w wydarzeniu na Facebooku.\n\nZapisy: 
+ https://www.facebook.com/events/1392739012660074/\n\nSzczegóły: https://
+ aerial.cyrkarium.com/calendar/?e=aerial-chill-winter-pole-camp-szczyrk-202
+ 7-e94fbcea
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-chill-winter-pole-camp-
+ szczyrk-2027-e94fbcea
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Szczyrk
+GEO:49.7165976;19.0254613
 END:VEVENT
 BEGIN:VEVENT
 UID:9702d99f-6414-4ce3-9784-8e1321fdb936@aerial.cyrkarium.com
@@ -1507,6 +1507,28 @@ LOCATION:FLY SCHOOL\, ul. Zawiszy 14 (też ul. Sokołowska 9 i Łomianki)\,
 GEO:52.2439833;20.9628238
 END:VEVENT
 BEGIN:VEVENT
+UID:503af2df-2dfe-4d2f-93d5-bcf39d80233e@aerial.cyrkarium.com
+DTSTAMP:20261114T193522Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+SUMMARY:Szkolenie instruktorskie Aerial Silks Basic
+DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nWeekendowe szkolen
+ ie instruktorskie z szarf powietrznych na poziomie podstawowym\, zakończo
+ ne certyfikatem i legitymacją instruktora. Zajęcia w sobotę i niedziel
+ ę w godzinach 9:00–18:30. Wymagany mniej więcej roczny staż treningow
+ y w aerialu lub pole dance\, przyjmowane są osoby od 16 lat. Grupy liczą
+  od 4 do 10 osób. Źródło: flyingrose.pl\n\nZapisy: https://www.flyingr
+ ose.pl/szkolenie-instruktorskie-z-legitymacja-Aerial-Silks-Basic\n\nSzczeg
+ óły: https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-a
+ erial-silks-basic-503af2df
+URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
+ l-silks-basic-503af2df
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
+GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
 UID:57a14046-709a-46a2-a133-f6802290a73d@aerial.cyrkarium.com
 DTSTAMP:20261205T080746Z
 DTSTART;VALUE=DATE:20270206
@@ -1532,28 +1554,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Point Place Studio\, ul. Tęczowa 57/D126\, Wrocław
 GEO:51.1263106;16.9781963
-END:VEVENT
-BEGIN:VEVENT
-UID:503af2df-2dfe-4d2f-93d5-bcf39d80233e@aerial.cyrkarium.com
-DTSTAMP:20261114T193522Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270208
-SUMMARY:Szkolenie instruktorskie Aerial Silks Basic
-DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nWeekendowe szkolen
- ie instruktorskie z szarf powietrznych na poziomie podstawowym\, zakończo
- ne certyfikatem i legitymacją instruktora. Zajęcia w sobotę i niedziel
- ę w godzinach 9:00–18:30. Wymagany mniej więcej roczny staż treningow
- y w aerialu lub pole dance\, przyjmowane są osoby od 16 lat. Grupy liczą
-  od 4 do 10 osób. Źródło: flyingrose.pl\n\nZapisy: https://www.flyingr
- ose.pl/szkolenie-instruktorskie-z-legitymacja-Aerial-Silks-Basic\n\nSzczeg
- óły: https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-a
- erial-silks-basic-503af2df
-URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
- l-silks-basic-503af2df
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
-GEO:51.7728245;19.478486
 END:VEVENT
 BEGIN:VEVENT
 UID:214424dd-392e-4976-aa20-d99917f80f8f@aerial.cyrkarium.com
@@ -1708,6 +1708,23 @@ LOCATION:Cyrk Zodiak\, ul. Jodłowa 25\, Szczecin
 GEO:53.4307088;14.5074919
 END:VEVENT
 BEGIN:VEVENT
+UID:fffc6068-57c3-418e-9faf-d7abeb0ce606@aerial.cyrkarium.com
+DTSTAMP:20261018T084023Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:Aerial Elite Championship Międzynarodowy Turniej Aerial Silk
+DESCRIPTION:Organizator: Aerial Elite Akademia Akrobatyki Powietrznej\n\nZa
+ pisy: https://www.facebook.com/share/1G8zJb638e/\n\nSzczegóły: https://a
+ erial.cyrkarium.com/calendar/?e=aerial-elite-championship-miedzynarodowy-t
+ urniej-a-fffc6068
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-elite-championship-mied
+ zynarodowy-turniej-a-fffc6068
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Kielce
+GEO:50.8719903;20.6310488
+END:VEVENT
+BEGIN:VEVENT
 UID:48232c83-3e4c-4151-a625-55f898246ddf@aerial.cyrkarium.com
 DTSTAMP:20261119T101227Z
 DTSTART;VALUE=DATE:20270227
@@ -1732,23 +1749,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Akademia Akrobatyki Powietrznej\, ul. Przedwiośnie 5A\, Wrocław
 GEO:51.1079;17.0385
-END:VEVENT
-BEGIN:VEVENT
-UID:fffc6068-57c3-418e-9faf-d7abeb0ce606@aerial.cyrkarium.com
-DTSTAMP:20261018T084023Z
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270301
-SUMMARY:Aerial Elite Championship Międzynarodowy Turniej Aerial Silk
-DESCRIPTION:Organizator: Aerial Elite Akademia Akrobatyki Powietrznej\n\nZa
- pisy: https://www.facebook.com/share/1G8zJb638e/\n\nSzczegóły: https://a
- erial.cyrkarium.com/calendar/?e=aerial-elite-championship-miedzynarodowy-t
- urniej-a-fffc6068
-URL:https://aerial.cyrkarium.com/calendar/?e=aerial-elite-championship-mied
- zynarodowy-turniej-a-fffc6068
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Kielce
-GEO:50.8719903;20.6310488
 END:VEVENT
 BEGIN:VEVENT
 UID:5a7f9df6-9137-464d-a8b8-d634d8130e8a@aerial.cyrkarium.com
@@ -1787,6 +1787,25 @@ LOCATION:FITOLOGY\, ul. Norwida 1\, Warszawa
 GEO:52.2319581;21.0067249
 END:VEVENT
 BEGIN:VEVENT
+UID:39f024ed-46fe-4d58-a971-1fa75b3257ec@aerial.cyrkarium.com
+DTSTAMP:20261121T075919Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+SUMMARY:Szkolenie instruktorskie Aerial Hoop LEVEL 2
+DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nSzkolenie instrukt
+ orskie z legitymacją z koła napowietrznego na poziomie średniozaawansow
+ anym. Dwa dni w godzinach 9:00–18:00\, łącznie około 18 godzin. Źró
+ dło: flyingrose.pl\n\nZapisy: https://www.flyingrose.pl/szkolenie-aerial-
+ hoop-level-2\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=szko
+ lenie-instruktorskie-aerial-hoop-level-2-39f024ed
+URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
+ l-hoop-level-2-39f024ed
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Cloud Dance Studio\, ul. Brukowa 6\, Łódź
+GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
 UID:2abafc61-683b-4320-94fc-5889eee5f895@aerial.cyrkarium.com
 DTSTAMP:20261119T101227Z
 DTSTART;VALUE=DATE:20270306
@@ -1805,25 +1824,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Akademia Akrobatyki Powietrznej\, Przedwiośnie 5A\, Wrocław
 GEO:51.1089776;17.0326689
-END:VEVENT
-BEGIN:VEVENT
-UID:39f024ed-46fe-4d58-a971-1fa75b3257ec@aerial.cyrkarium.com
-DTSTAMP:20261121T075919Z
-DTSTART;VALUE=DATE:20270306
-DTEND;VALUE=DATE:20270308
-SUMMARY:Szkolenie instruktorskie Aerial Hoop LEVEL 2
-DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nSzkolenie instrukt
- orskie z legitymacją z koła napowietrznego na poziomie średniozaawansow
- anym. Dwa dni w godzinach 9:00–18:00\, łącznie około 18 godzin. Źró
- dło: flyingrose.pl\n\nZapisy: https://www.flyingrose.pl/szkolenie-aerial-
- hoop-level-2\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=szko
- lenie-instruktorskie-aerial-hoop-level-2-39f024ed
-URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
- l-hoop-level-2-39f024ed
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Cloud Dance Studio\, ul. Brukowa 6\, Łódź
-GEO:51.7728245;19.478486
 END:VEVENT
 BEGIN:VEVENT
 UID:cfa4385f-26c0-4476-8e35-08d3c60cef05@aerial.cyrkarium.com
@@ -1849,6 +1849,43 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:ul. Portowa 5\, Grudziądz
 GEO:53.4884384;18.7458507
+END:VEVENT
+BEGIN:VEVENT
+UID:0d980d8b-deff-411d-847e-48b2029b8eeb@aerial.cyrkarium.com
+DTSTAMP:20261123T203438Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:Art Cup 2027 · Ogólnopolskie Zawody w Akrobatyce Powietrznej
+DESCRIPTION:Organizator: Klub Sportowy Art\n\nOgólnopolskie zawody w akrob
+ atyce powietrznej w Strzelcach Krajeńskich\, organizowane przez Klub Spor
+ towy Art. Zgłoszenia od 30 listopada 2026. Kategorie\, miejsce i regulami
+ n w wydarzeniu na Facebooku.\n\nZapisy: https://www.facebook.com/events/18
+ 19321429078222/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=a
+ rt-cup-2027-ogolnopolskie-zawody-w-akrobatyce-pow-0d980d8b
+URL:https://aerial.cyrkarium.com/calendar/?e=art-cup-2027-ogolnopolskie-zaw
+ ody-w-akrobatyce-pow-0d980d8b
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Strzelce Krajeńskie
+GEO:52.8785785;15.5326861
+END:VEVENT
+BEGIN:VEVENT
+UID:724ed7f9-3479-4256-9bec-cce1e9a7901c@aerial.cyrkarium.com
+DTSTAMP:20261123T203438Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:AERIALHOLIC Rokietnica 2027
+DESCRIPTION:Organizator: Poledanceholic Rokietnica\n\nOgólnopolskie zawody
+  aerial w Rokietnicy pod Poznaniem\, od organizatorów Poledanceholic. Dwa
+  dni zawodów. Kategorie i zapisy w wydarzeniu na Facebooku.\n\nZapisy: ht
+ tps://www.facebook.com/events/1125356149836237/\n\nSzczegóły: https://ae
+ rial.cyrkarium.com/calendar/?e=aerialholic-rokietnica-2027-724ed7f9
+URL:https://aerial.cyrkarium.com/calendar/?e=aerialholic-rokietnica-2027-72
+ 4ed7f9
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Rokietnicki Ośrodek Sportu\, ul. Szamotulska 29\, Rokietnica
+GEO:52.5129953;16.7412196
 END:VEVENT
 BEGIN:VEVENT
 UID:2599c3dc-8a03-410c-8637-f5af91359b1c@aerial.cyrkarium.com
@@ -1878,59 +1915,6 @@ LOCATION:Point Place Studio\, ul. Tęczowa 57/D126\, Wrocław
 GEO:51.1263106;16.9781963
 END:VEVENT
 BEGIN:VEVENT
-UID:724ed7f9-3479-4256-9bec-cce1e9a7901c@aerial.cyrkarium.com
-DTSTAMP:20261123T203438Z
-DTSTART;VALUE=DATE:20270320
-DTEND;VALUE=DATE:20270322
-SUMMARY:AERIALHOLIC Rokietnica 2027
-DESCRIPTION:Organizator: Poledanceholic Rokietnica\n\nOgólnopolskie zawody
-  aerial w Rokietnicy pod Poznaniem\, od organizatorów Poledanceholic. Dwa
-  dni zawodów. Kategorie i zapisy w wydarzeniu na Facebooku.\n\nZapisy: ht
- tps://www.facebook.com/events/1125356149836237/\n\nSzczegóły: https://ae
- rial.cyrkarium.com/calendar/?e=aerialholic-rokietnica-2027-724ed7f9
-URL:https://aerial.cyrkarium.com/calendar/?e=aerialholic-rokietnica-2027-72
- 4ed7f9
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Rokietnicki Ośrodek Sportu\, ul. Szamotulska 29\, Rokietnica
-GEO:52.5129953;16.7412196
-END:VEVENT
-BEGIN:VEVENT
-UID:0d980d8b-deff-411d-847e-48b2029b8eeb@aerial.cyrkarium.com
-DTSTAMP:20261123T203438Z
-DTSTART;VALUE=DATE:20270320
-DTEND;VALUE=DATE:20270322
-SUMMARY:Art Cup 2027 · Ogólnopolskie Zawody w Akrobatyce Powietrznej
-DESCRIPTION:Organizator: Klub Sportowy Art\n\nOgólnopolskie zawody w akrob
- atyce powietrznej w Strzelcach Krajeńskich\, organizowane przez Klub Spor
- towy Art. Zgłoszenia od 30 listopada 2026. Kategorie\, miejsce i regulami
- n w wydarzeniu na Facebooku.\n\nZapisy: https://www.facebook.com/events/18
- 19321429078222/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=a
- rt-cup-2027-ogolnopolskie-zawody-w-akrobatyce-pow-0d980d8b
-URL:https://aerial.cyrkarium.com/calendar/?e=art-cup-2027-ogolnopolskie-zaw
- ody-w-akrobatyce-pow-0d980d8b
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Strzelce Krajeńskie
-GEO:52.8785785;15.5326861
-END:VEVENT
-BEGIN:VEVENT
-UID:19470126-8397-4302-a943-00a862cb36d2@aerial.cyrkarium.com
-DTSTAMP:20261025T155209Z
-DTSTART;VALUE=DATE:20270403
-DTEND;VALUE=DATE:20270405
-SUMMARY:Kurs Trenerski PFA
-DESCRIPTION:Organizator: Polska Federacja Aerialu\n\nSzkolenie trenerskie P
- olskiej Federacji Aerialu. Szczegóły i zapisy wkrótce. Źródło: aeria
- lpolska.pl\n\nZapisy: https://aerialpolska.pl/kalendarz/\n\nSzczegóły: h
- ttps://aerial.cyrkarium.com/calendar/?e=kurs-trenerski-pfa-19470126
-URL:https://aerial.cyrkarium.com/calendar/?e=kurs-trenerski-pfa-19470126
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Łódź
-GEO:51.7687323;19.4569911
-END:VEVENT
-BEGIN:VEVENT
 UID:1472ca96-9e0c-4857-a535-3d63b6b6b2b0@aerial.cyrkarium.com
 DTSTAMP:20261123T094723Z
 DTSTART;VALUE=DATE:20270403
@@ -1953,6 +1937,22 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:GoFly Studio\, ul. Starorudzka 10b\, Łódź
 GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:19470126-8397-4302-a943-00a862cb36d2@aerial.cyrkarium.com
+DTSTAMP:20261025T155209Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:Kurs Trenerski PFA
+DESCRIPTION:Organizator: Polska Federacja Aerialu\n\nSzkolenie trenerskie P
+ olskiej Federacji Aerialu. Szczegóły i zapisy wkrótce. Źródło: aeria
+ lpolska.pl\n\nZapisy: https://aerialpolska.pl/kalendarz/\n\nSzczegóły: h
+ ttps://aerial.cyrkarium.com/calendar/?e=kurs-trenerski-pfa-19470126
+URL:https://aerial.cyrkarium.com/calendar/?e=kurs-trenerski-pfa-19470126
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Łódź
+GEO:51.7687323;19.4569911
 END:VEVENT
 BEGIN:VEVENT
 UID:0702c1f6-1730-4de9-878f-a292a5488881@aerial.cyrkarium.com
@@ -2066,6 +2066,26 @@ LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
 GEO:51.7728245;19.478486
 END:VEVENT
 BEGIN:VEVENT
+UID:ee5c82bf-458a-4061-ba06-f676c50ff7f8@aerial.cyrkarium.com
+DTSTAMP:20261109T210436Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270621
+SUMMARY:Akademia Instruktora Aerial Silks – kurs bazowy 2027
+DESCRIPTION:Organizator: CaliBase\n\nKurs instruktorski z szarf zakończony
+  egzaminem i certyfikatem. Trzy zjazdy: 22–23.05\, 5–6.06 i 19–20.06
+ .2027. Wymagany co najmniej rok regularnych treningów. Cena rośnie po 28
+ .02 i 30.04.2027. Źródło: calibase.pl\n\nZapisy: https://calibase.pl/pr
+ odukt/akademia-instruktora-aerial-silks-kurs-bazowy/\n\nSzczegóły: https
+ ://aerial.cyrkarium.com/calendar/?e=akademia-instruktora-aerial-silks-kurs
+ -bazowy-2027-ee5c82bf
+URL:https://aerial.cyrkarium.com/calendar/?e=akademia-instruktora-aerial-si
+ lks-kurs-bazowy-2027-ee5c82bf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Studio Double Power\, ul. Pafalu 6/2\, Świdnica
+GEO:50.8424835;16.4870549
+END:VEVENT
+BEGIN:VEVENT
 UID:3b4a2a5c-1c7d-4bb3-be8b-a457fb66a017@aerial.cyrkarium.com
 DTSTAMP:20261114T193516Z
 DTSTART;VALUE=DATE:20270522
@@ -2111,26 +2131,6 @@ STATUS:CONFIRMED
 LOCATION:Projekt Gimnastyka\, ul. Siewna 15 (Vera Sport\, I piętro)\, Łó
  dź
 GEO:51.7592;19.456
-END:VEVENT
-BEGIN:VEVENT
-UID:ee5c82bf-458a-4061-ba06-f676c50ff7f8@aerial.cyrkarium.com
-DTSTAMP:20261109T210436Z
-DTSTART;VALUE=DATE:20270522
-DTEND;VALUE=DATE:20270621
-SUMMARY:Akademia Instruktora Aerial Silks – kurs bazowy 2027
-DESCRIPTION:Organizator: CaliBase\n\nKurs instruktorski z szarf zakończony
-  egzaminem i certyfikatem. Trzy zjazdy: 22–23.05\, 5–6.06 i 19–20.06
- .2027. Wymagany co najmniej rok regularnych treningów. Cena rośnie po 28
- .02 i 30.04.2027. Źródło: calibase.pl\n\nZapisy: https://calibase.pl/pr
- odukt/akademia-instruktora-aerial-silks-kurs-bazowy/\n\nSzczegóły: https
- ://aerial.cyrkarium.com/calendar/?e=akademia-instruktora-aerial-silks-kurs
- -bazowy-2027-ee5c82bf
-URL:https://aerial.cyrkarium.com/calendar/?e=akademia-instruktora-aerial-si
- lks-kurs-bazowy-2027-ee5c82bf
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Studio Double Power\, ul. Pafalu 6/2\, Świdnica
-GEO:50.8424835;16.4870549
 END:VEVENT
 BEGIN:VEVENT
 UID:232574b0-82a9-489f-985a-f7c445dc19cb@aerial.cyrkarium.com
