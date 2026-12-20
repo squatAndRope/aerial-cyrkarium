@@ -171,26 +171,25 @@ LOCATION:MO Studio Treningu\, ul. Zegrzyńska 6 lok. 4\, Legionowo
 GEO:52.403217;20.9490717
 END:VEVENT
 BEGIN:VEVENT
-UID:9702d99f-6414-4ce3-9784-8e1321fdb936@aerial.cyrkarium.com
-DTSTAMP:20261114T193512Z
+UID:5e568254-a5fa-481e-8cec-5060f8924d2b@aerial.cyrkarium.com
+DTSTAMP:20261220T080201Z
 DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270118
-SUMMARY:Szkolenie instruktorskie Aerial Hoop Basic
-DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nWeekendowe szkolen
- ie instruktorskie z koła aerial na poziomie podstawowym\, zakończone cer
- tyfikatem i legitymacją instruktora. Zajęcia w sobotę i niedzielę w go
- dzinach 9:00–18:30. Wymagany mniej więcej roczny staż treningowy w aer
- ialu lub pole dance\, przyjmowane są osoby od 16 lat. Grupy liczą od 4 d
- o 10 osób. Źródło: flyingrose.pl\n\nZapisy: https://www.flyingrose.pl/
- szkolenie-instruktorskie-z-legitymacja-Aerial-Hoop-Basic\n\nSzczegóły: h
- ttps://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aerial-ho
- op-basic-9702d99f
-URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
- l-hoop-basic-9702d99f
+DTEND;VALUE=DATE:20270117
+SUMMARY:II Kurs Sędziowski PFA
+DESCRIPTION:Organizator: Polska Federacja Aerialu\n\nJednodniowe szkolenie 
+ dla przyszłych sędziów zawodów aerialowych: system oceniania PFA\, tec
+ hnika i wykonanie\, trudność\, artyzm\, potrącenia oraz praktyka sędzi
+ owania. Wieczorem egzamin praktyczny. Wybrani absolwenci mogą sędziować
+  I Otwarte Mistrzostwa PFA (5–7 marca 2027\, Łódź). Szczegóły i zap
+ isy na stronie Polskiej Federacji Aerialu.\n\nZapisy: https://aerialpolska
+ .pl/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=ii-kurs-sedz
+ iowski-pfa-5e568254
+URL:https://aerial.cyrkarium.com/calendar/?e=ii-kurs-sedziowski-pfa-5e56825
+ 4
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
-LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
-GEO:51.7728245;19.478486
+LOCATION:Poznań
+GEO:52.4006632;16.9197326
 END:VEVENT
 BEGIN:VEVENT
 UID:1439931a-0204-423f-95d5-cb8b0e3f127b@aerial.cyrkarium.com
@@ -237,22 +236,22 @@ LOCATION:Cloud Dance Studio\, ul. Brukowa 6\, Łódź
 GEO:51.7728245;19.478486
 END:VEVENT
 BEGIN:VEVENT
-UID:503af2df-2dfe-4d2f-93d5-bcf39d80233e@aerial.cyrkarium.com
-DTSTAMP:20261114T193522Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270208
-SUMMARY:Szkolenie instruktorskie Aerial Silks Basic
+UID:9702d99f-6414-4ce3-9784-8e1321fdb936@aerial.cyrkarium.com
+DTSTAMP:20261220T080201Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:Szkolenie instruktorskie Aerial Hoop Basic
 DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nWeekendowe szkolen
- ie instruktorskie z szarf powietrznych na poziomie podstawowym\, zakończo
- ne certyfikatem i legitymacją instruktora. Zajęcia w sobotę i niedziel
- ę w godzinach 9:00–18:30. Wymagany mniej więcej roczny staż treningow
- y w aerialu lub pole dance\, przyjmowane są osoby od 16 lat. Grupy liczą
-  od 4 do 10 osób. Źródło: flyingrose.pl\n\nZapisy: https://www.flyingr
- ose.pl/szkolenie-instruktorskie-z-legitymacja-Aerial-Silks-Basic\n\nSzczeg
- óły: https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-a
- erial-silks-basic-503af2df
+ ie instruktorskie z koła aerial na poziomie podstawowym\, zakończone cer
+ tyfikatem i legitymacją instruktora. Zajęcia w sobotę i niedzielę w go
+ dzinach 9:00–18:30. Wymagany mniej więcej roczny staż treningowy w aer
+ ialu lub pole dance\, przyjmowane są osoby od 16 lat. Grupy liczą od 4 d
+ o 10 osób. Źródło: flyingrose.pl\n\nZapisy: https://www.flyingrose.pl/
+ szkolenie-instruktorskie-z-legitymacja-Aerial-Hoop-Basic\n\nSzczegóły: h
+ ttps://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aerial-ho
+ op-basic-9702d99f
 URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
- l-silks-basic-503af2df
+ l-hoop-basic-9702d99f
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
@@ -286,6 +285,28 @@ LOCATION:Point Place Studio\, ul. Tęczowa 57/D126\, Wrocław
 GEO:51.1263106;16.9781963
 END:VEVENT
 BEGIN:VEVENT
+UID:503af2df-2dfe-4d2f-93d5-bcf39d80233e@aerial.cyrkarium.com
+DTSTAMP:20261114T193522Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+SUMMARY:Szkolenie instruktorskie Aerial Silks Basic
+DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nWeekendowe szkolen
+ ie instruktorskie z szarf powietrznych na poziomie podstawowym\, zakończo
+ ne certyfikatem i legitymacją instruktora. Zajęcia w sobotę i niedziel
+ ę w godzinach 9:00–18:30. Wymagany mniej więcej roczny staż treningow
+ y w aerialu lub pole dance\, przyjmowane są osoby od 16 lat. Grupy liczą
+  od 4 do 10 osób. Źródło: flyingrose.pl\n\nZapisy: https://www.flyingr
+ ose.pl/szkolenie-instruktorskie-z-legitymacja-Aerial-Silks-Basic\n\nSzczeg
+ óły: https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-a
+ erial-silks-basic-503af2df
+URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
+ l-silks-basic-503af2df
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
+GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
 UID:46dbf7f7-62b0-4533-aae2-e2765d1d6468@aerial.cyrkarium.com
 DTSTAMP:20261114T193522Z
 DTSTART;VALUE=DATE:20270220
@@ -308,25 +329,6 @@ LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
 GEO:51.7728245;19.478486
 END:VEVENT
 BEGIN:VEVENT
-UID:39f024ed-46fe-4d58-a971-1fa75b3257ec@aerial.cyrkarium.com
-DTSTAMP:20261121T075919Z
-DTSTART;VALUE=DATE:20270306
-DTEND;VALUE=DATE:20270308
-SUMMARY:Szkolenie instruktorskie Aerial Hoop LEVEL 2
-DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nSzkolenie instrukt
- orskie z legitymacją z koła napowietrznego na poziomie średniozaawansow
- anym. Dwa dni w godzinach 9:00–18:00\, łącznie około 18 godzin. Źró
- dło: flyingrose.pl\n\nZapisy: https://www.flyingrose.pl/szkolenie-aerial-
- hoop-level-2\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=szko
- lenie-instruktorskie-aerial-hoop-level-2-39f024ed
-URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
- l-hoop-level-2-39f024ed
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Cloud Dance Studio\, ul. Brukowa 6\, Łódź
-GEO:51.7728245;19.478486
-END:VEVENT
-BEGIN:VEVENT
 UID:3e23da38-f5b5-4615-a499-d6c1bf7ecc03@aerial.cyrkarium.com
 DTSTAMP:20261109T210437Z
 DTSTART;VALUE=DATE:20270306
@@ -344,6 +346,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:FITOLOGY\, ul. Norwida 1\, Warszawa
 GEO:52.2319581;21.0067249
+END:VEVENT
+BEGIN:VEVENT
+UID:39f024ed-46fe-4d58-a971-1fa75b3257ec@aerial.cyrkarium.com
+DTSTAMP:20261121T075919Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+SUMMARY:Szkolenie instruktorskie Aerial Hoop LEVEL 2
+DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nSzkolenie instrukt
+ orskie z legitymacją z koła napowietrznego na poziomie średniozaawansow
+ anym. Dwa dni w godzinach 9:00–18:00\, łącznie około 18 godzin. Źró
+ dło: flyingrose.pl\n\nZapisy: https://www.flyingrose.pl/szkolenie-aerial-
+ hoop-level-2\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=szko
+ lenie-instruktorskie-aerial-hoop-level-2-39f024ed
+URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
+ l-hoop-level-2-39f024ed
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Cloud Dance Studio\, ul. Brukowa 6\, Łódź
+GEO:51.7728245;19.478486
 END:VEVENT
 BEGIN:VEVENT
 UID:2599c3dc-8a03-410c-8637-f5af91359b1c@aerial.cyrkarium.com
@@ -457,6 +478,26 @@ LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
 GEO:51.7728245;19.478486
 END:VEVENT
 BEGIN:VEVENT
+UID:ee5c82bf-458a-4061-ba06-f676c50ff7f8@aerial.cyrkarium.com
+DTSTAMP:20261109T210436Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270621
+SUMMARY:Akademia Instruktora Aerial Silks – kurs bazowy 2027
+DESCRIPTION:Organizator: CaliBase\n\nKurs instruktorski z szarf zakończony
+  egzaminem i certyfikatem. Trzy zjazdy: 22–23.05\, 5–6.06 i 19–20.06
+ .2027. Wymagany co najmniej rok regularnych treningów. Cena rośnie po 28
+ .02 i 30.04.2027. Źródło: calibase.pl\n\nZapisy: https://calibase.pl/pr
+ odukt/akademia-instruktora-aerial-silks-kurs-bazowy/\n\nSzczegóły: https
+ ://aerial.cyrkarium.com/calendar/?e=akademia-instruktora-aerial-silks-kurs
+ -bazowy-2027-ee5c82bf
+URL:https://aerial.cyrkarium.com/calendar/?e=akademia-instruktora-aerial-si
+ lks-kurs-bazowy-2027-ee5c82bf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Studio Double Power\, ul. Pafalu 6/2\, Świdnica
+GEO:50.8424835;16.4870549
+END:VEVENT
+BEGIN:VEVENT
 UID:3b4a2a5c-1c7d-4bb3-be8b-a457fb66a017@aerial.cyrkarium.com
 DTSTAMP:20261114T193516Z
 DTSTART;VALUE=DATE:20270522
@@ -477,26 +518,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
 GEO:51.7728245;19.478486
-END:VEVENT
-BEGIN:VEVENT
-UID:ee5c82bf-458a-4061-ba06-f676c50ff7f8@aerial.cyrkarium.com
-DTSTAMP:20261109T210436Z
-DTSTART;VALUE=DATE:20270522
-DTEND;VALUE=DATE:20270621
-SUMMARY:Akademia Instruktora Aerial Silks – kurs bazowy 2027
-DESCRIPTION:Organizator: CaliBase\n\nKurs instruktorski z szarf zakończony
-  egzaminem i certyfikatem. Trzy zjazdy: 22–23.05\, 5–6.06 i 19–20.06
- .2027. Wymagany co najmniej rok regularnych treningów. Cena rośnie po 28
- .02 i 30.04.2027. Źródło: calibase.pl\n\nZapisy: https://calibase.pl/pr
- odukt/akademia-instruktora-aerial-silks-kurs-bazowy/\n\nSzczegóły: https
- ://aerial.cyrkarium.com/calendar/?e=akademia-instruktora-aerial-silks-kurs
- -bazowy-2027-ee5c82bf
-URL:https://aerial.cyrkarium.com/calendar/?e=akademia-instruktora-aerial-si
- lks-kurs-bazowy-2027-ee5c82bf
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Studio Double Power\, ul. Pafalu 6/2\, Świdnica
-GEO:50.8424835;16.4870549
 END:VEVENT
 BEGIN:VEVENT
 UID:f84af67d-9558-4b23-b40f-b776399d3215@aerial.cyrkarium.com

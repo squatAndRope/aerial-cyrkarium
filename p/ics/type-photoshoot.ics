@@ -57,25 +57,6 @@ LOCATION:Wrocław
 GEO:51.1079;17.0385
 END:VEVENT
 BEGIN:VEVENT
-UID:782080a4-a836-4ceb-b240-3c646232692e@aerial.cyrkarium.com
-DTSTAMP:20261123T194708Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Świąteczno-noworoczna sesja zdjęciowa na kole
-DESCRIPTION:Organizator: Space.Gym&Aerial\n\nZłota sesja zdjęciowa w świ
- ąteczno-noworocznym klimacie na kole (aerial hoop). Start o 9:00.\n\nCena
- : 90 zł za 3 ujęcia. Tego dnia studio robi też sesję na rurze. Zapisy 
- przez Instagram studia.\n\nZapisy: https://www.instagram.com/space_gym_aer
- ial/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=swiateczno-n
- oworoczna-sesja-zdjeciowa-na-kole-782080a4
-URL:https://aerial.cyrkarium.com/calendar/?e=swiateczno-noworoczna-sesja-zd
- jeciowa-na-kole-782080a4
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Space.Gym&Aerial\, ul. Portowa 5\, Grudziądz
-GEO:53.4884384;18.7458507
-END:VEVENT
-BEGIN:VEVENT
 UID:95b96248-d7ad-437b-b464-8bcd6accdf8d@aerial.cyrkarium.com
 DTSTAMP:20261203T133438Z
 DTSTART;VALUE=DATE:20261219
@@ -97,5 +78,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Stefana Jaracza 40\, Łódź
 GEO:51.7687323;19.4569911
+END:VEVENT
+BEGIN:VEVENT
+UID:782080a4-a836-4ceb-b240-3c646232692e@aerial.cyrkarium.com
+DTSTAMP:20261123T194708Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Świąteczno-noworoczna sesja zdjęciowa na kole
+DESCRIPTION:Organizator: Space.Gym&Aerial\n\nZłota sesja zdjęciowa w świ
+ ąteczno-noworocznym klimacie na kole (aerial hoop). Start o 9:00.\n\nCena
+ : 90 zł za 3 ujęcia. Tego dnia studio robi też sesję na rurze. Zapisy 
+ przez Instagram studia.\n\nZapisy: https://www.instagram.com/space_gym_aer
+ ial/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=swiateczno-n
+ oworoczna-sesja-zdjeciowa-na-kole-782080a4
+URL:https://aerial.cyrkarium.com/calendar/?e=swiateczno-noworoczna-sesja-zd
+ jeciowa-na-kole-782080a4
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Space.Gym&Aerial\, ul. Portowa 5\, Grudziądz
+GEO:53.4884384;18.7458507
 END:VEVENT
 END:VCALENDAR

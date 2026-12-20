@@ -52,24 +52,23 @@ LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
 GEO:51.1263106;16.9781963
 END:VEVENT
 BEGIN:VEVENT
-UID:23313ea3-7461-4fa2-b292-5379d3d4d3d2@aerial.cyrkarium.com
-DTSTAMP:20261119T101227Z
+UID:d5a08498-554f-4d98-96db-18a9b9db5330@aerial.cyrkarium.com
+DTSTAMP:20261109T184646Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:Halloweenowy Aerial Hoop z Zuzą - średniozaawansowany
-DESCRIPTION:Prowadzi: Zuza Libera\n\nOrganizator: Aerial Moon Studio\n\n
- 👻 Straszne rzeczy w naszym studiu! 🎃\n\nCzekają na Was specjalne ha
- lloweenowe zajęcia z high heels\, koła oraz szarf 🤸🏼‍♀️ Będ
- zie specjalna choreografia i straszne figurki (nie tylko w wykonaniu 😉)
- \, a to wszystko w klimatycznie udekorowanym studiu. Za to na Was liczymy\
- , że zobaczymy Was w najstraszniejszych przebraniach 🧟‍♀️ W koń
- cu co to za zajęcia\, bez możliwości zrobienia pamiątkowych zdjęć na
-  koniec! Przygotujcie się jak najlepiej 💜\n\nZapisy: https://zapisy.ac
- tivenow.pl/aerial-moon-studio-wydarzenia/\n\nSzczegóły: https://aerial.c
- yrkarium.com/calendar/?e=halloweenowy-aerial-hoop-z-zuza-sredniozaawansowa
- n-23313ea3
-URL:https://aerial.cyrkarium.com/calendar/?e=halloweenowy-aerial-hoop-z-zuz
- a-sredniozaawansowan-23313ea3
+SUMMARY:Halloweenowe Aerial Silks z Wiktorią - podstawa
+DESCRIPTION:Organizator: Aerial Moon Studio\n\n👻 Straszne rzeczy w naszy
+ m studiu! 🎃\n\nCzekają na Was specjalne halloweenowe zajęcia z high h
+ eels\, koła oraz szarf 🤸🏼‍♀️ Będzie specjalna choreografia i
+  straszne figurki (nie tylko w wykonaniu 😉)\, a to wszystko w klimatycz
+ nie udekorowanym studiu. Za to na Was liczymy\, że zobaczymy Was w najstr
+ aszniejszych przebraniach 🧟‍♀️ W końcu co to za zajęcia\, bez m
+ ożliwości zrobienia pamiątkowych zdjęć na koniec! Przygotujcie się j
+ ak najlepiej 💜\n\nZapisy: https://zapisy.activenow.pl/aerial-moon-studi
+ o-wydarzenia/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=hal
+ loweenowe-aerial-silks-z-wiktoria-podstawa-d5a08498
+URL:https://aerial.cyrkarium.com/calendar/?e=halloweenowe-aerial-silks-z-wi
+ ktoria-podstawa-d5a08498
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
@@ -122,23 +121,24 @@ LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
 GEO:51.1263106;16.9781963
 END:VEVENT
 BEGIN:VEVENT
-UID:d5a08498-554f-4d98-96db-18a9b9db5330@aerial.cyrkarium.com
-DTSTAMP:20261109T184646Z
+UID:23313ea3-7461-4fa2-b292-5379d3d4d3d2@aerial.cyrkarium.com
+DTSTAMP:20261119T101227Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:Halloweenowe Aerial Silks z Wiktorią - podstawa
-DESCRIPTION:Organizator: Aerial Moon Studio\n\n👻 Straszne rzeczy w naszy
- m studiu! 🎃\n\nCzekają na Was specjalne halloweenowe zajęcia z high h
- eels\, koła oraz szarf 🤸🏼‍♀️ Będzie specjalna choreografia i
-  straszne figurki (nie tylko w wykonaniu 😉)\, a to wszystko w klimatycz
- nie udekorowanym studiu. Za to na Was liczymy\, że zobaczymy Was w najstr
- aszniejszych przebraniach 🧟‍♀️ W końcu co to za zajęcia\, bez m
- ożliwości zrobienia pamiątkowych zdjęć na koniec! Przygotujcie się j
- ak najlepiej 💜\n\nZapisy: https://zapisy.activenow.pl/aerial-moon-studi
- o-wydarzenia/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=hal
- loweenowe-aerial-silks-z-wiktoria-podstawa-d5a08498
-URL:https://aerial.cyrkarium.com/calendar/?e=halloweenowe-aerial-silks-z-wi
- ktoria-podstawa-d5a08498
+SUMMARY:Halloweenowy Aerial Hoop z Zuzą - średniozaawansowany
+DESCRIPTION:Prowadzi: Zuza Libera\n\nOrganizator: Aerial Moon Studio\n\n
+ 👻 Straszne rzeczy w naszym studiu! 🎃\n\nCzekają na Was specjalne ha
+ lloweenowe zajęcia z high heels\, koła oraz szarf 🤸🏼‍♀️ Będ
+ zie specjalna choreografia i straszne figurki (nie tylko w wykonaniu 😉)
+ \, a to wszystko w klimatycznie udekorowanym studiu. Za to na Was liczymy\
+ , że zobaczymy Was w najstraszniejszych przebraniach 🧟‍♀️ W koń
+ cu co to za zajęcia\, bez możliwości zrobienia pamiątkowych zdjęć na
+  koniec! Przygotujcie się jak najlepiej 💜\n\nZapisy: https://zapisy.ac
+ tivenow.pl/aerial-moon-studio-wydarzenia/\n\nSzczegóły: https://aerial.c
+ yrkarium.com/calendar/?e=halloweenowy-aerial-hoop-z-zuza-sredniozaawansowa
+ n-23313ea3
+URL:https://aerial.cyrkarium.com/calendar/?e=halloweenowy-aerial-hoop-z-zuz
+ a-sredniozaawansowan-23313ea3
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
@@ -259,6 +259,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
 GEO:51.1263106;16.9781963
+END:VEVENT
+BEGIN:VEVENT
+UID:d590d08d-bf97-47d9-9d4b-0de7d3eb7bf8@aerial.cyrkarium.com
+DTSTAMP:20261220T080201Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270130
+SUMMARY:Półkolonia Zimowa 2027 w WCSG · akrobatyka i aerial
+DESCRIPTION:Organizator: WCSG\n\nPięciodniowe zimowe półkolonie dla dzie
+ ci w parku trampolin GOjump. Do wyboru dwa panele: akrobatyka sportowa alb
+ o aerial (szarfy i koła). Uwaga: 20 grudnia panel aerial miał już kompl
+ et miejsc. Cena i szczegóły na stronie WCSG.\n\nZapisy: https://wcsg.pl/
+ formularz-zapisu/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e
+ =polkolonia-zimowa-2027-w-wcsg-akrobatyka-i-aerial-d590d08d
+URL:https://aerial.cyrkarium.com/calendar/?e=polkolonia-zimowa-2027-w-wcsg-
+ akrobatyka-i-aerial-d590d08d
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Park Trampolin GOjump\, ul. Jana Długosza 59-75\, Wrocław
+GEO:51.1358662;17.0673254
 END:VEVENT
 BEGIN:VEVENT
 UID:57a14046-709a-46a2-a133-f6802290a73d@aerial.cyrkarium.com

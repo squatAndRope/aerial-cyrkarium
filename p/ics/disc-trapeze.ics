@@ -104,6 +104,45 @@ LOCATION:Hala Widowiskowo-Sportowa w Kleczewie  ul. Białobrodzka 33 (62-54
 GEO:52.3707265;18.1779886
 END:VEVENT
 BEGIN:VEVENT
+UID:20f20dd1-991a-4af5-819b-000d190656a6@aerial.cyrkarium.com
+DTSTAMP:20261220T080201Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270220
+SUMMARY:Ferie w Cyrku Zodiak · warsztaty cyrkowe\, turnus I
+DESCRIPTION:Organizator: Cyrk Zodiak\n\nZimowe półkolonie artystyczno-cyr
+ kowe dla dzieci od 7 lat. Program tworzony codziennie z dziećmi\, m.in. a
+ krobatyka powietrzna na chustach\, kole i trapezie. Zapisy na pojedyncze d
+ ni albo cały tydzień. Drugi turnus: 22–26 lutego 2027.\n\nZapisy: http
+ s://www.cyrkzodiak.pl/polkolonie\n\nSzczegóły: https://aerial.cyrkarium.
+ com/calendar/?e=ferie-w-cyrku-zodiak-warsztaty-cyrkowe-turnus-i-20f20dd1
+URL:https://aerial.cyrkarium.com/calendar/?e=ferie-w-cyrku-zodiak-warsztaty
+ -cyrkowe-turnus-i-20f20dd1
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Cyrk Zodiak\, ul. Jodłowa 25\, Szczecin
+GEO:53.4307088;14.5074919
+END:VEVENT
+BEGIN:VEVENT
+UID:a32aa51f-90c2-42a9-9963-a2e73f3aaee8@aerial.cyrkarium.com
+DTSTAMP:20261220T080201Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270227
+SUMMARY:Ferie w Cyrku Zodiak · warsztaty cyrkowe\, turnus II
+DESCRIPTION:Organizator: Cyrk Zodiak\n\nZimowe półkolonie artystyczno-cyr
+ kowe dla dzieci od 7 lat. Program tworzony codziennie z dziećmi\, m.in. a
+ krobatyka powietrzna na chustach\, kole i trapezie. Zapisy na pojedyncze d
+ ni albo cały tydzień. Pierwszy turnus: 15–19 lutego 2027.\n\nZapisy: h
+ ttps://www.cyrkzodiak.pl/polkolonie\n\nSzczegóły: https://aerial.cyrkari
+ um.com/calendar/?e=ferie-w-cyrku-zodiak-warsztaty-cyrkowe-turnus-ii-a32aa5
+ 1f
+URL:https://aerial.cyrkarium.com/calendar/?e=ferie-w-cyrku-zodiak-warsztaty
+ -cyrkowe-turnus-ii-a32aa51f
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Cyrk Zodiak\, ul. Jodłowa 25\, Szczecin
+GEO:53.4307088;14.5074919
+END:VEVENT
+BEGIN:VEVENT
 UID:48232c83-3e4c-4151-a625-55f898246ddf@aerial.cyrkarium.com
 DTSTAMP:20261119T101227Z
 DTSTART;VALUE=DATE:20270227

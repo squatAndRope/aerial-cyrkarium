@@ -4,7 +4,7 @@
   "group": "all",
   "value": "",
   "label": "Wszystkie wydarzenia",
-  "count": 59,
+  "count": 64,
   "url": "https://aerial.cyrkarium.com/calendar/feed/all.ics"
  },
  {
@@ -20,7 +20,7 @@
   "group": "type",
   "value": "workshop",
   "label": "Warsztaty",
-  "count": 12,
+  "count": 13,
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-workshop.ics"
  },
  {
@@ -28,7 +28,7 @@
   "group": "type",
   "value": "course",
   "label": "Kursy i szkolenia",
-  "count": 18,
+  "count": 19,
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-course.ics"
  },
  {
@@ -44,7 +44,7 @@
   "group": "type",
   "value": "camp",
   "label": "Obozy i intensywy",
-  "count": 12,
+  "count": 15,
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-camp.ics"
  },
  {
@@ -60,7 +60,7 @@
   "group": "disc",
   "value": "hoop",
   "label": "Koło",
-  "count": 31,
+  "count": 35,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hoop.ics"
  },
  {
@@ -68,7 +68,7 @@
   "group": "disc",
   "value": "silks",
   "label": "Szarfy",
-  "count": 31,
+  "count": 35,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-silks.ics"
  },
  {
@@ -92,7 +92,7 @@
   "group": "disc",
   "value": "trapeze",
   "label": "Trapez",
-  "count": 2,
+  "count": 4,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-trapeze.ics"
  },
  {
@@ -176,6 +176,14 @@
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-kielce.ics"
  },
  {
+  "key": "city-krakow",
+  "group": "city",
+  "value": "Kraków",
+  "label": "Kraków",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-krakow.ics"
+ },
+ {
   "key": "city-lapczyca",
   "group": "city",
   "value": "Łapczyca",
@@ -236,7 +244,7 @@
   "group": "city",
   "value": "Poznań",
   "label": "Poznań",
-  "count": 1,
+  "count": 2,
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-poznan.ics"
  },
  {
@@ -276,7 +284,7 @@
   "group": "city",
   "value": "Szczecin",
   "label": "Szczecin",
-  "count": 2,
+  "count": 4,
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-szczecin.ics"
  },
  {
@@ -308,7 +316,7 @@
   "group": "city",
   "value": "Wrocław",
   "label": "Wrocław",
-  "count": 4,
+  "count": 5,
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-wroclaw.ics"
  },
  {

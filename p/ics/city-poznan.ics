@@ -103,6 +103,27 @@ LOCATION:AkroSPOT Akrobatyka Poznań Górczyn\, ul. Węglowa 1\, Poznań
 GEO:52.4082663;16.9335199
 END:VEVENT
 BEGIN:VEVENT
+UID:5e568254-a5fa-481e-8cec-5060f8924d2b@aerial.cyrkarium.com
+DTSTAMP:20261220T080201Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:II Kurs Sędziowski PFA
+DESCRIPTION:Organizator: Polska Federacja Aerialu\n\nJednodniowe szkolenie 
+ dla przyszłych sędziów zawodów aerialowych: system oceniania PFA\, tec
+ hnika i wykonanie\, trudność\, artyzm\, potrącenia oraz praktyka sędzi
+ owania. Wieczorem egzamin praktyczny. Wybrani absolwenci mogą sędziować
+  I Otwarte Mistrzostwa PFA (5–7 marca 2027\, Łódź). Szczegóły i zap
+ isy na stronie Polskiej Federacji Aerialu.\n\nZapisy: https://aerialpolska
+ .pl/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=ii-kurs-sedz
+ iowski-pfa-5e568254
+URL:https://aerial.cyrkarium.com/calendar/?e=ii-kurs-sedziowski-pfa-5e56825
+ 4
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Poznań
+GEO:52.4006632;16.9197326
+END:VEVENT
+BEGIN:VEVENT
 UID:935f71c8-cfb9-4dfe-8b0d-cf445095f8c3@aerial.cyrkarium.com
 DTSTAMP:20261121T163106Z
 DTSTART;VALUE=DATE:20270619
