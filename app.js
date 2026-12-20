@@ -456,11 +456,13 @@
   async function loadEvents() {
     if (DEMO || !state.sb) return;
     const { data, error } = await state.sb.from("events")
-      .select("id,title,type,date_start,date_end,city,venue,reg_url,studio_id,cancelled_at")
+      .select("id,title,type,date_start,date_end,city,venue,reg_url,studio_id,cancelled_at,country")
       .eq("status", "approved").gte("date_end", todayISO())
-      .order("date_start").limit(80);
+      .order("date_start").limit(200);
     if (error) { console.warn("events:", error.message); return; }
-    state.events = data || [];
+    // studia i miasta są w Polsce: tu tylko wydarzenia krajowe, zagraniczne liczymy osobno na kafelek
+    state.abroadCount = (data || []).filter((e) => (e.country || "PL") !== "PL").length;
+    state.events = (data || []).filter((e) => (e.country || "PL") === "PL");
   }
 
   function renderAccount() {
@@ -798,6 +800,9 @@
   function renderHome() {
     const set = (id, n, ready) => { $(id).textContent = ready ? String(n) : "–"; };
     set("n-events", state.events.length, state.loaded);
+    const ab = $("n-abroad");
+    ab.hidden = !state.abroadCount;
+    if (state.abroadCount) ab.textContent = t().homeAbroad.replace("{n}", state.abroadCount);
     set("n-studios", publicStudios().length, state.loaded);
     set("n-listings", state.listings.filter(isLive).length, state.listingsLoaded);
     set("n-makers", state.makers.filter((m) => m.status === "approved").length, state.makersLoaded);

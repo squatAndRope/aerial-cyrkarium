@@ -20,6 +20,7 @@ where u.email = 'admin.aerialevents@cyrkarium.com' and not exists (select 1 from
 -- kontrola
 select …;
 ```
+- Abroad: `country` (ISO, default `PL`) + `currency` (default `PLN`); `price_pln` = amount in that currency. Calendar toggle W Polsce / Za granicą; hub and old ICS feeds show PL only, `abroad.ics` is separate.
 - `type`: competition, workshop, course, festival, camp, meetup, show, photoshoot (NO `other`).
 - `level`: all, beginner, intermediate, advanced. `audience`: all, adults, kids.
 - `disciplines`: rope, silks, hoop, trapeze, straps, hammock, hair, other, mixed (`discipline` = legacy, skip).

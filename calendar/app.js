@@ -50,11 +50,25 @@
   // klasy koloru typu: .typed włącza zabarwienie, .t-<typ> wybiera kolor (styles.css)
   const typeClass = (e) => (TYPES.includes(e.type) ? " typed t-" + e.type : "");
 
+  // kraje do wyboru w formularzu (Polska pierwsza) i waluta, którą podpowiadamy po wyborze kraju
+  const COUNTRIES = ["PL", "DE", "CZ", "SK", "LT", "LV", "EE", "UA", "AT", "CH", "HU", "IT", "ES", "PT", "FR", "BE", "NL", "LU",
+    "GB", "IE", "DK", "SE", "NO", "FI", "RO", "BG", "HR", "SI", "RS", "GR", "CY", "MT", "IS", "US", "CA", "AU"];
+  const CURRENCIES = ["PLN", "EUR", "GBP", "CHF", "CZK", "HUF", "SEK", "NOK", "DKK", "UAH", "USD"];
+  const CURRENCY_OF = { PL: "PLN", GB: "GBP", CH: "CHF", CZ: "CZK", HU: "HUF", SE: "SEK", NO: "NOK", DK: "DKK", UA: "UAH", US: "USD" };
+  const countryOf = (e) => (e && e.country) || "PL";
+  const isAbroad = (e) => countryOf(e) !== "PL";
+  const countryName = (c) => { try { return new Intl.DisplayNames([loc()], { type: "region" }).of(c) || c; } catch { return c; } };
+  // miasto (+ kraj, jeśli za granicą)
+  const placeOf = (e) => (isAbroad(e) ? [e.city, countryName(countryOf(e))].filter(Boolean).join(", ") : e.city);
+
   const state = {
     sb: null, user: null, isAdmin: false,
     events: [], eventsLoaded: false, eventsError: false,
     mine: [], pending: [],
-    filter: { type: "", city: new URLSearchParams(location.search).get("city") || "", level: "", disc: "", aud: "", q: "", past: false,
+    // where: pl = W Polsce (domyślnie), abroad = Za granicą, all = wszystko; link z ?with= / ?city= pokazuje wszystko
+    filter: { where: (() => { const q = new URLSearchParams(location.search); const w = q.get("where");
+        return ["pl", "abroad", "all"].includes(w) ? w : (q.get("with") || q.get("city") ? "all" : "pl"); })(), country: "",
+      type: "", city: new URLSearchParams(location.search).get("city") || "", level: "", disc: "", aud: "", q: "", past: false,
       with: new URLSearchParams(location.search).get("with") || "" }, // with = prowadzący (slug z linku /calendar/?with=…)
     studios: [], studioById: {},
     view: "events", editing: null, authReady: false, mode: "list",
@@ -92,6 +106,10 @@
     fillSelect($("f-aud"), [["", t().allAges], ["kids", t().audFilter.kids], ["adults", t().audFilter.adults]]);
     fillSelect($("i-aud"), AUDIENCES.map((k) => [k, t().audiences[k]]));
     if (!$("i-aud").value) $("i-aud").value = "all";
+    fillSelect($("i-country"), COUNTRIES.map((c) => [c, countryName(c)]));
+    if (!$("i-country").value) $("i-country").value = "PL";
+    fillSelect($("i-currency"), CURRENCIES.map((c) => [c, c]));
+    if (!$("i-currency").value) $("i-currency").value = "PLN";
     if (CFG.privacyUrl) $("privacy-link").href = CFG.privacyUrl;
     renderAll();
   }
@@ -310,7 +328,11 @@
   }
   function priceText(e) {
     if (e.is_free) return null;
-    if (typeof e.price_pln === "number") return t().from + " " + e.price_pln.toLocaleString(loc()) + " zł";
+    if (typeof e.price_pln !== "number") return null;
+    const cur = e.currency || "PLN";
+    if (cur === "PLN") return t().from + " " + e.price_pln.toLocaleString(loc()) + " zł";
+    try { return t().from + " " + e.price_pln.toLocaleString(loc(), { style: "currency", currency: cur, maximumFractionDigits: 0 }); }
+    catch { return t().from + " " + e.price_pln + " " + cur; }
     return null;
   }
   // etykiety: [status] typ, dyscypliny, poziom, bezpłatne
@@ -398,7 +420,7 @@
   // miasto · miejsce, cena, organizator, termin zapisów
   function eventMeta(e) {
     const meta = el("div", "meta");
-    meta.appendChild(el("span", "where", [e.city, e.venue].filter(Boolean).join(" · ")));
+    meta.appendChild(el("span", "where", [placeOf(e), e.venue].filter(Boolean).join(" · ")));
     const price = priceText(e); if (price) meta.appendChild(el("span", null, price));
     if (e.organizer) meta.appendChild(el("span", null, t().by + ": " + e.organizer));
     const st = e.studio_id && state.studioById[e.studio_id];
@@ -462,6 +484,7 @@
   function feedLabel(f) {
     if (f.group === "type") return t().types[f.value] || f.label;
     if (f.group === "disc") return t().disciplines[f.value] || f.label;
+    if (f.key === "abroad") return t().whereAbroad;
     if (f.group === "all") return t().subAll;
     return f.label;
   }
@@ -490,7 +513,7 @@
       items.forEach((f) => { const o = el("option", null, feedLabel(f) + " (" + f.count + ")"); o.value = f.key; parent.appendChild(o); });
     });
     const f = state.filter, pick = (k) => feeds.find((x) => x.key === k);
-    const cur = (f.city && feeds.find((x) => x.group === "city" && x.value === f.city)) || (f.disc && pick("disc-" + f.disc)) || (f.type && pick("type-" + f.type)) || pick("all");
+    const cur = (f.city && feeds.find((x) => x.group === "city" && x.value === f.city)) || (f.disc && pick("disc-" + f.disc)) || (f.type && pick("type-" + f.type)) || (f.where === "abroad" && pick("abroad")) || pick("all");
     if (cur) sel.value = cur.key;
     const field = el("label", "field"); field.appendChild(el("span", "small", t().subPick)); field.appendChild(sel); inner.appendChild(field);
     const acts = el("div", "card-actions sub-actions");
@@ -594,16 +617,48 @@
       box.appendChild(b);
     });
   }
+  // „W Polsce / Za granicą / Wszystko”: liczniki = nadchodzące; przełącznik widać dopiero, gdy jest coś za granicą
+  const inWhere = (e, w) => w === "all" || (w === "abroad" ? isAbroad(e) : !isAbroad(e));
+  function renderWhere() {
+    const box = $("where-switch"); box.textContent = "";
+    const today = todayISO(), up = state.events.filter((e) => (e.date_end || e.date_start) >= today);
+    const nAbroad = up.filter(isAbroad).length, nPl = up.length - nAbroad;
+    box.hidden = !state.events.some(isAbroad);
+    if (box.hidden && state.filter.where === "abroad") state.filter.where = "pl";
+    [["pl", t().wherePl, nPl], ["abroad", t().whereAbroad, nAbroad], ["all", t().whereAll, null]].forEach(([k, label, n]) => {
+      const b = el("button", "seg", label); b.type = "button";
+      if (n != null) b.appendChild(el("span", "seg-n", String(n)));
+      b.setAttribute("aria-pressed", String(state.filter.where === k));
+      b.addEventListener("click", () => {
+        state.filter.where = k; state.filter.city = ""; state.filter.country = "";
+        const q = new URLSearchParams(location.search);
+        if (k === "pl") q.delete("where"); else q.set("where", k);
+        q.delete("city");
+        history.replaceState(null, "", location.pathname + (q.toString() ? "?" + q : "") + location.hash);
+        renderWhere(); renderCityFilter(); renderEvents();
+      });
+      box.appendChild(b);
+    });
+  }
   function renderCityFilter() {
-    const cities = [...new Set(state.events.map((e) => e.city).filter(Boolean))].sort((a, b) => a.localeCompare(b, "pl"));
+    const pool = state.events.filter((e) => inWhere(e, state.filter.where) && (!state.filter.country || countryOf(e) === state.filter.country));
+    const cities = [...new Set(pool.map((e) => e.city).filter(Boolean))].sort((a, b) => a.localeCompare(b, "pl"));
     fillSelect($("f-city"), [["", t().allCities]].concat(cities.map((c) => [c, c])));
     if (state.filter.city) $("f-city").value = state.filter.city;
+    // filtr kraju tylko przy „Za granicą” / „Wszystko”
+    const cSel = $("f-country");
+    const codes = [...new Set(state.events.filter((e) => inWhere(e, state.filter.where)).map(countryOf))]
+      .sort((a, b) => countryName(a).localeCompare(countryName(b), loc()));
+    cSel.hidden = state.filter.where === "pl" || codes.length < 2;
+    fillSelect(cSel, [["", t().allCountries]].concat(codes.map((c) => [c, countryName(c)])));
+    cSel.value = state.filter.country;
     // podpowiedzi w polu „Miasto” w formularzu: miejscowości, które już są w kalendarzu
     const hints = $("cities"); hints.textContent = "";
     cities.forEach((c) => { const o = el("option"); o.value = c; hints.appendChild(o); });
   }
   $("f-q").addEventListener("input", (e) => { state.filter.q = e.target.value.trim().toLowerCase(); renderEvents(); });
   $("f-city").addEventListener("change", (e) => { state.filter.city = e.target.value; renderEvents(); });
+  $("f-country").addEventListener("change", (e) => { state.filter.country = e.target.value; state.filter.city = ""; renderCityFilter(); renderEvents(); });
   $("f-level").addEventListener("change", (e) => { state.filter.level = e.target.value; renderEvents(); });
   $("f-disc").addEventListener("change", (e) => { state.filter.disc = e.target.value; renderEvents(); });
   $("f-aud").addEventListener("change", (e) => { state.filter.aud = e.target.value; renderEvents(); });
@@ -612,16 +667,17 @@
   // ---------------- wyszukiwanie miejscowości (OpenStreetMap / Nominatim) ----------------
   // Współrzędne zapisujemy przy wydarzeniu (kolumny lat/lng). OSM pytamy tylko przy dodawaniu
   // wydarzenia w formularzu i w panelu admina (uzupełnianie starych wpisów), nigdy u odwiedzających.
-  const NOMINATIM = "https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=pl&accept-language=pl&q=";
+  const NOMINATIM = "https://nominatim.openstreetmap.org/search?format=json&limit=1&accept-language=pl&countrycodes=";
   const cityKey = (c) => (c || "").toLowerCase().trim().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ł/g, "l").replace(/\s+/g, " ");
   const placeLabel = (s) => (s || "").split(", ").filter((x) => x !== "Polska").slice(0, 3).join(", ");
   const geoMemo = new Map(); // miejscowość → wynik (na czas wizyty)
   // { lat, lng, label } | null (nie znaleziono) | undefined (błąd sieci, spróbujemy później)
-  function geocodeCity(city) {
-    const k = cityKey(city);
-    if (!k) return Promise.resolve(null);
+  function geocodeCity(city, country) {
+    const cc = (country || "PL").toLowerCase();
+    const k = cc + ":" + cityKey(city);
+    if (!cityKey(city)) return Promise.resolve(null);
     if (!geoMemo.has(k)) {
-      const p = fetch(NOMINATIM + encodeURIComponent(city.trim()))
+      const p = fetch(NOMINATIM + cc + "&q=" + encodeURIComponent(city.trim()))
         .then((r) => r.json())
         .then((j) => {
           const hit = Array.isArray(j) && j[0];
@@ -644,7 +700,7 @@
     let changed = false;
     for (const e of missing) {
       const cached = geoMemo.has(cityKey(e.city));
-      const hit = await geocodeCity(e.city);
+      const hit = await geocodeCity(e.city, countryOf(e));
       if (hit) {
         const { error } = await state.sb.from("events").update({ lat: hit.lat, lng: hit.lng }).eq("id", e.id);
         if (error) console.error(error); else { e.lat = hit.lat; e.lng = hit.lng; changed = true; }
@@ -667,6 +723,8 @@
     const out = state.events.filter((e) => {
       const last = e.date_end || e.date_start;
       if (!all && (onlyPast ? last >= today : last < today)) return false;
+      if (!f.city && !inWhere(e, f.where)) return false;
+      if (f.country && countryOf(e) !== f.country) return false;
       if (f.type && e.type !== f.type) return false;
       if (f.city && e.city !== f.city) return false;
       if (f.level && !(e.level === f.level || e.level === "all")) return false;
@@ -675,7 +733,7 @@
       if (f.aud === "kids" && e.audience !== "kids") return false;
       if (f.aud === "adults" && e.audience === "kids") return false;
       if (f.with && !peopleOf(e).some((p) => slugify(p) === slugify(f.with))) return false;
-      if (f.q && !((e.title || "") + " " + (e.organizer || "") + " " + (e.city || "") + " " + peopleOf(e).join(" ")).toLowerCase().includes(f.q)) return false;
+      if (f.q && !((e.title || "") + " " + (e.organizer || "") + " " + (e.city || "") + " " + (isAbroad(e) ? countryName(countryOf(e)) : "") + " " + peopleOf(e).join(" ")).toLowerCase().includes(f.q)) return false;
       return true;
     }).sort(byDate);
     return onlyPast ? out.reverse() : out;   // minione: od najświeższych
@@ -887,7 +945,7 @@
     else if (cal.sel) {
       day.appendChild(el("h4", "cal-dayhead", fmt({ weekday: "long", day: "numeric", month: "long" }, cal.sel)));
       const list = el("div", "pop-list");
-      byDay[cal.sel].forEach((e) => list.appendChild(eventMiniRow(e, [e.city, e.venue].filter(Boolean).join(", "))));
+      byDay[cal.sel].forEach((e) => list.appendChild(eventMiniRow(e, [placeOf(e), e.venue].filter(Boolean).join(", "))));
       day.appendChild(list);
     }
     wrap.appendChild(day);
@@ -912,8 +970,8 @@
     const groups = new Map(), unknown = [];
     items.forEach((e) => {
       if (e.lat == null || e.lng == null) { unknown.push(e); return; }
-      const k = cityKey(e.city);
-      if (!groups.has(k)) groups.set(k, { name: e.city, coords: [e.lat, e.lng], events: [] });
+      const k = countryOf(e) + ":" + cityKey(e.city);
+      if (!groups.has(k)) groups.set(k, { name: placeOf(e), coords: [e.lat, e.lng], events: [] });
       groups.get(k).events.push(e);
     });
     const pts = [];
@@ -993,6 +1051,7 @@
     renderDiscChecks([]);
     renderLevelChips();
     $("i-aud").value = "all";
+    $("i-country").value = "PL"; $("i-currency").value = "PLN";
     $("i-price").disabled = false;
     $("form-msg").textContent = "";
     formGeo = null; $("geo-note").textContent = "";
@@ -1007,7 +1066,8 @@
     renderDiscChecks(discsOf(e));
     renderLevelChips();
     fillVenueHints();
-    if (e.lat != null) { formGeo = { city: e.city, lat: e.lat, lng: e.lng }; $("geo-note").className = "hint geo-ok"; $("geo-note").textContent = t().geoFound + " " + e.city; }
+    $("i-country").value = countryOf(e); $("i-currency").value = e.currency || "PLN";
+    if (e.lat != null) { formGeo = { city: e.city, country: countryOf(e), lat: e.lat, lng: e.lng }; $("geo-note").className = "hint geo-ok"; $("geo-note").textContent = t().geoFound + " " + e.city; }
     $("i-free").checked = !!e.is_free;
     $("i-price").disabled = !!e.is_free;
     $("i-price").value = e.price_pln == null ? "" : e.price_pln;
@@ -1019,17 +1079,19 @@
   let formGeo = null; // { city, lat, lng } dla miejscowości wpisanej w formularzu
   async function lookupFormCity() {
     const input = $("i-city"), note = $("geo-note");
-    const city = input.value.trim();
+    const city = input.value.trim(), country = $("i-country").value || "PL";
     if (!city) { formGeo = null; note.textContent = ""; return; }
-    if (formGeo && formGeo.city === city) return;
+    if (formGeo && formGeo.city === city && formGeo.country === country) return;
     note.className = "hint"; note.textContent = t().geoSearching;
-    const hit = await withTimeout(geocodeCity(city), 6000);
-    if (input.value.trim() !== city) return; // w międzyczasie wpisano coś innego
-    formGeo = { city, lat: hit ? hit.lat : null, lng: hit ? hit.lng : null };
+    const hit = await withTimeout(geocodeCity(city, country), 6000);
+    if (input.value.trim() !== city || ($("i-country").value || "PL") !== country) return; // w międzyczasie coś zmieniono
+    formGeo = { city, country, lat: hit ? hit.lat : null, lng: hit ? hit.lng : null };
     note.className = "hint " + (hit ? "geo-ok" : "geo-miss");
     note.textContent = hit ? t().geoFound + " " + hit.label : (hit === null ? t().geoNotFound : "");
   }
   $("i-city").addEventListener("change", lookupFormCity);
+  // zmiana kraju: podpowiadamy walutę i szukamy miejscowości jeszcze raz, już w tym kraju
+  $("i-country").addEventListener("change", (e) => { $("i-currency").value = CURRENCY_OF[e.target.value] || "EUR"; lookupFormCity(); });
   $("i-city").addEventListener("input", fillVenueHints);
   $("i-city").addEventListener("change", fillVenueHints);
 
@@ -1075,7 +1137,9 @@
     FIELDS.forEach(([id, k]) => { data[k] = v(id) || null; });
     data.instructors = parsePeople($("i-who").value);
     data.studio_id = matchStudio(data.venue, data.city);
-    const geo = formGeo && formGeo.city === data.city ? formGeo : null; // bez pinezki uzupełni ją panel admina
+    data.country = $("i-country").value || "PL";
+    data.currency = $("i-currency").value || "PLN";
+    const geo = formGeo && formGeo.city === data.city && formGeo.country === data.country ? formGeo : null; // bez pinezki uzupełni ją panel admina
     data.lat = geo ? geo.lat : null;
     data.lng = geo ? geo.lng : null;
     if (!AUDIENCES.includes(data.audience)) data.audience = "all";
@@ -1271,7 +1335,7 @@
   }
 
   function renderAll() {
-    renderAccount(); renderModeSwitch(); renderChips(); renderCityFilter(); renderEvents(); renderForm(); renderMine(); renderAdmin();
+    renderAccount(); renderModeSwitch(); renderChips(); renderWhere(); renderCityFilter(); renderEvents(); renderForm(); renderMine(); renderAdmin();
   }
 
   // ------------------------------------------------------------------

@@ -56,7 +56,8 @@ def vevent(ev):
     url = f"{SITE}/calendar/?e={param}"
     cancelled = bool(ev.get("cancelled_at"))
     title = ("ODWOŁANE: " if cancelled else "") + (ev.get("title") or "")
-    place = ", ".join(x for x in [ev.get("venue"), ev.get("city")] if x)
+    country = ev.get("country") or "PL"
+    place = ", ".join(x for x in [ev.get("venue"), ev.get("city"), country if country != "PL" else None] if x)
     bits = []
     if cancelled:
         bits.append("To wydarzenie zostało odwołane." + (" " + ev["cancel_note"] if ev.get("cancel_note") else ""))
@@ -106,7 +107,7 @@ def write(path, data, written):
 since = (datetime.date.today() - datetime.timedelta(days=KEEP_PAST)).isoformat()
 today = datetime.date.today().isoformat()
 events = [ev for ev in get("events", "id,title,type,discipline,disciplines,date_start,date_end,city,venue,lat,lng,organizer,"
-                                     "description,reg_url,instructors,created_at,updated_at,cancelled_at,cancel_note", order="date_start")
+                                     "description,reg_url,instructors,created_at,updated_at,cancelled_at,cancel_note,country", order="date_start")
           if (ev.get("date_end") or ev["date_start"]) >= since]
 upcoming = lambda evs: sum(1 for e in evs if (e.get("date_end") or e["date_start"]) >= today and not e.get("cancelled_at"))
 
@@ -118,7 +119,11 @@ def feed(key, group, value, label, evs):
     changed += write(OUT / f"{key}.ics", calendar(f"Aerial w Polsce · {label}" if group != "all" else "Aerial w Polsce", evs), written)
     feeds.append({"key": key, "group": group, "value": value, "label": label, "count": upcoming(evs), "url": f"{FEED}/{key}.ics"})
 
+# dotychczasowe kalendarze („Aerial w Polsce”) zostają krajowe; zagraniczne mają jeden osobny plik
+abroad = [e for e in events if (e.get("country") or "PL") != "PL"]
+events = [e for e in events if (e.get("country") or "PL") == "PL"]
 feed("all", "all", "", "Wszystkie wydarzenia", events)
+feed("abroad", "all", "abroad", "Za granicą", abroad)
 for k, label in TYPES.items():
     feed(f"type-{k}", "type", k, label, [e for e in events if e.get("type") == k])
 for k, label in DISC.items():

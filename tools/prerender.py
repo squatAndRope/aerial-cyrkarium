@@ -293,7 +293,7 @@ def when(a, b):
 
 studio_by_id = {s["id"]: s for s in studios}
 since = (datetime.date.today() - datetime.timedelta(days=7)).isoformat()
-events = [ev for ev in get("events", "id,title,type,date_start,date_end,city,venue,organizer,description,price_pln,is_free,reg_url,reg_deadline,created_at,studio_id,instructors,cancelled_at,cancel_note", order="date_start")
+events = [ev for ev in get("events", "id,title,type,date_start,date_end,city,venue,organizer,description,price_pln,currency,country,is_free,reg_url,reg_deadline,created_at,studio_id,instructors,cancelled_at,cancel_note", order="date_start")
           if (ev.get("date_end") or ev.get("date_start") or "") >= since]
 for ev in events:
     param = "-".join(x for x in [slugify(ev["title"] or "")[:50].rstrip("-"), ev["id"][:8]] if x)
@@ -310,7 +310,7 @@ for ev in events:
           "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventCancelled" if cancelled else "https://schema.org/EventScheduled",
           "description": short(ev.get("description") or line2, 300),
           "location": {"@type": "Place", "name": ev.get("venue") or ev.get("city"),
-                       "address": {"@type": "PostalAddress", "addressLocality": ev.get("city"), "addressCountry": "PL"}}}
+                       "address": {"@type": "PostalAddress", "addressLocality": ev.get("city"), "addressCountry": ev.get("country") or "PL"}}}
     people = [x for x in (ev.get("instructors") or []) if x]
     if people:
         ld["performer"] = [{"@type": "Person", "name": x} for x in people]
@@ -322,7 +322,7 @@ for ev in events:
     # oferta tylko ze znaną ceną (Google ostrzega o braku ceny); dostępność tylko, gdy zapisy trwają
     price = 0 if ev.get("is_free") else ev.get("price_pln")
     if ev.get("reg_url") and price is not None and not cancelled:
-        ld["offers"] = {"@type": "Offer", "url": ev["reg_url"], "price": price, "priceCurrency": "PLN"}
+        ld["offers"] = {"@type": "Offer", "url": ev["reg_url"], "price": price, "priceCurrency": ev.get("currency") or "PLN"}
         if ev.get("created_at"):
             ld["offers"]["validFrom"] = ev["created_at"][:10]
         if (ev.get("reg_deadline") or ev["date_start"]) >= datetime.date.today().isoformat():
