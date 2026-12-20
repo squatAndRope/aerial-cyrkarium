@@ -56,25 +56,6 @@ LOCATION:GoFly Studio\, ul. Starorudzka 10b\, Łódź
 GEO:51.7150853;19.4384287
 END:VEVENT
 BEGIN:VEVENT
-UID:d590d08d-bf97-47d9-9d4b-0de7d3eb7bf8@aerial.cyrkarium.com
-DTSTAMP:20261220T080201Z
-DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270130
-SUMMARY:Półkolonia Zimowa 2027 w WCSG · akrobatyka i aerial
-DESCRIPTION:Organizator: WCSG\n\nPięciodniowe zimowe półkolonie dla dzie
- ci w parku trampolin GOjump. Do wyboru dwa panele: akrobatyka sportowa alb
- o aerial (szarfy i koła). Uwaga: 20 grudnia panel aerial miał już kompl
- et miejsc. Cena i szczegóły na stronie WCSG.\n\nZapisy: https://wcsg.pl/
- formularz-zapisu/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e
- =polkolonia-zimowa-2027-w-wcsg-akrobatyka-i-aerial-d590d08d
-URL:https://aerial.cyrkarium.com/calendar/?e=polkolonia-zimowa-2027-w-wcsg-
- akrobatyka-i-aerial-d590d08d
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Park Trampolin GOjump\, ul. Jana Długosza 59-75\, Wrocław
-GEO:51.1358662;17.0673254
-END:VEVENT
-BEGIN:VEVENT
 UID:927c4ee7-4660-4cdd-8a9b-58a838d3cb95@aerial.cyrkarium.com
 DTSTAMP:20261213T080705Z
 DTSTART;VALUE=DATE:20270125
@@ -96,6 +77,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:GoFly Studio\, ul. Starorudzka 10b\, Łódź
 GEO:51.7150853;19.4384287
+END:VEVENT
+BEGIN:VEVENT
+UID:d590d08d-bf97-47d9-9d4b-0de7d3eb7bf8@aerial.cyrkarium.com
+DTSTAMP:20261220T080201Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270130
+SUMMARY:Półkolonia Zimowa 2027 w WCSG · akrobatyka i aerial
+DESCRIPTION:Organizator: WCSG\n\nPięciodniowe zimowe półkolonie dla dzie
+ ci w parku trampolin GOjump. Do wyboru dwa panele: akrobatyka sportowa alb
+ o aerial (szarfy i koła). Uwaga: 20 grudnia panel aerial miał już kompl
+ et miejsc. Cena i szczegóły na stronie WCSG.\n\nZapisy: https://wcsg.pl/
+ formularz-zapisu/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e
+ =polkolonia-zimowa-2027-w-wcsg-akrobatyka-i-aerial-d590d08d
+URL:https://aerial.cyrkarium.com/calendar/?e=polkolonia-zimowa-2027-w-wcsg-
+ akrobatyka-i-aerial-d590d08d
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Park Trampolin GOjump\, ul. Jana Długosza 59-75\, Wrocław
+GEO:51.1358662;17.0673254
 END:VEVENT
 BEGIN:VEVENT
 UID:e94fbcea-91f2-4ea1-a790-f247bd535c02@aerial.cyrkarium.com
@@ -143,27 +143,6 @@ LOCATION:FLY SCHOOL\, ul. Zawiszy 14 (też ul. Sokołowska 9 i Łomianki)\,
 GEO:52.2439833;20.9628238
 END:VEVENT
 BEGIN:VEVENT
-UID:2dec3e7c-56d8-4243-b48a-2e13049071fb@aerial.cyrkarium.com
-DTSTAMP:20261127T153235Z
-DTSTART;VALUE=DATE:20270208
-DTEND;VALUE=DATE:20270213
-SUMMARY:Ferie zimowe 2027 w AKROline Studio · szarfy i koła dla dzieci
-DESCRIPTION:Organizator: AKROline Studio\n\nZimowe półkolonie dla dzieci 
- i młodzieży w wieku 8–16 lat: 45 godzin opieki\, w tym ponad 10 godzin
-  zajęć w powietrzu na szarfach i kołach. Do tego taniec\, muzyka oraz n
- inja i parkour w KolekTYw ninja na terenie stoczni.\n\nZapisy mailowo lub 
- telefonicznie\, dane kontaktowe w poście na Instagramie studia.\n\nZapisy
- : https://www.instagram.com/akro_line_studio/\n\nSzczegóły: https://aeri
- al.cyrkarium.com/calendar/?e=ferie-zimowe-2027-w-akroline-studio-szarfy-i-
- kola-2dec3e7c
-URL:https://aerial.cyrkarium.com/calendar/?e=ferie-zimowe-2027-w-akroline-s
- tudio-szarfy-i-kola-2dec3e7c
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:AKROline Studio · KolekTYw\, ul. Malarzy 86B (stocznia)\, Gdańsk
-GEO:54.3644556;18.6443724
-END:VEVENT
-BEGIN:VEVENT
 UID:73fe3041-6dd5-4253-ab94-6bb126a5f177@aerial.cyrkarium.com
 DTSTAMP:20261123T194708Z
 DTSTART;VALUE=DATE:20270208
@@ -186,6 +165,27 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:FLY SCHOOL\, ul. Zawiszy 14 (też ul. Sokołowska 9)\, Warszawa
 GEO:52.2439833;20.9628238
+END:VEVENT
+BEGIN:VEVENT
+UID:2dec3e7c-56d8-4243-b48a-2e13049071fb@aerial.cyrkarium.com
+DTSTAMP:20261127T153235Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270213
+SUMMARY:Ferie zimowe 2027 w AKROline Studio · szarfy i koła dla dzieci
+DESCRIPTION:Organizator: AKROline Studio\n\nZimowe półkolonie dla dzieci 
+ i młodzieży w wieku 8–16 lat: 45 godzin opieki\, w tym ponad 10 godzin
+  zajęć w powietrzu na szarfach i kołach. Do tego taniec\, muzyka oraz n
+ inja i parkour w KolekTYw ninja na terenie stoczni.\n\nZapisy mailowo lub 
+ telefonicznie\, dane kontaktowe w poście na Instagramie studia.\n\nZapisy
+ : https://www.instagram.com/akro_line_studio/\n\nSzczegóły: https://aeri
+ al.cyrkarium.com/calendar/?e=ferie-zimowe-2027-w-akroline-studio-szarfy-i-
+ kola-2dec3e7c
+URL:https://aerial.cyrkarium.com/calendar/?e=ferie-zimowe-2027-w-akroline-s
+ tudio-szarfy-i-kola-2dec3e7c
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:AKROline Studio · KolekTYw\, ul. Malarzy 86B (stocznia)\, Gdańsk
+GEO:54.3644556;18.6443724
 END:VEVENT
 BEGIN:VEVENT
 UID:20f20dd1-991a-4af5-819b-000d190656a6@aerial.cyrkarium.com

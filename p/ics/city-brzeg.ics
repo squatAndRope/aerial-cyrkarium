@@ -9,26 +9,6 @@ X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:c31b0197-b70b-48c8-9615-7baf0c15f4dc@aerial.cyrkarium.com
-DTSTAMP:20261125T151322Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Otwarcie studia Move Atelier
-DESCRIPTION:Organizator: Move Atelier\n\nZapraszamy na otwarcie nowego stud
- ia Aerial w Brzegu:\nOd 18 konkursy\, zabawa\, profesjonalna sesja zdjęci
- owa na dostępnym sprzęcie Aerial\, ilość zdjec w zależności od iloś
- ci chętnych i możliwości.\nTort i na koniec Showcase naszych instruktor
- ek \nNie może Was zabraknąć 🩷 \nWstęp i Atrakcje od 18 są bezpłat
- ne\n\nZapisy: https://app.fitssey.com/moveatelier\n\nSzczegóły: https://
- aerial.cyrkarium.com/calendar/?e=otwarcie-studia-move-atelier-c31b0197
-URL:https://aerial.cyrkarium.com/calendar/?e=otwarcie-studia-move-atelier-c
- 31b0197
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Move Atelier\, Brzeg
-GEO:50.8614882;17.470497
-END:VEVENT
-BEGIN:VEVENT
 UID:3a2d55b9-cd73-4a39-969b-78743653387c@aerial.cyrkarium.com
 DTSTAMP:20261125T151320Z
 DTSTART;VALUE=DATE:20261128
@@ -68,26 +48,20 @@ LOCATION:Move Atelier\, Plac Dworcowy 3\, Brzeg
 GEO:50.8614882;17.470497
 END:VEVENT
 BEGIN:VEVENT
-UID:8a4ee3ab-5388-4a78-8346-8df8abcc75b7@aerial.cyrkarium.com
-DTSTAMP:20261213T141519Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Sylwestrowe warsztaty Aerial Silks
-DESCRIPTION:Prowadzi: Wiktoria Sucharska\n\nOrganizator: Move Atelier\n\n
- ✨ ROZKRĘĆ SIĘ Z NAMI NA NOWY ROK! ✨\n\nU mnie zawsze mówiło się\
- , że jaki Sylwester\, taki cały Nowy Rok! 🥂 Dlatego nie ma co siedzie
- ć w domu! Spędź ten dzień aktywnie\, w świetnej kobiecej atmosferze\,
-  z odrobiną magii\, ruchem i mnóstwem dobrej energii! ❤️\n\nZaprasza
- my Was na wyjątkowe sylwestrowe warsztaty w Move Atelier!\n\n🎀 11:00 A
- ERIAL SILKS | poziom OPEN\n\nWarsztaty na szarfach dopasowane do poziomu i
-  możliwości uczestniczek. Zajęcia poprowadzi Wiktoria\, prawdziwa lataj
- ąca wróżka 🧚‍♀️\, która zabierze Was w magiczną krainę aeri
- al i pokaże\, jak pięknie można bawić się ruchem w powietrzu!\nJeśli
- …\n\nZapisy: https://app.fitssey.com/moveatelier\n\nSzczegóły: https:/
- /aerial.cyrkarium.com/calendar/?e=sylwestrowe-warsztaty-aerial-silks-8a4ee
- 3ab
-URL:https://aerial.cyrkarium.com/calendar/?e=sylwestrowe-warsztaty-aerial-s
- ilks-8a4ee3ab
+UID:c31b0197-b70b-48c8-9615-7baf0c15f4dc@aerial.cyrkarium.com
+DTSTAMP:20261125T151322Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Otwarcie studia Move Atelier
+DESCRIPTION:Organizator: Move Atelier\n\nZapraszamy na otwarcie nowego stud
+ ia Aerial w Brzegu:\nOd 18 konkursy\, zabawa\, profesjonalna sesja zdjęci
+ owa na dostępnym sprzęcie Aerial\, ilość zdjec w zależności od iloś
+ ci chętnych i możliwości.\nTort i na koniec Showcase naszych instruktor
+ ek \nNie może Was zabraknąć 🩷 \nWstęp i Atrakcje od 18 są bezpłat
+ ne\n\nZapisy: https://app.fitssey.com/moveatelier\n\nSzczegóły: https://
+ aerial.cyrkarium.com/calendar/?e=otwarcie-studia-move-atelier-c31b0197
+URL:https://aerial.cyrkarium.com/calendar/?e=otwarcie-studia-move-atelier-c
+ 31b0197
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Move Atelier\, Brzeg
@@ -117,6 +91,32 @@ URL:https://aerial.cyrkarium.com/calendar/?e=sylwestrowe-warsztaty-aerial-h
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Move Atelier\, Plac Dworcowy 3\, Brzeg
+GEO:50.8614882;17.470497
+END:VEVENT
+BEGIN:VEVENT
+UID:8a4ee3ab-5388-4a78-8346-8df8abcc75b7@aerial.cyrkarium.com
+DTSTAMP:20261213T141519Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Sylwestrowe warsztaty Aerial Silks
+DESCRIPTION:Prowadzi: Wiktoria Sucharska\n\nOrganizator: Move Atelier\n\n
+ ✨ ROZKRĘĆ SIĘ Z NAMI NA NOWY ROK! ✨\n\nU mnie zawsze mówiło się\
+ , że jaki Sylwester\, taki cały Nowy Rok! 🥂 Dlatego nie ma co siedzie
+ ć w domu! Spędź ten dzień aktywnie\, w świetnej kobiecej atmosferze\,
+  z odrobiną magii\, ruchem i mnóstwem dobrej energii! ❤️\n\nZaprasza
+ my Was na wyjątkowe sylwestrowe warsztaty w Move Atelier!\n\n🎀 11:00 A
+ ERIAL SILKS | poziom OPEN\n\nWarsztaty na szarfach dopasowane do poziomu i
+  możliwości uczestniczek. Zajęcia poprowadzi Wiktoria\, prawdziwa lataj
+ ąca wróżka 🧚‍♀️\, która zabierze Was w magiczną krainę aeri
+ al i pokaże\, jak pięknie można bawić się ruchem w powietrzu!\nJeśli
+ …\n\nZapisy: https://app.fitssey.com/moveatelier\n\nSzczegóły: https:/
+ /aerial.cyrkarium.com/calendar/?e=sylwestrowe-warsztaty-aerial-silks-8a4ee
+ 3ab
+URL:https://aerial.cyrkarium.com/calendar/?e=sylwestrowe-warsztaty-aerial-s
+ ilks-8a4ee3ab
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Move Atelier\, Brzeg
 GEO:50.8614882;17.470497
 END:VEVENT
 END:VCALENDAR

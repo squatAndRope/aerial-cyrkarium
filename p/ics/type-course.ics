@@ -35,6 +35,32 @@ LOCATION:Euforia Pole Dance\, ul.Grodzka 7\, Szczecin
 GEO:53.4285;14.5528
 END:VEVENT
 BEGIN:VEVENT
+UID:67c0ad58-a0ee-48e6-be29-0e71cc779b20@aerial.cyrkarium.com
+DTSTAMP:20261109T184646Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261130
+SUMMARY:Kurs instruktora aerial hoop
+DESCRIPTION:Organizator: Pole & Physio Szkolenia\n\nMarzysz o tym\, żeby z
+ ostać instruktorem aerial hoop?\n\nZapraszam na autorskie szkolenie teore
+ tyczno-praktyczne dotyczące tego\, jak nauczać akrobatyki na podwieszany
+ m kole cyrkowym. Bardzo dużą wagę przykładam do techniki\, bezpieczeń
+ stwa\, stopniowej progresji. \n\n- Obszerny katalog figur\n- Anatomia\n- P
+ rewencja urazów i kontuzji (poruszam temat zdrowego barku\, zdrowego brzu
+ cha i mięśni dna miednicy\, uszkodzeń w obrębie grupy kulszowo-golenio
+ wej)\n- Osprzęt i dobór koła\n- Technika elementów\n- Prawidłowa rozg
+ rzewka pod aerial \n- Progresja figur siłowych\, ćwiczenia akcesoryjne\,
+  wzmacnianie na kole i…\n\nZapisy: https://www.polephysioszkolenia.pl/pl
+ /p/Kurs-instruktora-aerial-hoop-poziom-I-28-29.11.2026-1500-zl-/92\n\nSzcz
+ egóły: https://aerial.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-
+ hoop-67c0ad58
+URL:https://aerial.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-hoop-6
+ 7c0ad58
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Euforia Pole Dance\, Grodzka 7\, Szczecin
+GEO:53.4285;14.5528
+END:VEVENT
+BEGIN:VEVENT
 UID:4c6b7baa-838e-4600-a7d5-45d39c522dbd@aerial.cyrkarium.com
 DTSTAMP:20261026T071348Z
 DTSTART;VALUE=DATE:20261128
@@ -72,32 +98,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
 GEO:51.7728245;19.478486
-END:VEVENT
-BEGIN:VEVENT
-UID:67c0ad58-a0ee-48e6-be29-0e71cc779b20@aerial.cyrkarium.com
-DTSTAMP:20261109T184646Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261130
-SUMMARY:Kurs instruktora aerial hoop
-DESCRIPTION:Organizator: Pole & Physio Szkolenia\n\nMarzysz o tym\, żeby z
- ostać instruktorem aerial hoop?\n\nZapraszam na autorskie szkolenie teore
- tyczno-praktyczne dotyczące tego\, jak nauczać akrobatyki na podwieszany
- m kole cyrkowym. Bardzo dużą wagę przykładam do techniki\, bezpieczeń
- stwa\, stopniowej progresji. \n\n- Obszerny katalog figur\n- Anatomia\n- P
- rewencja urazów i kontuzji (poruszam temat zdrowego barku\, zdrowego brzu
- cha i mięśni dna miednicy\, uszkodzeń w obrębie grupy kulszowo-golenio
- wej)\n- Osprzęt i dobór koła\n- Technika elementów\n- Prawidłowa rozg
- rzewka pod aerial \n- Progresja figur siłowych\, ćwiczenia akcesoryjne\,
-  wzmacnianie na kole i…\n\nZapisy: https://www.polephysioszkolenia.pl/pl
- /p/Kurs-instruktora-aerial-hoop-poziom-I-28-29.11.2026-1500-zl-/92\n\nSzcz
- egóły: https://aerial.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-
- hoop-67c0ad58
-URL:https://aerial.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-hoop-6
- 7c0ad58
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Euforia Pole Dance\, Grodzka 7\, Szczecin
-GEO:53.4285;14.5528
 END:VEVENT
 BEGIN:VEVENT
 UID:9a4b577a-d38c-4376-b47c-37ae022e2220@aerial.cyrkarium.com
@@ -192,6 +192,49 @@ LOCATION:Poznań
 GEO:52.4006632;16.9197326
 END:VEVENT
 BEGIN:VEVENT
+UID:1f4ac54f-c2f6-470d-a220-7d29395f5787@aerial.cyrkarium.com
+DTSTAMP:20261220T103818Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:KURS INSTRUKTORA AERIAL HOOP - POZIOM II
+DESCRIPTION:Prowadzi: Anna Fysz\n\nOrganizator: Pole & Physio Szkolenia\n\n
+ - Anatomia\n- Prewencja urazów i kontuzji\n- Technika elementów - zwisy 
+ (np. na łokciach\, stawie skokowym\, ścięgnie Achillesa\, biodrach)\, m
+ eathook\, zaawansowane figury na górnej obręczy\n- Tricki\, combosy\, dr
+ opy\, zjazdy\, rolle\, przechwyty\n- Progresja figur siłowych\, ćwiczeni
+ a akcesoryjne\, wzmacnianie na kole i z wykorzystaniem innych sprzętów\n
+ \nZapisy: https://www.polephysioszkolenia.pl/pl/p/Kurs-instruktora-aerial-
+ hoop-poziom-II-23-24.01.-Szczecin-1500-zl-/94\n\nSzczegóły: https://aeri
+ al.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-hoop-poziom-ii-1f4ac5
+ 4f
+URL:https://aerial.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-hoop-p
+ oziom-ii-1f4ac54f
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Euforia Pole Dance\, Grodzka 7\, Szczecin
+GEO:53.4298114;14.5928676
+END:VEVENT
+BEGIN:VEVENT
+UID:635d51ef-6914-4ba8-a131-06286076169b@aerial.cyrkarium.com
+DTSTAMP:20261121T075922Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:Szkolenie instruktorskie Aerial Silks LEVEL 2
+DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nSzkolenie instrukt
+ orskie z legitymacją z szarf na poziomie średniozaawansowanym. Dwa dni p
+ o 9 godzin (9:00–18:00)\, łącznie 18 godzin z teorią\, praktyką i eg
+ zaminem. Grupy od 4 do 10 osób\, dla absolwentów rabat 100 zł. Źródł
+ o: flyingrose.pl\n\nZapisy: https://www.flyingrose.pl/szkolenie-aerial-sil
+ k-level-2\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=szkolen
+ ie-instruktorskie-aerial-silks-level-2-635d51ef
+URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
+ l-silks-level-2-635d51ef
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Cloud Dance Studio\, ul. Brukowa 6\, Łódź
+GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
 UID:1439931a-0204-423f-95d5-cb8b0e3f127b@aerial.cyrkarium.com
 DTSTAMP:20261201T171434Z
 DTSTART;VALUE=DATE:20270123
@@ -214,26 +257,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Euforia Pole Dance\, ul. Grodzka 7\, Szczecin
 GEO:53.4285;14.5528
-END:VEVENT
-BEGIN:VEVENT
-UID:635d51ef-6914-4ba8-a131-06286076169b@aerial.cyrkarium.com
-DTSTAMP:20261121T075922Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270125
-SUMMARY:Szkolenie instruktorskie Aerial Silks LEVEL 2
-DESCRIPTION:Organizator: FR Sport Group / Flying Rose\n\nSzkolenie instrukt
- orskie z legitymacją z szarf na poziomie średniozaawansowanym. Dwa dni p
- o 9 godzin (9:00–18:00)\, łącznie 18 godzin z teorią\, praktyką i eg
- zaminem. Grupy od 4 do 10 osób\, dla absolwentów rabat 100 zł. Źródł
- o: flyingrose.pl\n\nZapisy: https://www.flyingrose.pl/szkolenie-aerial-sil
- k-level-2\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=szkolen
- ie-instruktorskie-aerial-silks-level-2-635d51ef
-URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
- l-silks-level-2-635d51ef
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Cloud Dance Studio\, ul. Brukowa 6\, Łódź
-GEO:51.7728245;19.478486
 END:VEVENT
 BEGIN:VEVENT
 UID:9702d99f-6414-4ce3-9784-8e1321fdb936@aerial.cyrkarium.com
@@ -478,26 +501,6 @@ LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
 GEO:51.7728245;19.478486
 END:VEVENT
 BEGIN:VEVENT
-UID:ee5c82bf-458a-4061-ba06-f676c50ff7f8@aerial.cyrkarium.com
-DTSTAMP:20261109T210436Z
-DTSTART;VALUE=DATE:20270522
-DTEND;VALUE=DATE:20270621
-SUMMARY:Akademia Instruktora Aerial Silks – kurs bazowy 2027
-DESCRIPTION:Organizator: CaliBase\n\nKurs instruktorski z szarf zakończony
-  egzaminem i certyfikatem. Trzy zjazdy: 22–23.05\, 5–6.06 i 19–20.06
- .2027. Wymagany co najmniej rok regularnych treningów. Cena rośnie po 28
- .02 i 30.04.2027. Źródło: calibase.pl\n\nZapisy: https://calibase.pl/pr
- odukt/akademia-instruktora-aerial-silks-kurs-bazowy/\n\nSzczegóły: https
- ://aerial.cyrkarium.com/calendar/?e=akademia-instruktora-aerial-silks-kurs
- -bazowy-2027-ee5c82bf
-URL:https://aerial.cyrkarium.com/calendar/?e=akademia-instruktora-aerial-si
- lks-kurs-bazowy-2027-ee5c82bf
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Studio Double Power\, ul. Pafalu 6/2\, Świdnica
-GEO:50.8424835;16.4870549
-END:VEVENT
-BEGIN:VEVENT
 UID:3b4a2a5c-1c7d-4bb3-be8b-a457fb66a017@aerial.cyrkarium.com
 DTSTAMP:20261114T193516Z
 DTSTART;VALUE=DATE:20270522
@@ -518,6 +521,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
 GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:ee5c82bf-458a-4061-ba06-f676c50ff7f8@aerial.cyrkarium.com
+DTSTAMP:20261109T210436Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270621
+SUMMARY:Akademia Instruktora Aerial Silks – kurs bazowy 2027
+DESCRIPTION:Organizator: CaliBase\n\nKurs instruktorski z szarf zakończony
+  egzaminem i certyfikatem. Trzy zjazdy: 22–23.05\, 5–6.06 i 19–20.06
+ .2027. Wymagany co najmniej rok regularnych treningów. Cena rośnie po 28
+ .02 i 30.04.2027. Źródło: calibase.pl\n\nZapisy: https://calibase.pl/pr
+ odukt/akademia-instruktora-aerial-silks-kurs-bazowy/\n\nSzczegóły: https
+ ://aerial.cyrkarium.com/calendar/?e=akademia-instruktora-aerial-silks-kurs
+ -bazowy-2027-ee5c82bf
+URL:https://aerial.cyrkarium.com/calendar/?e=akademia-instruktora-aerial-si
+ lks-kurs-bazowy-2027-ee5c82bf
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Studio Double Power\, ul. Pafalu 6/2\, Świdnica
+GEO:50.8424835;16.4870549
 END:VEVENT
 BEGIN:VEVENT
 UID:f84af67d-9558-4b23-b40f-b776399d3215@aerial.cyrkarium.com
