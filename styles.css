@@ -375,5 +375,5 @@ button.link { background: none; border: 0; padding: 0; cursor: pointer; text-dec
 .near-me[aria-pressed="true"] { background: var(--plum); border-color: var(--plum); color: #FFFFFF; }
 
 /* licznik odwiedzin na stronie głównej (GoatCounter) */
-.lead p.visits { margin-top: 4px; font-weight: 600; color: var(--green); }
-@media (prefers-color-scheme: dark) { .lead p.visits { color: var(--lime); } }
+.lead p.visits { align-self: flex-start; display: inline-flex; align-items: baseline; gap: 6px; margin-top: 10px; padding: 8px 18px; border-radius: 999px; background: var(--lime); color: var(--lime-ink); font-size: 15px; font-weight: 500; }
+.lead p.visits strong { font: 500 22px/1 var(--font-display); }

@@ -812,7 +812,11 @@
     if (!box || !visits) return;
     const forms = t().homeVisits;
     const form = forms[new Intl.PluralRules(lang).select(visits)] || forms.other;
-    box.textContent = form.replace("{n}", visits.toLocaleString(t().locale));
+    // liczba pogrubiona i większa, reszta zdania zwykłym tekstem
+    const [before, after] = form.split("{n}");
+    const num = document.createElement("strong");
+    num.textContent = visits.toLocaleString(t().locale);
+    box.replaceChildren("✦ " + before, num, after ?? "");
     box.hidden = false;
   }
   const getJson = (url) => fetch(url).then((r) => (r.ok ? r.json() : Promise.reject(r.status)));
