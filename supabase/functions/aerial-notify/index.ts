@@ -15,6 +15,8 @@
 //   • memories INSERT         → nowe Cyrkomnienie (wspomnienie z warsztatów na cyrkarium.com) do adminów
 //   • studio_claims INSERT    → prośba „To moje studio” do adminów (reply-to osoby proszącej)
 //   • studio_claims UPDATE    → przekazana / odrzucona edycja do osoby proszącej
+//   • sock_orders INSERT      → zamówienie skarpetek z cyrkarium.com: mail do adminów (reply-to kupującego)
+//                               i potwierdzenie do kupującego (kwota, konto, tytuł przelewu)
 //
 // Sekrety (Edge Functions → Secrets), te same co dla „notify”:
 //   RESEND_API_KEY, WEBHOOK_SECRET
@@ -24,6 +26,7 @@
 import { createClient } from "npm:@supabase/supabase-js@2.45.4";
 
 const FROM = "Aerial w Polsce <aerialevents@cyrkarium.com>";
+const FROM_CYRK = "Fundacja Cyrkarium <aerialevents@cyrkarium.com>";
 const SITE = "https://aerial.cyrkarium.com";
 const C = { violet: "#4B3373", green: "#3D562B", lilac: "#CAC2DF", lime: "#D1DFA8", bg: "#F4F2F8", ink: "#2A2140", muted: "#6B6280" };
 const CATS: Record<string, string> = { partner: "Partner", gear: "Sprzęt i stroje", space: "Sala / studio", job: "Praca / zastępstwo" };
@@ -38,7 +41,7 @@ const KINDS: Record<string, Record<string, string>> = {
 // deno-lint-ignore no-explicit-any
 type Row = Record<string, any>;
 interface Payload { type: "INSERT" | "UPDATE" | "DELETE"; table: string; schema: string; record: Row | null; old_record: Row | null }
-interface Mail { to: string[]; subject: string; html: string; text: string; reply_to?: string }
+interface Mail { to: string[]; subject: string; html: string; text: string; reply_to?: string; from?: string }
 
 const esc = (s: unknown) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]!));
 const p = (t: string, size = 15, color = C.ink) => `<p style="margin:0 0 14px;font-size:${size}px;line-height:1.6;color:${color};">${t}</p>`;
@@ -47,19 +50,19 @@ const button = (href: string, label: string, ghost = false) =>
   `<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 10px;"><tr><td bgcolor="${ghost ? "#FFFFFF" : C.violet}" style="background:${ghost ? "#FFFFFF" : C.violet};border:1px solid ${C.violet};border-radius:999px;">
 <a href="${esc(href)}" style="display:inline-block;padding:12px 26px;font-size:15px;font-weight:bold;color:${ghost ? C.violet : "#FFFFFF"};text-decoration:none;border-radius:999px;">${esc(label)}</a></td></tr></table>`;
 
-function layout(inner: string): string {
+function layout(inner: string, cyrk = false): string {
   return `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
 <body style="margin:0;padding:0;background:${C.bg};">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="${C.bg}"><tr><td align="center" style="padding:32px 12px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:560px;background:#FFFFFF;border-radius:14px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;color:${C.ink};">
 <tr><td bgcolor="${C.violet}" style="background:${C.violet};padding:26px 32px 22px;">
-<div style="font-size:22px;line-height:1.2;font-weight:bold;color:#FFFFFF;">Aerial w Polsce</div>
-<div style="font-size:13px;color:${C.lilac};padding-top:4px;">Fundacja Cyrkarium</div></td></tr>
+<div style="font-size:22px;line-height:1.2;font-weight:bold;color:#FFFFFF;">${cyrk ? "Fundacja Cyrkarium" : "Aerial w Polsce"}</div>
+<div style="font-size:13px;color:${C.lilac};padding-top:4px;">${cyrk ? "cyrkarium.com" : "Fundacja Cyrkarium"}</div></td></tr>
 <tr><td bgcolor="${C.lime}" style="background:${C.lime};height:5px;line-height:5px;font-size:0;">&nbsp;</td></tr>
 <tr><td style="padding:28px 32px 16px;">${inner}</td></tr>
 <tr><td bgcolor="${C.bg}" style="background:${C.bg};padding:18px 32px;font-size:12px;line-height:1.6;color:#5A4F6E;">
-Studia, wydarzenia i ogłoszenia aerial w Polsce · <a href="${SITE}" style="color:${C.green};">aerial.cyrkarium.com</a><br>
-Prowadzi Fundacja Cyrkarium</td></tr>
+${cyrk ? `Fundacja Cyrkarium · <a href="https://cyrkarium.com" style="color:${C.green};">cyrkarium.com</a> · <a href="mailto:office@cyrkarium.com" style="color:${C.green};">office@cyrkarium.com</a><br>` : `Studia, wydarzenia i ogłoszenia aerial w Polsce · <a href="${SITE}" style="color:${C.green};">aerial.cyrkarium.com</a><br>`}
+${cyrk ? "Dziękujemy, że wspierasz aerial w Polsce!" : "Prowadzi Fundacja Cyrkarium"}</td></tr>
 </table></td></tr></table></body></html>`;
 }
 
@@ -355,11 +358,73 @@ export function claimDecisionMail(c: Row, s: Row | null, to: string): Mail {
   };
 }
 
+// --- zamówienie skarpetek (cyrkarium.com) ------------------------------
+const ACCOUNT = "PL17 1600 1462 1773 8630 2000 0001";
+const SOCKS: [string, string, string][] = [["qty_classic", "Cyrkariowy Klasyk (białe, 36–39)", "Cyrkariowy Klasyk (white, 36–39)"], ["qty_odlot", "Cyrkariowy Odlot (zielono-fioletowe, 36–40)", "Cyrkariowy Odlot (green-purple, 36–40)"]];
+const DELIVERY: Record<string, [string, string]> = {
+  workshop: ["Odbiór na warsztatach Cyrkarium", "Pick-up at a Cyrkarium workshop"],
+  label: ["Wysyłka, kod nadania wygeneruje kupujący", "Shipping, you generate the shipping code"],
+  other: ["Wysyłka, do ustalenia", "Shipping, to be agreed"],
+};
+export const orderCode = (o: Row) => String(o.id).slice(0, 6).toUpperCase();
+export function sockOrderMails(o: Row, admins: string[]): Mail[] {
+  const code = orderCode(o), price = Number(o.price_pln) || 30;
+  const pairs = SOCKS.filter(([k]) => Number(o[k]) > 0);
+  const total = pairs.reduce((n, [k]) => n + Number(o[k]), 0) * price;
+  const title = `Skarpetki ${code}`;
+  const pl = !o.lang || o.lang === "pl";
+  const list = (en: boolean) => pairs.map(([k, a, b]) => `${o[k]} × ${en ? b : a}`).join("\n");
+  const dl = DELIVERY[o.delivery] ?? [o.delivery, o.delivery];
+  const pay = (en: boolean) => `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 18px;"><tr>
+<td bgcolor="${C.lime}" style="background:${C.lime};border-radius:10px;padding:14px 16px;font-size:15px;line-height:1.7;color:${C.ink};">
+<strong>${en ? "Transfer" : "Przelew"}: ${total} zł</strong><br>
+${en ? "Recipient" : "Odbiorca"}: Fundacja Cyrkarium<br>
+${en ? "Account (IBAN)" : "Konto"}: <strong>${ACCOUNT}</strong>${en ? "<br>BIC/SWIFT: PPABPLPK" : ""}<br>
+${en ? "Reference" : "Tytuł"}: <strong>${esc(title)}</strong></td></tr></table>`;
+
+  const admin: Mail = {
+    from: FROM_CYRK,
+    to: admins,
+    reply_to: o.email,
+    subject: `Zamówienie skarpetek ${code}: ${o.name} (${total} zł)`,
+    html: layout(p(`<strong>${esc(o.name)}</strong> zamawia skarpetki na <strong>cyrkarium.com</strong>.`) +
+      details([["Numer", esc(code)], ["Zamówienie", esc(list(false)).replace(/\n/g, "<br>")], ["Do zapłaty", `${total} zł (tytuł: ${esc(title)})`],
+        ["Odbiór", esc(dl[0])], ["Szczegóły", esc(o.delivery_details ?? "")], ["E-mail", esc(o.email)], ["Język", esc(o.lang ?? "")]]) +
+      (o.note ? quote(o.note) : "") +
+      p(`Kupujący dostał potwierdzenie z numerem konta. Odpowiedz na tego maila, a trafi prosto do: ${esc(o.email)}.`, 13, C.muted) +
+      p("Status (opłacone, wysłane) zmienisz w Supabase: Table Editor → sock_orders.", 13, C.muted), true),
+    text: `Zamówienie skarpetek ${code}\n${o.name} <${o.email}>\n${list(false)}\nDo zapłaty: ${total} zł, tytuł: ${title}\nOdbiór: ${dl[0]}${o.delivery_details ? "\n" + o.delivery_details : ""}${o.note ? "\nUwagi: " + o.note : ""}`,
+  };
+  const first = esc(String(o.name).trim().split(/\s+/)[0]);
+  const buyer: Mail = pl ? {
+    from: FROM_CYRK,
+    to: [o.email],
+    reply_to: "office@cyrkarium.com",
+    subject: `Twoje zamówienie skarpetek ${code}`,
+    html: layout(p(`Cześć ${first}!`, 16) + p("Dziękujemy za zamówienie Cyrkariowych skarpetek. Każda para wspiera działania fundacji. ✨") +
+      details([["Numer", esc(code)], ["Zamówienie", esc(list(false)).replace(/\n/g, "<br>")], ["Odbiór", esc(dl[0])], ["Szczegóły", esc(o.delivery_details ?? "")]]) +
+      pay(false) +
+      p("Po zaksięgowaniu przelewu przygotujemy skarpetki. Jeśli coś się zmieni albo masz pytanie, po prostu odpowiedz na tego maila.") , true),
+    text: `Cześć ${o.name}!\nDziękujemy za zamówienie Cyrkariowych skarpetek (${code}).\n${list(false)}\nOdbiór: ${dl[0]}\n\nPrzelew: ${total} zł\nOdbiorca: Fundacja Cyrkarium\nKonto: ${ACCOUNT}\nTytuł: ${title}\n\nPytania: odpowiedz na tego maila.`,
+  } : {
+    from: FROM_CYRK,
+    to: [o.email],
+    reply_to: "office@cyrkarium.com",
+    subject: `Your Cyrkarium socks order ${code}`,
+    html: layout(p(`Hi ${first}!`, 16) + p("Thank you for ordering Cyrkarium socks. Every pair supports the foundation. ✨") +
+      details([["Order", esc(code)], ["Items", esc(list(true)).replace(/\n/g, "<br>")], ["Delivery", esc(dl[1])], ["Details", esc(o.delivery_details ?? "")]]) +
+      pay(true) +
+      p("We will get your socks ready once the transfer arrives. Questions or changes? Just reply to this email."), true),
+    text: `Hi ${o.name}!\nThank you for ordering Cyrkarium socks (${code}).\n${list(true)}\nDelivery: ${dl[1]}\n\nTransfer: ${total} PLN\nRecipient: Fundacja Cyrkarium\nIBAN: ${ACCOUNT}\nBIC: PPABPLPK\nReference: ${title}\n\nQuestions: reply to this email.`,
+  };
+  return [admin, buyer];
+}
+
 // --- kto dostaje maila (czysta funkcja) ---------------------------------
 export type Kind = "message" | "admin_listing_new" | "admin_listing_edited" | "author_listing"
   | "admin_studio_new" | "admin_studio_edited" | "owner_studio" | "admin_claim"
   | "admin_maker_new" | "admin_maker_edited" | "owner_maker" | "admin_report" | "admin_memory"
-  | "admin_claim_request" | "claim_decision";
+  | "admin_claim_request" | "claim_decision" | "sock_order";
 export function decide(pl: Payload): Kind | null {
   if (pl.schema !== "public" || !pl.record) return null;
   const r = pl.record, o = pl.old_record;
@@ -370,6 +435,7 @@ export function decide(pl: Payload): Kind | null {
     if (pl.type === "UPDATE" && o && !o.decided_at && r.decided_at && (r.decision === "approved" || r.decision === "rejected")) return "claim_decision";
     return null;
   }
+  if (pl.table === "sock_orders") return pl.type === "INSERT" && r.status === "new" ? "sock_order" : null;
   if (pl.table === "memories") return pl.type === "INSERT" && r.status === "pending" ? "admin_memory" : null;
   if (pl.table === "listings") {
     if (pl.type === "INSERT") return r.status === "pending" ? "admin_listing_new" : null;
@@ -464,13 +530,18 @@ Deno.serve(async (req) => {
   else if (kind === "admin_memory") {
     mail = adminMemoryMail(r, await admins(), Deno.env.get("SUPABASE_URL")!);
   }
-  if (!mail || !mail.to.length) return json({ skipped: "no recipients" });
+  let extra: Mail[] = [];
+  if (kind === "sock_order") [mail, ...extra] = sockOrderMails(r, await admins());
+  const all = [mail, ...extra].filter((m): m is Mail => !!m && m.to.length > 0);
+  if (!all.length) return json({ skipped: "no recipients" });
 
-  const res = await fetch("https://api.resend.com/emails", {
-    method: "POST",
-    headers: { Authorization: `Bearer ${Deno.env.get("RESEND_API_KEY")}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ from: FROM, to: mail.to, reply_to: mail.reply_to, subject: mail.subject, html: mail.html, text: mail.text }),
-  });
-  if (!res.ok) { console.error("resend", kind, res.status, await res.text()); return json({ error: "send failed" }, 502); }
-  return json({ sent: kind, recipients: mail.to.length });
+  for (const m of all) {
+    const res = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${Deno.env.get("RESEND_API_KEY")}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ from: m.from ?? FROM, to: m.to, reply_to: m.reply_to, subject: m.subject, html: m.html, text: m.text }),
+    });
+    if (!res.ok) { console.error("resend", kind, res.status, await res.text()); return json({ error: "send failed" }, 502); }
+  }
+  return json({ sent: kind, mails: all.length });
 });
