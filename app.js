@@ -804,8 +804,8 @@
     renderVisits();
   }
 
-  // Licznik odwiedzin z GoatCountera (publiczny licznik serwisu aerial-cyrkarium, bez danych o osobach).
-  // Gdy GoatCounter nie odpowie, linijka po prostu się nie pokazuje.
+  // Licznik odwiedzin z GoatCountera. Liczbę co 6 godzin zapisuje tools/visits.py w /p/stats/visits.json
+  // (adblocki blokują goatcounter.com, nasz plik – nie); gdy pliku brak, pytamy GoatCountera wprost.
   let visits = null;
   function renderVisits() {
     const box = $("home-visits");
@@ -815,9 +815,10 @@
     box.textContent = form.replace("{n}", visits.toLocaleString(t().locale));
     box.hidden = false;
   }
-  fetch("https://aerial-cyrkarium.goatcounter.com/counter/TOTAL.json")
-    .then((r) => (r.ok ? r.json() : null))
-    .then((d) => { const n = d && parseInt(String(d.count).replace(/\D/g, ""), 10); if (n > 0) { visits = n; renderVisits(); } })
+  const getJson = (url) => fetch(url).then((r) => (r.ok ? r.json() : Promise.reject(r.status)));
+  getJson("/p/stats/visits.json").then((d) => d.aerial)
+    .catch(() => getJson("https://aerial-cyrkarium.goatcounter.com/counter/TOTAL.json").then((d) => d.count))
+    .then((c) => { const n = parseInt(String(c).replace(/\D/g, ""), 10); if (n > 0) { visits = n; renderVisits(); } })
     .catch(() => {});
 
   // ---------------- 5b. Ogłoszenia ----------------

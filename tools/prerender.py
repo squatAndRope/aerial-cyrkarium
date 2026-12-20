@@ -409,7 +409,7 @@ changed += write(MANIFEST, (json.dumps(new_manifest, ensure_ascii=False, indent=
 # pliki po usuniętych albo przemianowanych wpisach
 removed = 0
 for f in OUT.rglob("*"):
-    if f.is_file() and f not in written and "ics" not in f.relative_to(OUT).parts[:1]:  # p/ics robi tools/ics.py
+    if f.is_file() and f not in written and f.relative_to(OUT).parts[0] not in ("ics", "stats"):  # p/ics: tools/ics.py, p/stats: tools/visits.py
         f.unlink()
         removed += 1
 print(f"strony profili: {len(studios)} studiów, {len(makers)} producentów, {len(events)} wydarzeń, {len(people)} prowadzących; zmienione pliki: {changed}, usunięte: {removed}")

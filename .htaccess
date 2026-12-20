@@ -48,5 +48,10 @@ RewriteRule ^calendar/feed/([a-z0-9-]+\.ics)$ /p/ics/$1 [L]
   <FilesMatch "\.ics$">
     Header set Cache-Control "public, max-age=3600"
   </FilesMatch>
+  # licznik odwiedzin (tools/visits.py) czyta też cyrkarium.com
+  <FilesMatch "^visits\.json$">
+    Header set Access-Control-Allow-Origin "*"
+    Header set Cache-Control "public, max-age=1800"
+  </FilesMatch>
 </IfModule>
 RewriteRule ^(studios|board|makers|account|admin)(/.*)?$ /index.html [L]

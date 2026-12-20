@@ -4,6 +4,7 @@
 #   tools/sitemap.py    → sitemap.xml
 #   tools/prerender.py  → p/studios/*.html, p/makers/*.html, p/og/**/*.jpg
 #   tools/ics.py        → p/ics/*.ics (kalendarz do subskrypcji) + p/ics/feeds.json
+#   tools/visits.py     → p/stats/visits.json (licznik odwiedzin z GoatCountera, bez blokowania przez adblocki)
 # Jeśli coś się zmieniło, robi commit na main; Hostinger wdraża go jak zwykle.
 # Commit zrobiony przez GitHub Actions nie uruchamia tego zadania ponownie (bez pętli).
 # Klucz Supabase jest publiczny i leży w config.js, więc żadne sekrety nie są potrzebne.
@@ -38,6 +39,7 @@ jobs:
       - run: python tools/sitemap.py
       - run: python tools/prerender.py
       - run: python tools/ics.py
+      - run: python tools/visits.py
       - name: Commit
         run: |
           git add -A p sitemap.xml
