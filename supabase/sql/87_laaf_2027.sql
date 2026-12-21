@@ -6,6 +6,15 @@
 -- YIAKI (8–9.02) z posta na Instagramie, na stronie organizatora skład jeszcze niepodany.
 -- Bez telefonów i maili. Uruchom raz w SQL Editorze; powtórka nic nie zdubluje.
 
+-- Współrzędne: dla Polski dalej ramka wokół Polski (chroni przed pomyłką wyszukiwarki),
+-- dla innych krajów tylko poprawne zakresy (cała Europa i świat).
+alter table public.events drop constraint if exists events_coords_ok;
+alter table public.events add constraint events_coords_ok check (
+  (lat is null and lng is null)
+  or (country = 'PL' and lat between 48.5 and 55.5 and lng between 13.5 and 24.5)
+  or (country <> 'PL' and lat between -90 and 90 and lng between -180 and 180)
+);
+
 insert into public.events (created_by, status, title, type, level, audience, disciplines, organizer,
   date_start, date_end, city, venue, lat, lng, studio_id, is_free, price_pln, currency, country,
   reg_deadline, reg_url, instructors, description)
