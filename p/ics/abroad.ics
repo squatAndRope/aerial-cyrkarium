@@ -54,6 +54,48 @@ LOCATION:Flying Fantastic Peckham\, 1 Bellenden Road\, Londyn\, GB
 GEO:51.4690011;-0.0728267
 END:VEVENT
 BEGIN:VEVENT
+UID:efb5b1b8-5687-448f-a55a-6ace9749130c@aerial.cyrkarium.com
+DTSTAMP:20261221T185254Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:Aerial Art Championship 2027 · Croatian Open
+DESCRIPTION:Organizator: Pole Dance Phoenix\n\nMiędzynarodowe zawody aeria
+ l art w Zagrzebiu: koło\, szarfy i hamak (osobno także pole dance). Kate
+ gorie wiekowe od dzieci (4–8 lat) po seniorów 40+\, duety\, podział na
+  amatorów i zawodowców\; układy 2–4 minuty. Wpisowe 50 € solo\, 80 
+ € duet. Zgłoszenia według organizatora do 24 grudnia 2026.\n\nZapisy: 
+ https://polefreakchampionship.com/aerial.html\n\nSzczegóły: https://aeri
+ al.cyrkarium.com/calendar/?e=aerial-art-championship-2027-croatian-open-ef
+ b5b1b8
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-art-championship-2027-c
+ roatian-open-efb5b1b8
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Cultural Center Travno\, Ul. Božidara Magovca 17\, Zagrzeb\, HR
+GEO:45.771171;15.9950899
+END:VEVENT
+BEGIN:VEVENT
+UID:cb283da8-5461-4b0a-9eac-236bfe4fcf0a@aerial.cyrkarium.com
+DTSTAMP:20261221T185254Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:Czech Aerial Art Championship 2027
+DESCRIPTION:Organizator: Czech Aerial Art Championship\n\nMistrzostwa Czech
+  w aerial art w Pradze: koło\, szarfy\, hamak i własne sprzęty powietrz
+ ne. Kategorie dla dzieci\, juniorów i dorosłych\, z podziałem na poziom
+ y\; przy dużej liczbie zgłoszeń półfinał na nagraniach. Wpisowe 500 
+ CZK przy zgłoszeniu\, opłata finałowa 1200–2000 CZK zależnie od kate
+ gorii (do 20 marca). Zgłoszenia do 15 lutego 2027.\n\nZapisy: http://aeri
+ alart.cz/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=czech-a
+ erial-art-championship-2027-cb283da8
+URL:https://aerial.cyrkarium.com/calendar/?e=czech-aerial-art-championship-
+ 2027-cb283da8
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Divadlo BRAVO!\, Branická 411/63\, Praga\, CZ
+GEO:50.0358368;14.413835
+END:VEVENT
+BEGIN:VEVENT
 UID:c140e761-46a3-42ba-9c29-72272ef661e3@aerial.cyrkarium.com
 DTSTAMP:20261221T080150Z
 DTSTART;VALUE=DATE:20270821
@@ -79,6 +121,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Oasi Sorgente\, Montecampano\, Amelia\, IT
 GEO:42.5138324;12.428818
+END:VEVENT
+BEGIN:VEVENT
+UID:5cd7a919-cb00-47db-a093-6aefc9a6d82c@aerial.cyrkarium.com
+DTSTAMP:20261221T185254Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270913
+SUMMARY:AERIS Aerial Championship 2027
+DESCRIPTION:Organizator: AERIS Championship\n\nZawody w Brukseli: koło\, s
+ zarfy i hamak (oraz pole sport). Cztery poziomy\, od początkujących po z
+ awodowców\; występy solo\, a w kole także duety. Organizator nie podał
+  jeszcze hali ani wpisowego\, szczegóły w regulaminie na stronie.\n\nZap
+ isy: https://aerischampionship.wixstudio.com/belgium\n\nSzczegóły: https
+ ://aerial.cyrkarium.com/calendar/?e=aeris-aerial-championship-2027-5cd7a91
+ 9
+URL:https://aerial.cyrkarium.com/calendar/?e=aeris-aerial-championship-2027
+ -5cd7a919
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Bruksela\, BE
+GEO:50.8467372;4.352493
 END:VEVENT
 BEGIN:VEVENT
 UID:1ed1dfc0-2eee-4d28-bc4c-ac2fe280799b@aerial.cyrkarium.com
