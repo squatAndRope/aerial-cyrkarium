@@ -11,7 +11,7 @@ select u.id, 'approved', 'Grand Fest Pole & Fly 2027 · Odessa', 'competition', 
   date '2027-01-09', date '2027-01-10', 'Odessa', 'ul. Grecka 48A', 46.4833386, 30.7336255,
   null, false, 2200, 'UAH', 'UA',
   date '2027-01-07', 'https://www.instagram.com/grand_fest_fly/', '{}'::text[],
-  'Festiwal-zawody w Odessie: szarfy, hamak i koło (art i sport), pokazy aerial, obok pole, akrobatyki i tańca. Kategorie od Debut i Beginners po Professional i Elite, do tego klasa hobby bez oceny; dzieci do 16 lat ze zgodą rodziców, wymagane ubezpieczenie sportowe. Ocena w systemie punktowym, więc miejsca na podium może zająć kilka osób. Wpisowe solo 2200 UAH do 26 grudnia, potem 2500 UAH; duety i grupy taniej od osoby. Zapisy do 7 stycznia 2027, regulamin i formularz w linku na profilu organizatora.'
+  'Festiwal-zawody w Odessie: szarfy, hamak i koło (art i sport), pokazy aerial, obok pole, akrobatyki i tańca. Kategorie od Debut i Beginners po Professional i Elite, do tego klasa hobby bez oceny; dzieci do 16 lat ze zgodą rodziców, wymagane ubezpieczenie sportowe. Ocena w systemie punktowym, więc miejsca na podium może zająć kilka osób. Wpisowe solo 2200 UAH do 26 grudnia, potem 2500 UAH; duety i grupy taniej od osoby. Zapisy do 7 stycznia 2027, regulamin i formularz w linku na profilu organizatora. Widzowie: bilet 300 UAH, bez numerowanych miejsc (strefy, kto pierwszy).'
 from auth.users u
 where u.email = 'admin.aerialevents@cyrkarium.com'
   and not exists (select 1 from public.events e
