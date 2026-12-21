@@ -83,4 +83,28 @@ STATUS:CONFIRMED
 LOCATION:Oasi Sorgente\, Montecampano\, Amelia\, IT
 GEO:42.5138324;12.428818
 END:VEVENT
+BEGIN:VEVENT
+UID:ba49f0c6-bc4b-48c5-8a59-b47bc99d2f3a@aerial.cyrkarium.com
+DTSTAMP:20261221T080249Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271025
+SUMMARY:Get Into The Flow · Silks & Rope Meeting we Włoszech
+DESCRIPTION:Prowadzi: Ninia Grisito\, Roque Bisciotti\n\nOrganizator: Oasi 
+ Sorgente\n\nCzterodniowy intensyw na szarfach i linie w Umbrii\, od czwart
+ ku po południu do niedzieli po obiedzie. Roque Bisciotti (lina\, m.in. Ci
+ rque du Soleil) prowadzi przygotowanie\, dynamiczne bujania i triki łącz
+ one w sekwencję\; Ninia Grisito pracuje nad przejściami i własnymi sekw
+ encjami. Ćwiczenia dynamiczne można robić na linie albo na szarfach. Tr
+ zeba umieć wejść i odwrócić się w powietrzu. Sam warsztat 350 €\, 
+ z trzema noclegami w pokoju wspólnym i wegetariańskim jedzeniem 600 €.
+ \n\nZapisy: https://www.oasisorgente.com/get-into-the-flow\n\nSzczegóły:
+  https://aerial.cyrkarium.com/calendar/?e=get-into-the-flow-silks-rope-mee
+ ting-we-wloszech-ba49f0c6
+URL:https://aerial.cyrkarium.com/calendar/?e=get-into-the-flow-silks-rope-m
+ eeting-we-wloszech-ba49f0c6
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Oasi Sorgente\, Montecampano\, Amelia\, IT
+GEO:42.5138324;12.428818
+END:VEVENT
 END:VCALENDAR
