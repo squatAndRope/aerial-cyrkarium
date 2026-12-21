@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:69f381f8-255b-4637-aa02-831facebf12b@aerial.cyrkarium.com
+DTSTAMP:20261221T075509Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270301
+SUMMARY:London Aerial Arts Festival 2027
+DESCRIPTION:Prowadzi: YIAKI\n\nOrganizator: Flying Fantastic\n\nMiesiąc wa
+ rsztatów aerialowych w Londynie. Zaczyna się tygodniem intensywów (koł
+ o albo szarfy i lina\, 1–5 lutego)\, potem trzy tygodnie warsztatów i m
+ asterclassów z 22 artystami z całego świata. Warsztat 2h45 kosztuje 60 
+ £\, masterclass 105 £\, tygodniowy intensyw 390 £. Organizator nie zwra
+ ca pieniędzy za zapisy. Pełny skład artystów organizator dopiero ogła
+ sza\; w programie jest m.in. YIAKI (lina i pasy\, 8–9 lutego).\n\nZapisy
+ : https://www.flyingfantastic.co.uk/workshops/laaf-2027-102/\n\nSzczegół
+ y: https://aerial.cyrkarium.com/calendar/?e=london-aerial-arts-festival-20
+ 27-69f381f8
+URL:https://aerial.cyrkarium.com/calendar/?e=london-aerial-arts-festival-20
+ 27-69f381f8
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Flying Fantastic Peckham\, 1 Bellenden Road\, Londyn\, GB
+GEO:51.4690011;-0.0728267
+END:VEVENT
+END:VCALENDAR

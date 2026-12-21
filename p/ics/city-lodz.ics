@@ -188,6 +188,30 @@ LOCATION:GoFly Studio\, ul. Starorudzka 10b\, Łódź
 GEO:51.7728245;19.478486
 END:VEVENT
 BEGIN:VEVENT
+UID:71ae7753-0a84-4dd2-a6e7-4bff0baa7ee0@aerial.cyrkarium.com
+DTSTAMP:20261221T072110Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:Szkolenie instruktorskie aerial hoop-poziom podstawowy
+DESCRIPTION:Prowadzi: Julia Lewandoska\n\nOrganizator: Lejdis Studio\n\nSzk
+ olenie instruktorskie Aerial Hoop – poziom podstawowy\n\nChcesz rozpocz
+ ąć swoją przygodę z nauczaniem Aerial Hoop? Szkolenie instruktorskie n
+ a poziomie podstawowym to kompleksowe przygotowanie do samodzielnego prowa
+ dzenia zajęć na kole cyrkowym dla osób początkujących.\nPodczas szkol
+ enia poznasz podstawowe figury\, techniki oraz przejścia na kole\, a tak
+ że nauczysz się\, jak prawidłowo planować treningi\, przekazywać wied
+ zę kursantom i dbać o ich bezpieczeństwo.\n\nZapisy: https://szkolenia.
+ lejdisstudio.com/oferta/szkolenie-instruktorskie-aerial-hoop-poziom-podsta
+ wowy-2027-01-16\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=s
+ zkolenie-instruktorskie-aerial-hoop-poziom-podsta-71ae7753
+URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
+ l-hoop-poziom-podsta-71ae7753
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Stefana Jaracza 40\, Łódź
+GEO:51.7687323;19.4569911
+END:VEVENT
+BEGIN:VEVENT
 UID:042f81e1-8331-4305-8bb2-0172508fc040@aerial.cyrkarium.com
 DTSTAMP:20261213T080705Z
 DTSTART;VALUE=DATE:20270118
