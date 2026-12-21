@@ -4,7 +4,7 @@
   "group": "all",
   "value": "",
   "label": "Wszystkie wydarzenia",
-  "count": 66,
+  "count": 64,
   "url": "https://aerial.cyrkarium.com/calendar/feed/all.ics"
  },
  {
@@ -20,7 +20,7 @@
   "group": "type",
   "value": "workshop",
   "label": "Warsztaty",
-  "count": 14,
+  "count": 13,
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-workshop.ics"
  },
  {
@@ -48,19 +48,11 @@
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-camp.ics"
  },
  {
-  "key": "type-photoshoot",
-  "group": "type",
-  "value": "photoshoot",
-  "label": "Sesje zdjęciowe",
-  "count": 1,
-  "url": "https://aerial.cyrkarium.com/calendar/feed/type-photoshoot.ics"
- },
- {
   "key": "disc-hoop",
   "group": "disc",
   "value": "hoop",
   "label": "Koło",
-  "count": 37,
+  "count": 36,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hoop.ics"
  },
  {
@@ -68,7 +60,7 @@
   "group": "disc",
   "value": "silks",
   "label": "Szarfy",
-  "count": 35,
+  "count": 34,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-silks.ics"
  },
  {
@@ -160,14 +152,6 @@
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-grudziadz.ics"
  },
  {
-  "key": "city-katowice",
-  "group": "city",
-  "value": "Katowice",
-  "label": "Katowice",
-  "count": 1,
-  "url": "https://aerial.cyrkarium.com/calendar/feed/city-katowice.ics"
- },
- {
   "key": "city-kielce",
   "group": "city",
   "value": "Kielce",
@@ -204,7 +188,7 @@
   "group": "city",
   "value": "Łódź",
   "label": "Łódź",
-  "count": 19,
+  "count": 18,
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-lodz.ics"
  },
  {
