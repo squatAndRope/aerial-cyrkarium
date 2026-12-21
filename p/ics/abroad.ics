@@ -31,4 +31,29 @@ STATUS:CONFIRMED
 LOCATION:Flying Fantastic Peckham\, 1 Bellenden Road\, Londyn\, GB
 GEO:51.4690011;-0.0728267
 END:VEVENT
+BEGIN:VEVENT
+UID:1ed1dfc0-2eee-4d28-bc4c-ac2fe280799b@aerial.cyrkarium.com
+DTSTAMP:20261221T075829Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270928
+SUMMARY:Aerial Azur's Umbrian Escape · obóz szarfowy we Włoszech
+DESCRIPTION:Prowadzi: Hanne Coeckelberghs\n\nOrganizator: Oasi Sorgente\n\n
+ Tydzień na wsi w Umbrii z ponad 20 godzinami zajęć na szarfach z Hanne 
+ Coeckelberghs. Na start rozgrzewka na pasach i podstawy dynamiki\, potem d
+ ynamika na szarfach (m.in. windmille\, hip rolle)\; można zgłosić włas
+ ne triki. Wymagany co najmniej rok doświadczenia\, wejścia i odwrócenia
+  bez problemu. W cenie: noclegi w pokojach wspólnych\, wyżywienie\, zaj
+ ęcia\, wycieczki (wodospady Marmore\, Carsulae\, kąpiel w Le Mole di Nar
+ ni) i dowóz ze stacji kolejowej. Na koniec jam z oświetleniem scenicznym
+  i sesja zdjęciowa. Płatność: 50% zaliczki\, możliwe raty.\n\nZapisy:
+  https://www.oasisorgente.com/aerial-azur-retreat\n\nSzczegóły: https://
+ aerial.cyrkarium.com/calendar/?e=aerial-azur-s-umbrian-escape-oboz-szarfow
+ y-we-wlos-1ed1dfc0
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-azur-s-umbrian-escape-o
+ boz-szarfowy-we-wlos-1ed1dfc0
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Oasi Sorgente\, Montecampano\, Amelia\, IT
+GEO:42.5138324;12.428818
+END:VEVENT
 END:VCALENDAR
