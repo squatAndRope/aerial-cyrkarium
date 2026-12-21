@@ -9,6 +9,28 @@ X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:f2bd57ec-e9e8-41b7-baea-c939d90f6538@aerial.cyrkarium.com
+DTSTAMP:20261221T120705Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:Aerial Straps Meet w Cork
+DESCRIPTION:Prowadzi: Aisling Ní Cheallaigh\, Amelia Thornton\n\nOrganizat
+ or: Circus Factory\n\nWeekend dla osób trenujących na pasach. W piątek 
+ wieczorem wspólny trening\, w sobotę i niedzielę warsztaty z Aisling N
+ í Cheallaigh i Amelią Thornton. Dla średniozaawansowanych na pasach alb
+ o zawodowców z innego sprzętu powietrznego: trzeba umieć odwrócić si
+ ę na dwóch rękach w obrocie i zrobić co najmniej jedno podciągnięcie
+ . Od 18 lat. Cały weekend 120 €\, możliwe raty.\n\nZapisy: https://cir
+ cusfactorycork.com/event/aerial-straps-workshop/\n\nSzczegóły: https://a
+ erial.cyrkarium.com/calendar/?e=aerial-straps-meet-w-cork-f2bd57ec
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-straps-meet-w-cork-f2bd
+ 57ec
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Circus Factory\, Centre Park Road\, Cork\, IE
+GEO:51.8973455;-8.4559213
+END:VEVENT
+BEGIN:VEVENT
 UID:69f381f8-255b-4637-aa02-831facebf12b@aerial.cyrkarium.com
 DTSTAMP:20261221T075509Z
 DTSTART;VALUE=DATE:20270201
