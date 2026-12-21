@@ -54,6 +54,28 @@ LOCATION:Flying Fantastic Peckham\, 1 Bellenden Road\, Londyn\, GB
 GEO:51.4690011;-0.0728267
 END:VEVENT
 BEGIN:VEVENT
+UID:27ad02a1-675d-41ff-898d-1cfa794bb4d0@aerial.cyrkarium.com
+DTSTAMP:20261221T185919Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:Championnat de France Pole & Aérien Sport 2027
+DESCRIPTION:Organizator: Championnat de France Pole Sport\n\nMistrzostwa Fr
+ ancji w pole sport i aerialu (koło\, hamak). Kategorie: Junior A i B\, Se
+ nior\, Master 40 i 50\, poziom amatorski i wyczynowy\, solo i duety. Wpiso
+ we 45 € solo\, 70 € duet\; wymagana licencja francuskiej federacji FFD
+ . Organizator podaje termin zgłoszeń z literówką (20/12/2027)\, więc 
+ prawdopodobnie zapisy już się zamknęły – warto sprawdzić na stronie
+ .\n\nZapisy: https://www.championnatdefrancepolesport.fr\n\nSzczegóły: h
+ ttps://aerial.cyrkarium.com/calendar/?e=championnat-de-france-pole-aerien-
+ sport-2027-27ad02a1
+URL:https://aerial.cyrkarium.com/calendar/?e=championnat-de-france-pole-aer
+ ien-sport-2027-27ad02a1
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Gymnase Marie Marvingt\, rue de Solvay\, Maxéville\, FR
+GEO:48.7119046;6.1641314
+END:VEVENT
+BEGIN:VEVENT
 UID:efb5b1b8-5687-448f-a55a-6ace9749130c@aerial.cyrkarium.com
 DTSTAMP:20261221T185254Z
 DTSTART;VALUE=DATE:20270313
@@ -75,6 +97,65 @@ LOCATION:Cultural Center Travno\, Ul. Božidara Magovca 17\, Zagrzeb\, HR
 GEO:45.771171;15.9950899
 END:VEVENT
 BEGIN:VEVENT
+UID:8d63c159-8643-4a1b-85a0-2f6368b1313f@aerial.cyrkarium.com
+DTSTAMP:20261221T185919Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:ButterflyEvolution Aerial Hoop & Silks 2027
+DESCRIPTION:Organizator: Pole Acrobatic Studio\n\nJednodniowe zawody na kol
+ e i szarfach w teatrze w Cesenie\, dla amatorów i zawodowców\, także z 
+ zagranicy. Udział wymaga członkostwa w stowarzyszeniu organizatora. Zgł
+ oszenia otwarte od 10 listopada\; wpisowego organizator nie podał.\n\nZap
+ isy: https://www.poleacrobaticstudio.net/butterfly-evolution\n\nSzczegół
+ y: https://aerial.cyrkarium.com/calendar/?e=butterflyevolution-aerial-hoop
+ -silks-2027-8d63c159
+URL:https://aerial.cyrkarium.com/calendar/?e=butterflyevolution-aerial-hoop
+ -silks-2027-8d63c159
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Teatro Bogart\, Cesena\, IT
+GEO:44.136352;12.2422442
+END:VEVENT
+BEGIN:VEVENT
+UID:81569b2a-837a-4307-9d1c-73e1ef711cc6@aerial.cyrkarium.com
+DTSTAMP:20261221T185919Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270405
+SUMMARY:Aerial Amity Art 2027
+DESCRIPTION:Organizator: Aerial Amity Art\n\nZawody pole i aerial pod Heide
+ lbergiem: koło solo i w duecie oraz otwarta kategoria aerial show (obok k
+ onkurencji pole). W piątek dzień dzieci (6–12 lat)\, w sobotę i niedz
+ ielę nastolatki i dorośli\, poziomy od amatorów po elitę i kategorie 3
+ 0+/40+. Uwaga: wszystkie miejsca dla startujących są już zajęte\, dost
+ ępne bilety dla widzów.\n\nZapisy: https://aerial-amity-art.de/veranstal
+ tung/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=aerial-amit
+ y-art-2027-81569b2a
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-amity-art-2027-81569b2a
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Rudolf-Wild-Halle\, Schulstraße 6\, Eppelheim\, DE
+GEO:49.4027998;8.6289073
+END:VEVENT
+BEGIN:VEVENT
+UID:39f21b11-9b33-4554-aae3-642f44b5366b@aerial.cyrkarium.com
+DTSTAMP:20261221T185919Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:Soul on Pole & Aerial 2027
+DESCRIPTION:Organizator: Be Art Studio\n\nTrzydniowe zawody artystyczne pod
+  Mediolanem\, w teatrze: pole i aerial (art i storytelling)\, z podziałem
+  na wiek i poziom. Zgłoszenie od 97 € (solo) do 630 € (grupa do 9 os
+ ób)\, limit 240 występów. Jakie sprzęty powietrzne – w regulaminie n
+ a stronie.\n\nZapisy: https://www.soulonpole.com/\n\nSzczegóły: https://
+ aerial.cyrkarium.com/calendar/?e=soul-on-pole-aerial-2027-39f21b11
+URL:https://aerial.cyrkarium.com/calendar/?e=soul-on-pole-aerial-2027-39f21
+ b11
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Teatro Giuditta Pasta\, Via 1° Maggio\, Saronno\, IT
+GEO:45.6255875;9.0274276
+END:VEVENT
+BEGIN:VEVENT
 UID:cb283da8-5461-4b0a-9eac-236bfe4fcf0a@aerial.cyrkarium.com
 DTSTAMP:20261221T185254Z
 DTSTART;VALUE=DATE:20270423
@@ -94,6 +175,89 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Divadlo BRAVO!\, Branická 411/63\, Praga\, CZ
 GEO:50.0358368;14.413835
+END:VEVENT
+BEGIN:VEVENT
+UID:a1d92e63-dac5-4d1e-95f7-b3cfd0c2490c@aerial.cyrkarium.com
+DTSTAMP:20261221T185919Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270509
+SUMMARY:Swiss Pole & Aerial Championships 2027
+DESCRIPTION:Organizator: Swiss Pole Sports Federation\n\nMistrzostwa Szwajc
+ arii: obok konkurencji pole także aerial hoop sport\, artistic aerial hoo
+ p i artistic aerial silks. Zapisy przez platformę Aeriall\; dla zawodnik
+ ów spoza Szwajcarii od 15 stycznia 2027. Według Aeriall lista jest już 
+ pełna i działa lista rezerwowa. Organizator podaje koniec zapisów 28 lu
+ tego albo 1 marca 2027.\n\nZapisy: https://www.swisspolesportsfederation.c
+ om/spac/?lang=en\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=
+ swiss-pole-aerial-championships-2027-a1d92e63
+URL:https://aerial.cyrkarium.com/calendar/?e=swiss-pole-aerial-championship
+ s-2027-a1d92e63
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Centre sportif de Lancy\, 7 Av. Louis-Bertrand\, Genewa\, CH
+GEO:46.1901137;6.1168456
+END:VEVENT
+BEGIN:VEVENT
+UID:e185d78e-16d3-428e-aca8-b7fec82668bb@aerial.cyrkarium.com
+DTSTAMP:20261221T185919Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270510
+SUMMARY:Deutsche Pole & Aerial Meisterschaft 2027
+DESCRIPTION:Organizator: ODPS\n\nMistrzostwa Niemiec: obok pole także aeri
+ al hoop (sport i artistic\, od amatorów po elitę) i artistic aerial silk
+ s (tylko zawodowcy). Zawodnicy spoza Niemiec startują jako open athletes 
+ w najwyższych dywizjach. Zapisy online w styczniu 2027\, tylko indywidual
+ nie.\n\nZapisy: https://odps.de/meisterschaft/\n\nSzczegóły: https://aer
+ ial.cyrkarium.com/calendar/?e=deutsche-pole-aerial-meisterschaft-2027-e185
+ d78e
+URL:https://aerial.cyrkarium.com/calendar/?e=deutsche-pole-aerial-meistersc
+ haft-2027-e185d78e
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Sportzentrum Helfe\, Am Bügel 20\, Hagen\, DE
+GEO:51.3978261;7.4781857
+END:VEVENT
+BEGIN:VEVENT
+UID:2dbff73e-a478-40cf-b848-ee54dd9ba6f7@aerial.cyrkarium.com
+DTSTAMP:20261221T185919Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270531
+SUMMARY:London Aerial Championships 2027
+DESCRIPTION:Organizator: London Aerial Championships\n\nZawody aerial w Lon
+ dynie: koło\, szarfy i otwarta kategoria sprzętów (m.in. pasy\, sling\,
+  web\, flying pole). 29 maja finały dzieci (6–9)\, juniorów (10–13) 
+ i grup\, 30 maja nastolatków (14–17) i dorosłych\, od początkujących
+  po zawodowców\; także duety i grupy. Eliminacje na nagraniach: 4–31 s
+ tycznia 2027.\n\nZapisy: https://www.londonaerialchampionships.co.uk/compe
+ tition\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=london-aer
+ ial-championships-2027-2dbff73e
+URL:https://aerial.cyrkarium.com/calendar/?e=london-aerial-championships-20
+ 27-2dbff73e
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Jacksons Lane\, 269A Archway Rd\, Londyn\, GB
+GEO:51.5765908;-0.1453704
+END:VEVENT
+BEGIN:VEVENT
+UID:3e17b964-f1ef-48e4-97ff-81dc6ac07963@aerial.cyrkarium.com
+DTSTAMP:20261221T185919Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270621
+SUMMARY:Kalamata Aerial Dance Cup 2027
+DESCRIPTION:Organizator: Kalamata Dance Cup\n\nÓsma edycja zawodów aerial
+  w Kalamacie nad morzem: szarfy\, sling\, koło\, trapez\, lina i pasy\; s
+ olo\, duety i grupy\, dzieci\, amatorzy i zawodowcy. Wpisowe 40 € za pie
+ rwszą kategorię solo (dzieci 30 €\, early bird 35 € do 19 kwietnia)\
+ , duety i grupy 25 € od osoby. Zapisy od 1 marca do 25 maja 2027.\n\nZap
+ isy: https://www.kalamatadancecup.com/index.php/en/kalamata-dance-challeng
+ e/aerialarts-edition\n\nSzczegóły: https://aerial.cyrkarium.com/calendar
+ /?e=kalamata-aerial-dance-cup-2027-3e17b964
+URL:https://aerial.cyrkarium.com/calendar/?e=kalamata-aerial-dance-cup-2027
+ -3e17b964
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Kalamata Seaside Indoor Stadium\, Kalamata\, GR
+GEO:37.0372714;22.110707
 END:VEVENT
 BEGIN:VEVENT
 UID:c140e761-46a3-42ba-9c29-72272ef661e3@aerial.cyrkarium.com
