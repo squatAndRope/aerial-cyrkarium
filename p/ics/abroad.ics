@@ -32,6 +32,33 @@ LOCATION:Flying Fantastic Peckham\, 1 Bellenden Road\, Londyn\, GB
 GEO:51.4690011;-0.0728267
 END:VEVENT
 BEGIN:VEVENT
+UID:c140e761-46a3-42ba-9c29-72272ef661e3@aerial.cyrkarium.com
+DTSTAMP:20261221T080150Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270829
+SUMMARY:From Fundamentals to the Infinite · obóz szarfowy z Ninią Grisit
+ o we Włoszech
+DESCRIPTION:Prowadzi: Ninia Grisito\, Jorge Albuerne\n\nOrganizator: Oasi S
+ orgente\n\nTydzień na wsi w Umbrii: 27\,5 godziny zajęć na szarfach w s
+ ześciu blokach (przejścia z hip key i french key\, obroty\, pętle\, wsp
+ inanie na podkolanach\, sekwencje i wspólne poszukiwania ruchu). Prowadzi
+  Ninia Grisito (Grisel Salgado)\, gościnnie Jorge Albuerne (ShortMaltes)\
+ , który wnosi obecność sceniczną i twórcze ryzyko. Trzeba umieć wej
+ ść i odwrócić się w powietrzu. Sam warsztat 550 €\, z noclegiem w p
+ okoju wspólnym\, wegetariańskim wyżywieniem\, wycieczką i dowozem ze s
+ tacji 1220 €. Uwaga: lista retreatów na stronie organizatora podaje 22
+ –29 sierpnia\, strona wydarzenia i plakat 21–28 sierpnia.\n\nZapisy: h
+ ttps://www.oasisorgente.com/ninia-grisito-retreat\n\nSzczegóły: https://
+ aerial.cyrkarium.com/calendar/?e=from-fundamentals-to-the-infinite-oboz-sz
+ arfowy-z-c140e761
+URL:https://aerial.cyrkarium.com/calendar/?e=from-fundamentals-to-the-infin
+ ite-oboz-szarfowy-z-c140e761
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Oasi Sorgente\, Montecampano\, Amelia\, IT
+GEO:42.5138324;12.428818
+END:VEVENT
+BEGIN:VEVENT
 UID:1ed1dfc0-2eee-4d28-bc4c-ac2fe280799b@aerial.cyrkarium.com
 DTSTAMP:20261221T075829Z
 DTSTART;VALUE=DATE:20270920
