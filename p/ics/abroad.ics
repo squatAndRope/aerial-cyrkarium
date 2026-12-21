@@ -31,6 +31,29 @@ LOCATION:Circus Factory\, Centre Park Road\, Cork\, IE
 GEO:51.8973455;-8.4559213
 END:VEVENT
 BEGIN:VEVENT
+UID:76e1360a-67f5-4136-9f6c-723af33b9ac2@aerial.cyrkarium.com
+DTSTAMP:20261221T192418Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+SUMMARY:Grand Fest Pole & Fly 2027 · Odessa
+DESCRIPTION:Organizator: Grand Fest\n\nFestiwal-zawody w Odessie: szarfy\, 
+ hamak i koło (art i sport)\, pokazy aerial\, obok pole\, akrobatyki i ta
+ ńca. Kategorie od Debut i Beginners po Professional i Elite\, do tego kla
+ sa hobby bez oceny\; dzieci do 16 lat ze zgodą rodziców\, wymagane ubezp
+ ieczenie sportowe. Ocena w systemie punktowym\, więc miejsca na podium mo
+ że zająć kilka osób. Wpisowe solo 2200 UAH do 26 grudnia\, potem 2500 
+ UAH\; duety i grupy taniej od osoby. Zapisy do 7 stycznia 2027\, regulamin
+  i formularz w linku na profilu organizatora.\n\nZapisy: https://www.insta
+ gram.com/grand_fest_fly/\n\nSzczegóły: https://aerial.cyrkarium.com/cale
+ ndar/?e=grand-fest-pole-fly-2027-odessa-76e1360a
+URL:https://aerial.cyrkarium.com/calendar/?e=grand-fest-pole-fly-2027-odess
+ a-76e1360a
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:ul. Grecka 48A\, Odessa\, UA
+GEO:46.4833386;30.7336255
+END:VEVENT
+BEGIN:VEVENT
 UID:69f381f8-255b-4637-aa02-831facebf12b@aerial.cyrkarium.com
 DTSTAMP:20261221T075509Z
 DTSTART;VALUE=DATE:20270201
