@@ -1894,24 +1894,6 @@ LOCATION:Strzelce Krajeńskie
 GEO:52.8785785;15.5326861
 END:VEVENT
 BEGIN:VEVENT
-UID:724ed7f9-3479-4256-9bec-cce1e9a7901c@aerial.cyrkarium.com
-DTSTAMP:20261123T203438Z
-DTSTART;VALUE=DATE:20270320
-DTEND;VALUE=DATE:20270322
-SUMMARY:AERIALHOLIC Rokietnica 2027
-DESCRIPTION:Organizator: Poledanceholic Rokietnica\n\nOgólnopolskie zawody
-  aerial w Rokietnicy pod Poznaniem\, od organizatorów Poledanceholic. Dwa
-  dni zawodów. Kategorie i zapisy w wydarzeniu na Facebooku.\n\nZapisy: ht
- tps://www.facebook.com/events/1125356149836237/\n\nSzczegóły: https://ae
- rial.cyrkarium.com/calendar/?e=aerialholic-rokietnica-2027-724ed7f9
-URL:https://aerial.cyrkarium.com/calendar/?e=aerialholic-rokietnica-2027-72
- 4ed7f9
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Rokietnicki Ośrodek Sportu\, ul. Szamotulska 29\, Rokietnica
-GEO:52.5129953;16.7412196
-END:VEVENT
-BEGIN:VEVENT
 UID:2599c3dc-8a03-410c-8637-f5af91359b1c@aerial.cyrkarium.com
 DTSTAMP:20261205T075916Z
 DTSTART;VALUE=DATE:20270320
@@ -1961,6 +1943,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:GoFly Studio\, ul. Starorudzka 10b\, Łódź
 GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:724ed7f9-3479-4256-9bec-cce1e9a7901c@aerial.cyrkarium.com
+DTSTAMP:20261221T190320Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:AERIALHOLIC Rokietnica 2027
+DESCRIPTION:Organizator: Poledanceholic Rokietnica\n\nOgólnopolskie zawody
+  aerial w Rokietnicy pod Poznaniem\, od organizatorów Poledanceholic. Dwa
+  dni zawodów. Kategorie i zapisy w wydarzeniu na Facebooku.\n\nZapisy: ht
+ tps://www.facebook.com/events/1125356149836237/\n\nSzczegóły: https://ae
+ rial.cyrkarium.com/calendar/?e=aerialholic-rokietnica-2027-724ed7f9
+URL:https://aerial.cyrkarium.com/calendar/?e=aerialholic-rokietnica-2027-72
+ 4ed7f9
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Rokietnicki Ośrodek Sportu\, ul. Szamotulska 29\, Rokietnica
+GEO:52.5129953;16.7412196
 END:VEVENT
 BEGIN:VEVENT
 UID:19470126-8397-4302-a943-00a862cb36d2@aerial.cyrkarium.com
