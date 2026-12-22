@@ -4,7 +4,7 @@
   "group": "all",
   "value": "",
   "label": "Wszystkie wydarzenia",
-  "count": 65,
+  "count": 66,
   "url": "https://aerial.cyrkarium.com/calendar/feed/all.ics"
  },
  {
@@ -36,7 +36,7 @@
   "group": "type",
   "value": "course",
   "label": "Kursy i szkolenia",
-  "count": 21,
+  "count": 22,
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-course.ics"
  },
  {
@@ -60,7 +60,7 @@
   "group": "disc",
   "value": "hoop",
   "label": "Koło",
-  "count": 37,
+  "count": 38,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hoop.ics"
  },
  {
@@ -308,7 +308,7 @@
   "group": "city",
   "value": "Wrocław",
   "label": "Wrocław",
-  "count": 5,
+  "count": 6,
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-wroclaw.ics"
  },
  {

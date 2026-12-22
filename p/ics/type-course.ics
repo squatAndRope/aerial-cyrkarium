@@ -481,6 +481,27 @@ LOCATION:Fitology\, ul. C.K. Norwida 1\, Warszawa
 GEO:52.2333742;21.0711489
 END:VEVENT
 BEGIN:VEVENT
+UID:44b14670-64db-4634-b6a5-3881b62d31f0@aerial.cyrkarium.com
+DTSTAMP:20261222T111303Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270419
+SUMMARY:Szkolenie instruktorskie - AERIAL HOOP (advanced)
+DESCRIPTION:Prowadzi: Jakub Miłosek\n\nOrganizator: Point Place Wrocław\n
+ \nDrugi poziom szkolenia instruktorskiego Aerial Hoop w Point Place. W pro
+ gramie m.in. zaawansowana biomechanika\, przygotowanie motoryczne i testy 
+ sprawnościowe\, beaty\, swingi i flare\, front lever\, back lever\, planc
+ he i meathook oraz elbow rolls i lion rolls. Cena i zapisy na profilu orga
+ nizatora.\n\nZapisy: https://www.instagram.com/pointplace.wroclaw/\n\nSzcz
+ egóły: https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie
+ -aerial-hoop-advanced-44b14670
+URL:https://aerial.cyrkarium.com/calendar/?e=szkolenie-instruktorskie-aeria
+ l-hoop-advanced-44b14670
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Point Place Studio\, ul. Tęczowa 57/D126\, Wrocław
+GEO:51.1089776;17.0326689
+END:VEVENT
+BEGIN:VEVENT
 UID:bd1b98f0-d871-407f-b635-1822ef0191d3@aerial.cyrkarium.com
 DTSTAMP:20261114T193521Z
 DTSTART;VALUE=DATE:20270424
