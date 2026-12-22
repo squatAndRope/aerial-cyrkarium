@@ -728,30 +728,6 @@ LOCATION:Hala Sportowa\, Wiśniowa 701\, Wiśniowa
 GEO:49.7874867;20.1213473
 END:VEVENT
 BEGIN:VEVENT
-UID:85401ddb-b9e2-4785-8d1a-9a0b7e89971a@aerial.cyrkarium.com
-DTSTAMP:20261201T171434Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:Aerial Hoop Intensive · warsztaty z Anną Fysz
-DESCRIPTION:Prowadzi: Anna Fysz\n\nOrganizator: Pole & Physio Szkolenia\n\n
- Jednodniowe warsztaty na kole dla kursantów i instruktorów szukających 
- inspiracji\, niedziela 10:00–18:00:\n• tricki i kombinacje: dropy\, ro
- lki\, połączenia\,\n• shapes\, czyli piękne pozycje i ciekawe figury\
- ,\n• szpagaty i gięcia\,\n• zabawy w pasie\,\n• low hoop choreo.\n\
- nWymagane m.in. wejście na górną obręcz\, star on the bar\, open V i w
- ymyk. Pełna lista na stronie zapisów. Cena 800 zł\, przy zapisie zadate
- k 300 zł.\n\nZapisy: https://www.polephysioszkolenia.pl/pl/p/Aerial-hoop-
- intensive-warsztaty-800-zl-10.01.-Szczecin-/93\n\nSzczegóły: https://aer
- ial.cyrkarium.com/calendar/?e=aerial-hoop-intensive-warsztaty-z-anna-fysz-
- 85401ddb
-URL:https://aerial.cyrkarium.com/calendar/?e=aerial-hoop-intensive-warsztat
- y-z-anna-fysz-85401ddb
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Euforia Pole Dance\, ul. Grodzka 7\, Szczecin
-GEO:53.4285;14.5528
-END:VEVENT
-BEGIN:VEVENT
 UID:435c6068-9c90-4f5e-a70a-1596d6bdc0d2@aerial.cyrkarium.com
 DTSTAMP:20261220T102228Z
 DTSTART;VALUE=DATE:20270110

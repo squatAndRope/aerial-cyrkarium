@@ -4,7 +4,7 @@
   "group": "all",
   "value": "",
   "label": "Wszystkie wydarzenia",
-  "count": 69,
+  "count": 68,
   "url": "https://aerial.cyrkarium.com/calendar/feed/all.ics"
  },
  {
@@ -28,7 +28,7 @@
   "group": "type",
   "value": "workshop",
   "label": "Warsztaty",
-  "count": 13,
+  "count": 12,
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-workshop.ics"
  },
  {
@@ -60,7 +60,7 @@
   "group": "disc",
   "value": "hoop",
   "label": "Koło",
-  "count": 41,
+  "count": 40,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hoop.ics"
  },
  {
@@ -292,7 +292,7 @@
   "group": "city",
   "value": "Szczecin",
   "label": "Szczecin",
-  "count": 6,
+  "count": 5,
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-szczecin.ics"
  },
  {
