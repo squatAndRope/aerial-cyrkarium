@@ -126,6 +126,25 @@ LOCATION:Hala Sportowa w Starachowicach\, Starachowice
 GEO:51.0384569;21.0820842
 END:VEVENT
 BEGIN:VEVENT
+UID:305f2085-0645-4ea4-837b-48becbe2be74@aerial.cyrkarium.com
+DTSTAMP:20261222T204846Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+SUMMARY:Golden Cup Poland 2027
+DESCRIPTION:Organizator: KS Lady Fitness Myślenice i PZAF\n\nZawody w Wiś
+ niowej koło Myślenic: koło\, szarfa i hamak. To też kwalifikacje do Mi
+ strzostw Europy IBFF Fit Kids. Zapisy zawodników zamknięto 1 grudnia 202
+ 6.\n\nZapisy: https://zapisy.pzaf.pl/zawody/6cbe06f3-e7bf-4d54-a470-f1450c
+ f023dd\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=golden-cup
+ -poland-2027-305f2085
+URL:https://aerial.cyrkarium.com/calendar/?e=golden-cup-poland-2027-305f208
+ 5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hala Sportowa\, Wiśniowa 701\, Wiśniowa
+GEO:49.7874867;20.1213473
+END:VEVENT
+BEGIN:VEVENT
 UID:154469fc-46f3-44b5-b5c1-3b9fa71dab50@aerial.cyrkarium.com
 DTSTAMP:20261019T125900Z
 DTSTART;VALUE=DATE:20270115
@@ -170,6 +189,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Hala sportowa w Łapczycy\, Łapczyca
 GEO:49.960957;20.3781439
+END:VEVENT
+BEGIN:VEVENT
+UID:3ea6e516-929c-4410-9e00-5c1ad08c4164@aerial.cyrkarium.com
+DTSTAMP:20261222T204846Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Crazy Hoop po polsku · II edycja
+DESCRIPTION:Organizator: Crazy Hoop and more\n\nZawody aerial hoop dla dzie
+ ci\, juniorów i dorosłych\, solo i w duetach. Są też kategorie dla pro
+ fesjonalistów na szarfie\, trapezie i pasach. Bilety dla widzów na miejs
+ cu: 100 zł\, ulgowy 50 zł. Zapisy zawodników zamknięto 30 listopada 20
+ 26. Adres hali poda organizator.\n\nZapisy: https://www.facebook.com/event
+ s/929838293509333\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e
+ =crazy-hoop-po-polsku-ii-edycja-3ea6e516
+URL:https://aerial.cyrkarium.com/calendar/?e=crazy-hoop-po-polsku-ii-edycja
+ -3ea6e516
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Opole
+GEO:50.6667;17.9236
 END:VEVENT
 BEGIN:VEVENT
 UID:9fc93a40-fd24-4336-ae65-8b9716314cc5@aerial.cyrkarium.com

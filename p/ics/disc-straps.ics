@@ -145,6 +145,26 @@ LOCATION:Hala Widowiskowo-Sportowa w Kleczewie  ul. Białobrodzka 33 (62-54
 GEO:52.3707265;18.1779886
 END:VEVENT
 BEGIN:VEVENT
+UID:3ea6e516-929c-4410-9e00-5c1ad08c4164@aerial.cyrkarium.com
+DTSTAMP:20261222T204846Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Crazy Hoop po polsku · II edycja
+DESCRIPTION:Organizator: Crazy Hoop and more\n\nZawody aerial hoop dla dzie
+ ci\, juniorów i dorosłych\, solo i w duetach. Są też kategorie dla pro
+ fesjonalistów na szarfie\, trapezie i pasach. Bilety dla widzów na miejs
+ cu: 100 zł\, ulgowy 50 zł. Zapisy zawodników zamknięto 30 listopada 20
+ 26. Adres hali poda organizator.\n\nZapisy: https://www.facebook.com/event
+ s/929838293509333\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e
+ =crazy-hoop-po-polsku-ii-edycja-3ea6e516
+URL:https://aerial.cyrkarium.com/calendar/?e=crazy-hoop-po-polsku-ii-edycja
+ -3ea6e516
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Opole
+GEO:50.6667;17.9236
+END:VEVENT
+BEGIN:VEVENT
 UID:48232c83-3e4c-4151-a625-55f898246ddf@aerial.cyrkarium.com
 DTSTAMP:20261119T101227Z
 DTSTART;VALUE=DATE:20270227

@@ -4,7 +4,7 @@
   "group": "all",
   "value": "",
   "label": "Wszystkie wydarzenia",
-  "count": 67,
+  "count": 69,
   "url": "https://aerial.cyrkarium.com/calendar/feed/all.ics"
  },
  {
@@ -20,7 +20,7 @@
   "group": "type",
   "value": "competition",
   "label": "Zawody",
-  "count": 16,
+  "count": 18,
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-competition.ics"
  },
  {
@@ -60,7 +60,7 @@
   "group": "disc",
   "value": "hoop",
   "label": "Koło",
-  "count": 39,
+  "count": 41,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hoop.ics"
  },
  {
@@ -68,7 +68,7 @@
   "group": "disc",
   "value": "silks",
   "label": "Szarfy",
-  "count": 35,
+  "count": 37,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-silks.ics"
  },
  {
@@ -84,7 +84,7 @@
   "group": "disc",
   "value": "hammock",
   "label": "Hamak",
-  "count": 11,
+  "count": 12,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hammock.ics"
  },
  {
@@ -92,7 +92,7 @@
   "group": "disc",
   "value": "trapeze",
   "label": "Trapez",
-  "count": 5,
+  "count": 6,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-trapeze.ics"
  },
  {
@@ -100,7 +100,7 @@
   "group": "disc",
   "value": "straps",
   "label": "Pasy",
-  "count": 3,
+  "count": 4,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-straps.ics"
  },
  {
@@ -224,6 +224,14 @@
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-nysa.ics"
  },
  {
+  "key": "city-opole",
+  "group": "city",
+  "value": "Opole",
+  "label": "Opole",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-opole.ics"
+ },
+ {
   "key": "city-piecki",
   "group": "city",
   "value": "Piecki",
@@ -310,6 +318,14 @@
   "label": "Wisła",
   "count": 1,
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-wisla.ics"
+ },
+ {
+  "key": "city-wisniowa",
+  "group": "city",
+  "value": "Wiśniowa",
+  "label": "Wiśniowa",
+  "count": 1,
+  "url": "https://aerial.cyrkarium.com/calendar/feed/city-wisniowa.ics"
  },
  {
   "key": "city-wroclaw",

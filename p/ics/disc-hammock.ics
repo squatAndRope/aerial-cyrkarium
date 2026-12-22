@@ -227,6 +227,25 @@ LOCATION:MO Studio Treningu\, ul. Zegrzyńska 6 lok. 4\, Legionowo
 GEO:52.403217;20.9490717
 END:VEVENT
 BEGIN:VEVENT
+UID:305f2085-0645-4ea4-837b-48becbe2be74@aerial.cyrkarium.com
+DTSTAMP:20261222T204846Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+SUMMARY:Golden Cup Poland 2027
+DESCRIPTION:Organizator: KS Lady Fitness Myślenice i PZAF\n\nZawody w Wiś
+ niowej koło Myślenic: koło\, szarfa i hamak. To też kwalifikacje do Mi
+ strzostw Europy IBFF Fit Kids. Zapisy zawodników zamknięto 1 grudnia 202
+ 6.\n\nZapisy: https://zapisy.pzaf.pl/zawody/6cbe06f3-e7bf-4d54-a470-f1450c
+ f023dd\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=golden-cup
+ -poland-2027-305f2085
+URL:https://aerial.cyrkarium.com/calendar/?e=golden-cup-poland-2027-305f208
+ 5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hala Sportowa\, Wiśniowa 701\, Wiśniowa
+GEO:49.7874867;20.1213473
+END:VEVENT
+BEGIN:VEVENT
 UID:458acd1e-10a4-47d7-914a-50aa207cc338@aerial.cyrkarium.com
 DTSTAMP:20261207T185139Z
 DTSTART;VALUE=DATE:20270115

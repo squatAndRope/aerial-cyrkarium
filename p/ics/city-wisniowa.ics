@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fundacja Cyrkarium//Aerial w Polsce//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aerial w Polsce · Wiśniowa
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:305f2085-0645-4ea4-837b-48becbe2be74@aerial.cyrkarium.com
+DTSTAMP:20261222T204846Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+SUMMARY:Golden Cup Poland 2027
+DESCRIPTION:Organizator: KS Lady Fitness Myślenice i PZAF\n\nZawody w Wiś
+ niowej koło Myślenic: koło\, szarfa i hamak. To też kwalifikacje do Mi
+ strzostw Europy IBFF Fit Kids. Zapisy zawodników zamknięto 1 grudnia 202
+ 6.\n\nZapisy: https://zapisy.pzaf.pl/zawody/6cbe06f3-e7bf-4d54-a470-f1450c
+ f023dd\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=golden-cup
+ -poland-2027-305f2085
+URL:https://aerial.cyrkarium.com/calendar/?e=golden-cup-poland-2027-305f208
+ 5
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hala Sportowa\, Wiśniowa 701\, Wiśniowa
+GEO:49.7874867;20.1213473
+END:VEVENT
+END:VCALENDAR
