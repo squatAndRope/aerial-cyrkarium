@@ -1338,7 +1338,7 @@ GEO:50.0380334;18.7883358
 END:VEVENT
 BEGIN:VEVENT
 UID:44b14670-64db-4634-b6a5-3881b62d31f0@aerial.cyrkarium.com
-DTSTAMP:20261222T111303Z
+DTSTAMP:20261222T203808Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270419
 SUMMARY:Szkolenie instruktorskie - AERIAL HOOP (advanced)
@@ -1378,6 +1378,34 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Klub Aerial\, ul. Brukowa 6\, Łódź
 GEO:51.7728245;19.478486
+END:VEVENT
+BEGIN:VEVENT
+UID:c6240edc-2f16-4eb5-846c-8b734233257d@aerial.cyrkarium.com
+DTSTAMP:20261222T142242Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+SUMMARY:🐉  V Lot Młodych Smoków 🐉 Miedzynarodowy Turniej Akrobatyki
+  w Powietrzu
+DESCRIPTION:Prowadzi: Jan Dudek\n\nOrganizator: Krakowska Sekcja Akrobatyki
+  w Powietrzu - KrkSAP\n\n🐉 LMS5 🐉 21-23.05.2027\n\n🐉 Oczywiście 
+ nie śpimy tylko zbieramy siły\, a wiele rzeczy dzieje się z tyłu\, za 
+ kurtyna.\n\n🐉 Turniej LMS5 - 5 edycja Lotu Młodych Smoków odbędzie s
+ ię w Łapczycy w terminie trochę późniejszym niż zwykle:\n\n📆 21-2
+ 3.05.2027\n\n📌 z góry dajemy znać - że żadne kolizje terminów mię
+ dzy wydarzeniami nie były zamierzoną intencją. Wachania terminu związa
+ ne są z dostępnością hali\, kadry\, kalendarzem pracy i w tym przypadk
+ u pojemnością parkingu w okresie pierwszych komunii.\n\n❤️‍🔥 Ma
+ my szczera nadzieję\, że starczy ambitnych zawodników dla każdego turn
+ ieju i turniejów dla ambitnych\,…\n\nZapisy: https://www.facebook.com/s
+ hare/1EXV12rAsE/?mibextid=wwXIfr\n\nSzczegóły: https://aerial.cyrkarium.
+ com/calendar/?e=v-lot-mlodych-smokow-miedzynarodowy-turniej-akroba-c6240ed
+ c
+URL:https://aerial.cyrkarium.com/calendar/?e=v-lot-mlodych-smokow-miedzynar
+ odowy-turniej-akroba-c6240edc
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Hala Widowiskowo Sportowa w Łapczycy\, Łapczyca
+GEO:49.960957;20.3781439
 END:VEVENT
 BEGIN:VEVENT
 UID:232574b0-82a9-489f-985a-f7c445dc19cb@aerial.cyrkarium.com
