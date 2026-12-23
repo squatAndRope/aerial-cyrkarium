@@ -1326,6 +1326,27 @@ LOCATION:GoFly Studio\, ul. Starorudzka 10b\, Łódź
 GEO:51.7150853;19.4384287
 END:VEVENT
 BEGIN:VEVENT
+UID:289d1ba8-e35c-4f17-a898-50e6ca877840@aerial.cyrkarium.com
+DTSTAMP:20261223T205712Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270123
+SUMMARY:Zimowe warsztaty z akrobatyką powietrzną · I turnus
+DESCRIPTION:Organizator: Akademia Akrobatyki Powietrznej\n\nFerie dla dziec
+ i z akrobatyką powietrzną. W programie także akrobatyka sportowa\, wars
+ ztaty kreatywne\, wycieczki oraz gry i zabawy. Cena obejmuje ubezpieczenie
+ \, wejściówki na atrakcje\, opiekę trenerską\, obiad\, podwieczorek\, 
+ wodę i przekąski. Zapisy przez profil organizatora na Instagramie.\n\nZa
+ pisy: https://www.instagram.com/akademia.powietrzna/\n\nSzczegóły: https
+ ://aerial.cyrkarium.com/calendar/?e=zimowe-warsztaty-z-akrobatyka-powietrz
+ na-i-turnus-289d1ba8
+URL:https://aerial.cyrkarium.com/calendar/?e=zimowe-warsztaty-z-akrobatyka-
+ powietrzna-i-turnus-289d1ba8
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Akademia Akrobatyki Powietrznej\, ul. Przedwiośnie 5A\, Wrocław
+GEO:51.1612846;17.1167448
+END:VEVENT
+BEGIN:VEVENT
 UID:635d51ef-6914-4ba8-a131-06286076169b@aerial.cyrkarium.com
 DTSTAMP:20261121T075922Z
 DTSTART;VALUE=DATE:20270123
@@ -1344,30 +1365,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Cloud Dance Studio\, ul. Brukowa 6\, Łódź
 GEO:51.7728245;19.478486
-END:VEVENT
-BEGIN:VEVENT
-UID:1439931a-0204-423f-95d5-cb8b0e3f127b@aerial.cyrkarium.com
-DTSTAMP:20261201T171434Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270125
-SUMMARY:Kurs instruktora aerial hoop · poziom II
-DESCRIPTION:Prowadzi: Anna Fysz\n\nOrganizator: Pole & Physio Szkolenia\n\n
- Dwudniowe szkolenie teoretyczno-praktyczne dla instruktorów: jak uczyć a
- krobatyki na kole na wyższych poziomach zaawansowania. Prowadzi Anna Fysz
-  (@anna_aerial_art)\, autorka Katalogu figur aerial hoop.\n\nW programie: 
- katalog figur\, anatomia\, prewencja urazów\, technika zwisów i zaawanso
- wanych figur na górnej obręczy\, tricki\, dropy i przechwyty\, progresje
-  figur siłowych\, asekuracja i rotacja. Jedyny termin w pierwszym półro
- czu 2027. Cena 1500 zł\, przy zapisie zadatek 400 zł.\n\nZapisy: https:/
- /www.polephysioszkolenia.pl/pl/p/Kurs-instruktora-aerial-hoop-poziom-II-23
- -24.01.-Szczecin-1500-zl-/94\n\nSzczegóły: https://aerial.cyrkarium.com/
- calendar/?e=kurs-instruktora-aerial-hoop-poziom-ii-1439931a
-URL:https://aerial.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-hoop-p
- oziom-ii-1439931a
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Euforia Pole Dance\, ul. Grodzka 7\, Szczecin
-GEO:53.4285;14.5528
 END:VEVENT
 BEGIN:VEVENT
 UID:1f4ac54f-c2f6-470d-a220-7d29395f5787@aerial.cyrkarium.com
@@ -1433,6 +1430,27 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Park Trampolin GOjump\, ul. Jana Długosza 59-75\, Wrocław
 GEO:51.1358662;17.0673254
+END:VEVENT
+BEGIN:VEVENT
+UID:ed904e6e-359b-4838-ba51-e501e9e85832@aerial.cyrkarium.com
+DTSTAMP:20261223T205712Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270130
+SUMMARY:Zimowe warsztaty z akrobatyką powietrzną · II turnus
+DESCRIPTION:Organizator: Akademia Akrobatyki Powietrznej\n\nFerie dla dziec
+ i z akrobatyką powietrzną. W programie także akrobatyka sportowa\, wars
+ ztaty kreatywne\, wycieczki oraz gry i zabawy. Cena obejmuje ubezpieczenie
+ \, wejściówki na atrakcje\, opiekę trenerską\, obiad\, podwieczorek\, 
+ wodę i przekąski. Zapisy przez profil organizatora na Instagramie.\n\nZa
+ pisy: https://www.instagram.com/akademia.powietrzna/\n\nSzczegóły: https
+ ://aerial.cyrkarium.com/calendar/?e=zimowe-warsztaty-z-akrobatyka-powietrz
+ na-ii-turnus-ed904e6e
+URL:https://aerial.cyrkarium.com/calendar/?e=zimowe-warsztaty-z-akrobatyka-
+ powietrzna-ii-turnus-ed904e6e
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Akademia Akrobatyki Powietrznej\, ul. Przedwiośnie 5A\, Wrocław
+GEO:51.1612846;17.1167448
 END:VEVENT
 BEGIN:VEVENT
 UID:ff3a3d7c-2eb2-4ecc-a33f-b62fa7672262@aerial.cyrkarium.com

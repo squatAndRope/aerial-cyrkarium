@@ -4,7 +4,7 @@
   "group": "all",
   "value": "",
   "label": "Wszystkie wydarzenia",
-  "count": 68,
+  "count": 69,
   "url": "https://aerial.cyrkarium.com/calendar/feed/all.ics"
  },
  {
@@ -36,7 +36,7 @@
   "group": "type",
   "value": "course",
   "label": "Kursy i szkolenia",
-  "count": 22,
+  "count": 21,
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-course.ics"
  },
  {
@@ -52,7 +52,7 @@
   "group": "type",
   "value": "camp",
   "label": "Obozy i intensywy",
-  "count": 15,
+  "count": 17,
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-camp.ics"
  },
  {
@@ -60,7 +60,7 @@
   "group": "disc",
   "value": "hoop",
   "label": "Koło",
-  "count": 40,
+  "count": 39,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hoop.ics"
  },
  {
@@ -68,7 +68,7 @@
   "group": "disc",
   "value": "silks",
   "label": "Szarfy",
-  "count": 37,
+  "count": 39,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-silks.ics"
  },
  {
@@ -292,7 +292,7 @@
   "group": "city",
   "value": "Szczecin",
   "label": "Szczecin",
-  "count": 5,
+  "count": 4,
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-szczecin.ics"
  },
  {
@@ -332,7 +332,7 @@
   "group": "city",
   "value": "Wrocław",
   "label": "Wrocław",
-  "count": 6,
+  "count": 8,
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-wroclaw.ics"
  },
  {

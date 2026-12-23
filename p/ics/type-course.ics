@@ -236,30 +236,6 @@ LOCATION:Cloud Dance Studio\, ul. Brukowa 6\, Łódź
 GEO:51.7728245;19.478486
 END:VEVENT
 BEGIN:VEVENT
-UID:1439931a-0204-423f-95d5-cb8b0e3f127b@aerial.cyrkarium.com
-DTSTAMP:20261201T171434Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270125
-SUMMARY:Kurs instruktora aerial hoop · poziom II
-DESCRIPTION:Prowadzi: Anna Fysz\n\nOrganizator: Pole & Physio Szkolenia\n\n
- Dwudniowe szkolenie teoretyczno-praktyczne dla instruktorów: jak uczyć a
- krobatyki na kole na wyższych poziomach zaawansowania. Prowadzi Anna Fysz
-  (@anna_aerial_art)\, autorka Katalogu figur aerial hoop.\n\nW programie: 
- katalog figur\, anatomia\, prewencja urazów\, technika zwisów i zaawanso
- wanych figur na górnej obręczy\, tricki\, dropy i przechwyty\, progresje
-  figur siłowych\, asekuracja i rotacja. Jedyny termin w pierwszym półro
- czu 2027. Cena 1500 zł\, przy zapisie zadatek 400 zł.\n\nZapisy: https:/
- /www.polephysioszkolenia.pl/pl/p/Kurs-instruktora-aerial-hoop-poziom-II-23
- -24.01.-Szczecin-1500-zl-/94\n\nSzczegóły: https://aerial.cyrkarium.com/
- calendar/?e=kurs-instruktora-aerial-hoop-poziom-ii-1439931a
-URL:https://aerial.cyrkarium.com/calendar/?e=kurs-instruktora-aerial-hoop-p
- oziom-ii-1439931a
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Euforia Pole Dance\, ul. Grodzka 7\, Szczecin
-GEO:53.4285;14.5528
-END:VEVENT
-BEGIN:VEVENT
 UID:1f4ac54f-c2f6-470d-a220-7d29395f5787@aerial.cyrkarium.com
 DTSTAMP:20261220T103818Z
 DTSTART;VALUE=DATE:20270123

@@ -728,6 +728,27 @@ LOCATION:GoFly Studio\, ul. Starorudzka 10b\, Łódź
 GEO:51.7150853;19.4384287
 END:VEVENT
 BEGIN:VEVENT
+UID:289d1ba8-e35c-4f17-a898-50e6ca877840@aerial.cyrkarium.com
+DTSTAMP:20261223T205712Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270123
+SUMMARY:Zimowe warsztaty z akrobatyką powietrzną · I turnus
+DESCRIPTION:Organizator: Akademia Akrobatyki Powietrznej\n\nFerie dla dziec
+ i z akrobatyką powietrzną. W programie także akrobatyka sportowa\, wars
+ ztaty kreatywne\, wycieczki oraz gry i zabawy. Cena obejmuje ubezpieczenie
+ \, wejściówki na atrakcje\, opiekę trenerską\, obiad\, podwieczorek\, 
+ wodę i przekąski. Zapisy przez profil organizatora na Instagramie.\n\nZa
+ pisy: https://www.instagram.com/akademia.powietrzna/\n\nSzczegóły: https
+ ://aerial.cyrkarium.com/calendar/?e=zimowe-warsztaty-z-akrobatyka-powietrz
+ na-i-turnus-289d1ba8
+URL:https://aerial.cyrkarium.com/calendar/?e=zimowe-warsztaty-z-akrobatyka-
+ powietrzna-i-turnus-289d1ba8
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Akademia Akrobatyki Powietrznej\, ul. Przedwiośnie 5A\, Wrocław
+GEO:51.1612846;17.1167448
+END:VEVENT
+BEGIN:VEVENT
 UID:635d51ef-6914-4ba8-a131-06286076169b@aerial.cyrkarium.com
 DTSTAMP:20261121T075922Z
 DTSTART;VALUE=DATE:20270123
@@ -788,6 +809,27 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Park Trampolin GOjump\, ul. Jana Długosza 59-75\, Wrocław
 GEO:51.1358662;17.0673254
+END:VEVENT
+BEGIN:VEVENT
+UID:ed904e6e-359b-4838-ba51-e501e9e85832@aerial.cyrkarium.com
+DTSTAMP:20261223T205712Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270130
+SUMMARY:Zimowe warsztaty z akrobatyką powietrzną · II turnus
+DESCRIPTION:Organizator: Akademia Akrobatyki Powietrznej\n\nFerie dla dziec
+ i z akrobatyką powietrzną. W programie także akrobatyka sportowa\, wars
+ ztaty kreatywne\, wycieczki oraz gry i zabawy. Cena obejmuje ubezpieczenie
+ \, wejściówki na atrakcje\, opiekę trenerską\, obiad\, podwieczorek\, 
+ wodę i przekąski. Zapisy przez profil organizatora na Instagramie.\n\nZa
+ pisy: https://www.instagram.com/akademia.powietrzna/\n\nSzczegóły: https
+ ://aerial.cyrkarium.com/calendar/?e=zimowe-warsztaty-z-akrobatyka-powietrz
+ na-ii-turnus-ed904e6e
+URL:https://aerial.cyrkarium.com/calendar/?e=zimowe-warsztaty-z-akrobatyka-
+ powietrzna-ii-turnus-ed904e6e
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Akademia Akrobatyki Powietrznej\, ul. Przedwiośnie 5A\, Wrocław
+GEO:51.1612846;17.1167448
 END:VEVENT
 BEGIN:VEVENT
 UID:ff3a3d7c-2eb2-4ecc-a33f-b62fa7672262@aerial.cyrkarium.com
