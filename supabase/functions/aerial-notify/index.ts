@@ -9,7 +9,8 @@
 //   • listings INSERT/UPDATE  → nowe / poprawione ogłoszenie do adminów (ze zdjęciami i zmianami),
 //                               zatwierdzone / odrzucone do autora
 //   • studios INSERT/UPDATE   → nowe / poprawione studio do adminów (szczegóły, zmiany, ostrzeżenia),
-//                               zatwierdzone / odrzucone do autora, przejęcie profilu do adminów
+//                               zatwierdzone / odrzucone do autora, przejęcie profilu do adminów,
+//                               poprawka potwierdzonego studia (już na mapie) do adminów
 //   • makers INSERT/UPDATE    → jak studia
 //   • entry_reports INSERT    → zgłoszenie nieaktualnych danych do adminów
 //   • memories INSERT         → nowe Cyrkomnienie (wspomnienie z warsztatów na cyrkarium.com) do adminów
@@ -189,8 +190,8 @@ const STUDIO_FIELDS: [string, string, ((v: unknown) => string)?][] = [
   ["website_url", "Strona"], ["instagram_url", "Instagram"], ["facebook_url", "Facebook"], ["logo_path", "Logo", (v) => v ? "jest" : "brak"],
 ];
 
-export function adminStudioMail(s: Row, old: Row | null, edited: boolean, admins: string[], similar: Row[], hasEmail: boolean): Mail {
-  const lead = edited ? "Autor poprawił studio, więc wróciło do kolejki." : "Nowe studio czeka na sprawdzenie.";
+export function adminStudioMail(s: Row, old: Row | null, edited: boolean, admins: string[], similar: Row[], hasEmail: boolean, live = false): Mail {
+  const lead = live ? "Potwierdzone studio poprawiło swój profil. Zmiany są już na mapie, nic nie musisz zatwierdzać." : edited ? "Autor poprawił studio, więc wróciło do kolejki." : "Nowe studio czeka na sprawdzenie.";
   const opts = [s.kids && "zajęcia dla dzieci", s.open_training && "open training", s.rental && "wynajem sali", s.birthdays && "urodziny"].filter(Boolean).join(", ");
   const warn = [
     ...similar.map((x) => `Podobne studio już jest: <a href="${SITE}/studios/${esc(x.id)}" style="color:#5A4300;">${esc(x.name)}, ${esc(x.city)}${x.address ? ", " + esc(x.address) : ""}</a> (${x.status === "approved" ? "na mapie" : "w kolejce"})`),
@@ -203,7 +204,8 @@ export function adminStudioMail(s: Row, old: Row | null, edited: boolean, admins
     (s.description ? quote(s.description) : "") +
     details([["Dyscypliny", esc(labels(s.disciplines, DISC))], ["Inne zajęcia", esc(labels(s.activities, ACT))], ["Poziomy", esc(labels(s.levels, LVL))], ["Oferta", esc(opts)], ["Linki", linkList([s.website_url, s.instagram_url, s.facebook_url])]]) +
     (edited ? changes(old, s, STUDIO_FIELDS) : "") +
-    button(`${SITE}/account/`, "Otwórz kolejkę") + button(`${SITE}/studios/${s.id}`, "Pokaż na mapie", true);
+    (live ? button(`${SITE}/studios/${s.id}`, "Pokaż na mapie") + button(`${SITE}/studios/edit/${s.id}`, "Popraw profil", true)
+      : button(`${SITE}/account/`, "Otwórz kolejkę") + button(`${SITE}/studios/${s.id}`, "Pokaż na mapie", true));
   return {
     to: admins,
     subject: `${edited ? "Poprawione" : "Nowe"} studio: ${s.name} (${s.city})${s.submitted_by_owner ? " · od właściciela" : ""}`,
@@ -263,7 +265,7 @@ export function ownerEntryMail(x: Row, kind: "studio" | "maker", slug: string, t
         button(url, isStudio ? "Zobacz profil studia" : "Zobacz profil") +
         p(`Podziel się linkiem z uczniami i obserwującymi: <a href="${esc(url)}" style="color:${C.green};">${esc(url.replace("https://", ""))}</a><br><span style="font-size:13px;color:${C.muted};">Podgląd linku z nazwą i logo pojawi się w ciągu kilku godzin.</span>`) +
         (tips.length ? p("<strong>Warto jeszcze:</strong><br>" + tips.map((t) => "• " + esc(t)).join("<br>"), 14) : "") +
-        p(`Poprawki zrobisz w <a href="${SITE}/account/" style="color:${C.green};">Moich wpisach</a>. Każda zmiana wraca na chwilę do sprawdzenia.`, 13, C.muted)),
+        p(`Poprawki zrobisz w <a href="${SITE}/account/" style="color:${C.green};">Moich wpisach</a>. ${isStudio && x.verified ? "Zmiany będą widoczne od razu." : "Każda zmiana wraca na chwilę do sprawdzenia."}`, 13, C.muted)),
       text: `${x.name} jest już ${isStudio ? "na mapie studiów" : "na liście producentów"}: ${url}\n\nPoprawki: ${SITE}/account/`,
     };
   }
@@ -422,7 +424,7 @@ ${en ? "Reference" : "Tytuł"}: <strong>${esc(title)}</strong></td></tr></table>
 
 // --- kto dostaje maila (czysta funkcja) ---------------------------------
 export type Kind = "message" | "admin_listing_new" | "admin_listing_edited" | "author_listing"
-  | "admin_studio_new" | "admin_studio_edited" | "owner_studio" | "admin_claim"
+  | "admin_studio_new" | "admin_studio_edited" | "admin_studio_live" | "owner_studio" | "admin_claim"
   | "admin_maker_new" | "admin_maker_edited" | "owner_maker" | "admin_report" | "admin_memory"
   | "admin_claim_request" | "claim_decision" | "sock_order";
 export function decide(pl: Payload): Kind | null {
@@ -451,6 +453,8 @@ export function decide(pl: Payload): Kind | null {
     if (o.status !== "pending" && r.status === "pending") return st ? "admin_studio_edited" : "admin_maker_edited";
     if (o.status === "pending" && (r.status === "approved" || r.status === "rejected")) return st ? "owner_studio" : "owner_maker";
     if (st && r.status === "approved" && o.created_by !== r.created_by) return "admin_claim";
+    // potwierdzone studio poprawiło opublikowany profil (SQL 103): zostaje na mapie, admin dostaje zmiany
+    if (st && r.status === "approved" && r.owner_edited_at && r.owner_edited_at !== o.owner_edited_at) return "admin_studio_live";
   }
   return null;
 }
@@ -497,9 +501,9 @@ Deno.serve(async (req) => {
   } else if (kind === "author_listing") {
     const to = await emailOf(r.created_by);
     if (to) mail = authorListingMail(r, to);
-  } else if (kind === "admin_studio_new" || kind === "admin_studio_edited") {
+  } else if (kind === "admin_studio_new" || kind === "admin_studio_edited" || kind === "admin_studio_live") {
     const { data: em } = await sb.from("studio_emails").select("studio_id").eq("studio_id", r.id).maybeSingle();
-    mail = adminStudioMail(r, o, kind === "admin_studio_edited", await admins(), await similarIn("studios", r), !!em);
+    mail = adminStudioMail(r, o, kind !== "admin_studio_new", await admins(), await similarIn("studios", r), !!em, kind === "admin_studio_live");
   } else if (kind === "admin_maker_new" || kind === "admin_maker_edited") {
     mail = adminMakerMail(r, o, kind === "admin_maker_edited", await admins(), await similarIn("makers", r));
   } else if (kind === "owner_studio" || kind === "owner_maker") {

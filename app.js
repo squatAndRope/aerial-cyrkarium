@@ -1186,11 +1186,13 @@
     box.innerHTML = "";
     if (!DEMO && !state.user) { box.appendChild(loginPanel(t().loginTitle)); return; }
     const s = id ? state.studios.find((x) => String(x.id) === String(id)) : null;
+    // potwierdzone studio poprawia swój opublikowany profil: zmiany widać od razu (SQL 103)
+    const live = !!s && s.status === "approved" && !!s.verified && (state.isAdmin || s.created_by === state.user?.id);
     const v = s || { disciplines: [], levels: [], kids: false };
     const checks = (name, dict, sel) => `<div class="checks">${Object.entries(dict).map(([k, l]) => `<label><input type="checkbox" name="${name}" value="${k}"${(sel || []).includes(k) ? " checked" : ""}> ${esc(l)}</label>`).join("")}</div>`;
     box.innerHTML = `<form class="panel" id="studio-form" novalidate>
       <h2>${esc(s ? t().formTitleEdit : t().formTitleNew)}</h2>
-      <p class="muted" style="margin:0">${esc(t().formLede)}</p>
+      <p class="muted" style="margin:0">${esc(live ? t().formLedeLive : t().formLede)}</p>
       <div class="field"><label class="req" for="s-name">${esc(t().fName)}</label><input id="s-name" maxlength="100" value="${esc(v.name)}"></div>
       <div class="row2">
         <div class="field"><label class="req" for="s-city">${esc(t().fCity)}</label><input id="s-city" maxlength="60" value="${esc(v.city)}"></div>
@@ -1219,7 +1221,7 @@
       <label class="toggle"><input type="checkbox" id="s-owner"${v.submitted_by_owner ? " checked" : ""}> <span class="small">${esc(t().fOwner)} <span class="muted">${esc(t().fOwnerHint)}</span></span></label>
       <label class="toggle"><input type="checkbox" id="s-consent"${s ? " checked" : ""}> <span class="small req">${esc(t().fConsent)}</span></label>
       <div id="form-msg"></div>
-      <div class="form-actions"><button type="submit" class="btn primary" id="s-submit">${esc(t().submit)}</button><a class="btn ghost" href="${s ? "/account/" : "/studios/"}">${esc(t().cancel)}</a></div>
+      <div class="form-actions"><button type="submit" class="btn primary" id="s-submit">${esc(live ? t().submitLive : t().submit)}</button><a class="btn ghost" href="${s ? "/account/" : "/studios/"}">${esc(t().cancel)}</a></div>
     </form>`;
 
     const desc = $("s-desc");
@@ -1262,7 +1264,7 @@
 
       const btn = $("s-submit");
       btn.disabled = true; btn.textContent = t().saving;
-      const done = () => { btn.disabled = false; btn.textContent = t().submit; };
+      const done = () => { btn.disabled = false; btn.textContent = live ? t().submitLive : t().submit; };
 
       // pinezka: adres + miasto, a gdy się nie znajdzie, samo miasto
       const placeChanged = !s || s.city !== row.city || (s.address || null) !== row.address || s.lat == null;
@@ -1278,7 +1280,7 @@
       try { logo = await prepareLogo("s", s?.logo_path); } catch (err) { done(); return fail(err.message === "type" ? t().errLogoType : t().errLogo); }
       row.logo_path = logo.logo_path;
       // przy edycji zapis tylko wtedy, gdy nikt nie zmienił wpisu od otwarcia formularza (inaczej stary formularz nadpisałby nowsze dane)
-      const q = s ? state.sb.from("studios").update(row).eq("id", s.id).eq("updated_at", s.updated_at).select("id").single() : state.sb.from("studios").insert(row).select("id").single();
+      const q = s ? state.sb.from("studios").update(row).eq("id", s.id).eq("updated_at", s.updated_at).select("id,status").single() : state.sb.from("studios").insert(row).select("id,status").single();
       const { data: savedRow, error } = await q;
       if (error) { done(); console.warn(error); if (logo.logo_path !== (s?.logo_path || null)) dropLogo(logo.logo_path); if (error.code === "PGRST116") { await loadStudios(); return fail(t().errStale); }
         return fail(error.code === "P0001" ? error.message : error.code === "23514" ? t().errContactDb : t().errSave); }
@@ -1295,7 +1297,7 @@
       if (logo.old && logo.old !== logo.logo_path) dropLogo(logo.old);
       await loadStudios();
       go("/account/");
-      notice(t().saved);
+      notice(savedRow?.status === "approved" ? t().savedLive : t().saved);
     });
   }
 

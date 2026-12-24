@@ -143,6 +143,7 @@ window.AC_TEXTS = {
     // formularz
     formTitleNew: "Nowe studio",
     formTitleEdit: "Popraw studio",
+    formLedeLive: "Profil jest potwierdzony, więc poprawki będą widoczne na mapie od razu.",
     formLede: "Studio pojawi się na mapie po sprawdzeniu przez moderację. Zwykle w ciągu kilku dni.",
     fName: "Nazwa studia",
     fCity: "Miasto",
@@ -186,6 +187,7 @@ window.AC_TEXTS = {
     fLinksHint: "Pełny adres, zaczynający się od https://. Co najmniej jeden link.",
     fConsent: "Potwierdzam, że te informacje są publiczne (np. ze strony studia) i mogą pojawić się na mapie.",
     submit: "Wyślij do sprawdzenia",
+    submitLive: "Zapisz zmiany",
     saving: "Zapisuję…",
     cancel: "Anuluj",
     errRequired: "Uzupełnij nazwę, miasto, co najmniej jedną dyscyplinę i jeden link.",
@@ -198,6 +200,7 @@ window.AC_TEXTS = {
     errConsent: "Zaznacz potwierdzenie pod formularzem.",
     errGeo: "Nie znaleźliśmy tego adresu na mapie. Sprawdź pisownię albo zostaw samo miasto.",
     errSave: "Nie udało się zapisać. Spróbuj ponownie.",
+    savedLive: "Zapisane! Zmiany są już widoczne na mapie.",
     saved: "Dziękujemy! Studio czeka na sprawdzenie. Zobaczysz je w „Moich studiach”.",
 
     // moje i moderacja
@@ -521,6 +524,7 @@ window.AC_TEXTS = {
 
     formTitleNew: "New studio",
     formTitleEdit: "Edit studio",
+    formLedeLive: "This profile is confirmed, so your changes will show on the map right away.",
     formLede: "The studio will appear on the map after a moderator reviews it, usually within a few days.",
     fName: "Studio name",
     fCity: "City",
@@ -564,6 +568,7 @@ window.AC_TEXTS = {
     fLinksHint: "Full address starting with https://. At least one link.",
     fConsent: "I confirm this information is public (e.g. from the studio's website) and may appear on the map.",
     submit: "Send for review",
+    submitLive: "Save changes",
     saving: "Saving…",
     cancel: "Cancel",
     errRequired: "Fill in the name, city, at least one discipline and one link.",
@@ -576,6 +581,7 @@ window.AC_TEXTS = {
     errConsent: "Tick the confirmation below the form.",
     errGeo: "We couldn't find this address on the map. Check the spelling or leave just the city.",
     errSave: "Couldn't save. Please try again.",
+    savedLive: "Saved! Your changes are now on the map.",
     saved: "Thank you! The studio is waiting for review. You'll see it under “My studios”.",
 
     adminTitle: "Admin sign-in",
@@ -891,6 +897,7 @@ window.AC_TEXTS = {
 
     formTitleNew: "Нова студія",
     formTitleEdit: "Редагування студії",
+    formLedeLive: "Профіль підтверджений, тому зміни одразу з'являться на мапі.",
     formLede: "Студія з'явиться на мапі після перевірки модерацією, зазвичай протягом кількох днів.",
     fName: "Назва студії",
     fCity: "Місто",
@@ -934,6 +941,7 @@ window.AC_TEXTS = {
     fLinksHint: "Повна адреса, що починається з https://. Щонайменше одне посилання.",
     fConsent: "Підтверджую, що ця інформація публічна (наприклад, із сайту студії) і може з'явитися на мапі.",
     submit: "Надіслати на перевірку",
+    submitLive: "Зберегти зміни",
     saving: "Збереження…",
     cancel: "Скасувати",
     errRequired: "Заповніть назву, місто, щонайменше одну дисципліну й одне посилання.",
@@ -946,6 +954,7 @@ window.AC_TEXTS = {
     errConsent: "Позначте підтвердження під формою.",
     errGeo: "Ми не знайшли цієї адреси на мапі. Перевірте написання або залиште лише місто.",
     errSave: "Не вдалося зберегти. Спробуйте ще раз.",
+    savedLive: "Збережено! Зміни вже видно на мапі.",
     saved: "Дякуємо! Студія чекає на перевірку. Ви побачите її в розділі «Мої студії».",
 
     adminTitle: "Вхід адміністратора",
