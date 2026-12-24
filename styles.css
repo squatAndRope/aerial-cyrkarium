@@ -111,9 +111,16 @@ img { max-width: 100%; }
 }
 
 .foot { margin-top: 28px; margin-inline: calc(50% - 50vw); background: var(--violet); color: var(--lilac); font-size: 14px; }
-.foot-inner { max-width: 1072px; margin: 0 auto; padding: 24px 16px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+.foot-inner { max-width: 1072px; margin: 0 auto; padding: 24px 16px; display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
 .foot a { color: var(--lime); }
 .foot-links { display: flex; flex-wrap: wrap; gap: 16px; }
+.foot-social { display: flex; flex-wrap: wrap; gap: 10px; }
+.foot .foot-social a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px; border: 1px solid var(--lime); border-radius: 999px; font-weight: 700; text-decoration: none; }
+.foot .foot-social a:hover { background: var(--lime); color: var(--violet); }
+.lead-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 10px; }
+.social-icons { display: flex; gap: 8px; }
+.social-icons a { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--accent); border-radius: 50%; color: var(--accent); }
+.social-icons a:hover { background: var(--btn-primary-bg); color: var(--btn-primary-ink); }
 
 /* ---------- 4. Przyciski, etykiety, komunikaty ---------- */
 .btn { border: 1px solid transparent; border-radius: 999px; padding: 10px 18px; font-weight: 700; font-size: 14px; cursor: pointer; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; text-decoration: none; background: var(--surface); color: var(--accent); }
@@ -377,5 +384,5 @@ button.link { background: none; border: 0; padding: 0; cursor: pointer; text-dec
 .near-me[aria-pressed="true"] { background: var(--plum); border-color: var(--plum); color: #FFFFFF; }
 
 /* licznik odwiedzin na stronie głównej (GoatCounter) */
-.lead p.visits { align-self: flex-start; display: inline-flex; align-items: baseline; gap: 6px; margin-top: 10px; padding: 8px 18px; border-radius: 999px; background: var(--lime); color: var(--lime-ink); font-size: 15px; font-weight: 500; }
+.lead p.visits { display: inline-flex; align-items: baseline; gap: 6px; margin: 0; padding: 8px 18px; border-radius: 999px; background: var(--lime); color: var(--lime-ink); font-size: 15px; font-weight: 500; }
 .lead p.visits strong { font: 500 22px/1 var(--font-display); }

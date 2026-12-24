@@ -186,9 +186,12 @@ img { max-width: 100%; }
 .tabs a[aria-selected="true"] span:first-child { color: var(--accent); }
 .count { font-size: 12px; background: var(--violet); color: var(--violet-ink); border-radius: 999px; padding: 0 7px; font-variant-numeric: tabular-nums; }
 
-.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; margin-top: 36px; margin-inline: calc(50% - 50vw); padding: 28px max(16px, calc(50vw - 520px)); background: var(--violet); color: var(--lilac); font-size: 14px; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-top: 36px; margin-inline: calc(50% - 50vw); padding: 28px max(16px, calc(50vw - 520px)); background: var(--violet); color: var(--lilac); font-size: 14px; }
 .foot a { color: var(--lime); }
 .foot-links { display: flex; flex-wrap: wrap; gap: 16px; }
+.foot-social { display: flex; flex-wrap: wrap; gap: 10px; }
+.foot .foot-social a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px; border: 1px solid var(--lime); border-radius: 999px; font-weight: 700; text-decoration: none; }
+.foot .foot-social a:hover { background: var(--lime); color: var(--violet); }
 
 /* ---------- 4. Filtry i przełącznik Lista / Mapa ---------- */
 .filters { display: flex; flex-direction: column; gap: 12px; margin-bottom: 4px; }
