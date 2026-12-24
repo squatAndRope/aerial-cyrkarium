@@ -1113,6 +1113,12 @@
   });
   $("cancel-edit").addEventListener("click", () => { state.editing = null; resetForm(); location.hash = state.isAdmin ? "#admin" : "#mine"; });
 
+  // potwierdzone studio poprawia swoje opublikowane wydarzenie u siebie: zmiany widać od razu (SQL 104)
+  function editsLive(e) {
+    const st = e && e.status === "approved" && e.studio_id && state.studioById[e.studio_id];
+    return !!(st && st.verified && state.user && st.created_by === state.user.id && e.created_by === state.user.id);
+  }
+
   function renderForm() {
     const loginBox = $("add-login"); loginBox.textContent = "";
     const form = $("event-form");
@@ -1121,7 +1127,7 @@
     form.hidden = false;
     const editing = !!state.editing;
     $("form-title").textContent = editing ? t().formEditTitle : t().formAddTitle;
-    $("form-intro").textContent = state.isAdmin ? t().formAdminIntro : (editing ? t().formEditIntro : t().formIntro);
+    $("form-intro").textContent = state.isAdmin ? t().formAdminIntro : (editing ? (editsLive(state.editing) ? t().formEditIntroLive : t().formEditIntro) : t().formIntro);
     $("submit-btn").textContent = state.isAdmin ? (editing ? t().submitEdit : t().submitAdmin) : (editing ? t().submitEdit : t().submitNew);
     $("cancel-edit").hidden = !editing;
   }
@@ -1162,7 +1168,7 @@
     const submit = $("submit-btn"); submit.disabled = true;
     let res;
     if (state.editing) {
-      res = await state.sb.from("events").update(data).eq("id", state.editing.id);
+      res = await state.sb.from("events").update(data).eq("id", state.editing.id).select("status").single();
     } else {
       if (state.isAdmin) data.status = "approved";
       res = await state.sb.from("events").insert(data);
@@ -1173,7 +1179,7 @@
       say("bad", res.error.code === "P0001" ? res.error.message : t().errSave);
       return;
     }
-    const doneMsg = state.isAdmin ? t().published : (state.editing ? t().saved : t().sent);
+    const doneMsg = state.isAdmin ? t().published : (state.editing ? (res.data && res.data.status === "approved" ? t().savedLive : t().saved) : t().sent);
     state.editing = null; resetForm();
     await Promise.all([loadEvents(), loadMine(), loadPending()]);
     location.hash = state.isAdmin ? "#events" : "#mine";
@@ -1343,7 +1349,7 @@
   // ------------------------------------------------------------------
   // studia z mapy (do ramki przy wydarzeniu i podpowiedzi miejsca); wczytywane raz
   async function loadStudios() {
-    const { data, error } = await state.sb.from("studios").select("id,name,city,address,logo_path").eq("status", "approved").order("name");
+    const { data, error } = await state.sb.from("studios").select("id,name,city,address,logo_path,verified,created_by").eq("status", "approved").order("name");
     if (error) { console.warn("studios:", error.message); return; }
     state.studios = data || [];
     state.studioById = Object.fromEntries(state.studios.map((s) => [s.id, s]));

@@ -12,6 +12,8 @@
 //                               zatwierdzone / odrzucone do autora, przejęcie profilu do adminów,
 //                               poprawka potwierdzonego studia (już na mapie) do adminów
 //   • makers INSERT/UPDATE    → jak studia
+//   • events UPDATE           → tylko poprawka potwierdzonego studia (już w kalendarzu) do adminów (SQL 104);
+//                               resztę maili o wydarzeniach wysyła stara funkcja „notify”
 //   • entry_reports INSERT    → zgłoszenie nieaktualnych danych do adminów
 //   • memories INSERT         → nowe Cyrkomnienie (wspomnienie z warsztatów na cyrkarium.com) do adminów
 //   • studio_claims INSERT    → prośba „To moje studio” do adminów (reply-to osoby proszącej)
@@ -211,6 +213,29 @@ export function adminStudioMail(s: Row, old: Row | null, edited: boolean, admins
     subject: `${edited ? "Poprawione" : "Nowe"} studio: ${s.name} (${s.city})${s.submitted_by_owner ? " · od właściciela" : ""}`,
     html: layout(body),
     text: `${lead}\n\n${s.name}, ${s.city}${s.address ? ", " + s.address : ""}\n${s.description ?? ""}\n\n${[s.website_url, s.instagram_url, s.facebook_url].filter(Boolean).join("\n")}\n\n${SITE}/account/`,
+  };
+}
+
+const EV_TYPES: Record<string, string> = { competition: "zawody", workshop: "warsztaty", course: "kurs instruktorski", festival: "festiwal", camp: "obóz / intensyw", meetup: "zjazd / jam", show: "pokaz", photoshoot: "sesja zdjęciowa" };
+const EV_LVL: Record<string, string> = { all: "wszystkie poziomy", ...LVL };
+const EVENT_FIELDS: [string, string, ((v: unknown) => string)?][] = [
+  ["title", "Tytuł"], ["type", "Typ", (v) => EV_TYPES[String(v)] ?? String(v ?? "")], ["date_start", "Początek"], ["date_end", "Koniec"],
+  ["city", "Miasto"], ["venue", "Miejsce"], ["level", "Poziom", (v) => EV_LVL[String(v)] ?? String(v ?? "")], ["disciplines", "Dyscypliny", (v) => labels(v, DISC)],
+  ["organizer", "Organizator"], ["instructors", "Prowadzący"], ["audience", "Dla kogo"], ["is_free", "Bezpłatne"], ["price_pln", "Cena od"], ["currency", "Waluta"],
+  ["reg_deadline", "Zapisy do"], ["reg_url", "Link do zapisów"], ["description", "Opis"],
+];
+
+// potwierdzone studio poprawiło opublikowane wydarzenie: jest już w kalendarzu
+export function adminEventLiveMail(e: Row, old: Row | null, admins: string[]): Mail {
+  const lead = "Potwierdzone studio poprawiło swoje wydarzenie. Zmiany są już w kalendarzu, nic nie musisz zatwierdzać.";
+  const when = e.date_end && e.date_end !== e.date_start ? `${e.date_start} – ${e.date_end}` : String(e.date_start);
+  const url = `${SITE}/calendar/?e=${slugify(e.title)}-${String(e.id).slice(0, 8)}`;
+  return {
+    to: admins,
+    subject: `Poprawione wydarzenie: ${e.title} (${e.city}, ${when})`,
+    html: layout(p(lead) + p(`<strong style="font-size:17px;">${esc(e.title)}</strong><br>${esc(when)} · ${esc([e.city, e.venue].filter(Boolean).join(", "))}`) +
+      details([["Zapisy", linkList([e.reg_url])]]) + changes(old, e, EVENT_FIELDS) + button(url, "Zobacz w kalendarzu")),
+    text: `${lead}\n\n${e.title}\n${when} · ${[e.city, e.venue].filter(Boolean).join(", ")}\n${e.reg_url ?? ""}\n\n${url}`,
   };
 }
 
@@ -424,7 +449,7 @@ ${en ? "Reference" : "Tytuł"}: <strong>${esc(title)}</strong></td></tr></table>
 
 // --- kto dostaje maila (czysta funkcja) ---------------------------------
 export type Kind = "message" | "admin_listing_new" | "admin_listing_edited" | "author_listing"
-  | "admin_studio_new" | "admin_studio_edited" | "admin_studio_live" | "owner_studio" | "admin_claim"
+  | "admin_studio_new" | "admin_studio_edited" | "admin_studio_live" | "admin_event_live" | "owner_studio" | "admin_claim"
   | "admin_maker_new" | "admin_maker_edited" | "owner_maker" | "admin_report" | "admin_memory"
   | "admin_claim_request" | "claim_decision" | "sock_order";
 export function decide(pl: Payload): Kind | null {
@@ -436,6 +461,9 @@ export function decide(pl: Payload): Kind | null {
     if (pl.type === "INSERT") return r.decided_at ? null : "admin_claim_request";
     if (pl.type === "UPDATE" && o && !o.decided_at && r.decided_at && (r.decision === "approved" || r.decision === "rejected")) return "claim_decision";
     return null;
+  }
+  if (pl.table === "events") {
+    return pl.type === "UPDATE" && o && r.status === "approved" && r.owner_edited_at && r.owner_edited_at !== o.owner_edited_at ? "admin_event_live" : null;
   }
   if (pl.table === "sock_orders") return pl.type === "INSERT" && r.status === "new" ? "sock_order" : null;
   if (pl.table === "memories") return pl.type === "INSERT" && r.status === "pending" ? "admin_memory" : null;
@@ -515,6 +543,8 @@ Deno.serve(async (req) => {
       const slug = uniqueSlug(rows ?? [r], r, kind === "owner_studio" ? (y) => y.address : () => "");
       if (to) mail = ownerEntryMail(r, kind === "owner_studio" ? "studio" : "maker", slug, to, !!o?.reviewed_at);
     }
+  } else if (kind === "admin_event_live") {
+    mail = adminEventLiveMail(r, o, await admins());
   } else if (kind === "admin_claim") {
     const who = await emailOf(r.created_by);
     // przekazanie przez „Przekaż edycję” (prośba z „To moje studio”): admin już wie, mail idzie do studia
