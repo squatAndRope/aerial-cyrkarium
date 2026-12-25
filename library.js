@@ -44,6 +44,16 @@ window.LIBRARY = [
     },
   },
   {
+    id: "applied-anatomy", langs: ["en", "pt"],
+    title: "Applied Anatomy of Aerial Arts", by: "Dr. Emily Scherb · The Circus Doc",
+    url: "https://www.thecircusdoc.com/book/",
+    text: {
+      pl: "Anatomia dla aerialistek i aerialistów: jak ciało pracuje w zwisie, odwróceniu i wspinaniu, ćwiczenia wzmacniające i zapobieganie kontuzjom.",
+      en: "Anatomy for aerialists: how the body works when hanging, inverting and climbing, plus strengthening exercises and injury prevention.",
+      uk: "Анатомія для повітряних акробатів: як тіло працює у висі, перевороті та лазінні, силові вправи й запобігання травмам.",
+    },
+  },
+  {
     id: "intro-silks", langs: ["en"],
     title: "Introduction to Aerial Silks", by: "Spin City & Firetoys",
     url: "https://www.firetoys.co.uk/products/introduction-to-aerial-silks",
