@@ -23,8 +23,8 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Unbounded:wght@300;500&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
   <!-- Po każdej zmianie w styles.css, i18n.js albo app.js podbij V we wszystkich trzech miejscach.
-       Ścieżki zaczynają się od /, bo ta sama strona obsługuje też /studios/…, /board/…, /makers/… i /account/ (.htaccess). -->
-  <link rel="stylesheet" href="/styles.css?v=25">
+       Ścieżki zaczynają się od /, bo ta sama strona obsługuje też /studios/…, /board/…, /makers/…, /library/ i /account/ (.htaccess). -->
+  <link rel="stylesheet" href="/styles.css?v=26">
   <link rel="canonical" id="canonical" href="https://aerial.cyrkarium.com/studios/poznan">
   <meta property="og:url" content="https://aerial.cyrkarium.com/studios/poznan">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "name": "Studia aerial: Poznań", "url": "https://aerial.cyrkarium.com/studios/poznan", "numberOfItems": 6, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "AkroSPOT Akrobatyka Poznań Górczyn", "url": "https://aerial.cyrkarium.com/studios/akrospot-akrobatyka-poznan-gorczyn-poznan"}, {"@type": "ListItem", "position": 2, "name": "AZ Dance Company", "url": "https://aerial.cyrkarium.com/studios/az-dance-company-poznan"}, {"@type": "ListItem", "position": 3, "name": "AZ Dance Company - filia Starołęka", "url": "https://aerial.cyrkarium.com/studios/az-dance-company-filia-staroleka-poznan"}, {"@type": "ListItem", "position": 4, "name": "Klub Sportowy AKRO FLY", "url": "https://aerial.cyrkarium.com/studios/klub-sportowy-akro-fly-poznan"}, {"@type": "ListItem", "position": 5, "name": "Pole Flow Dance Studio", "url": "https://aerial.cyrkarium.com/studios/pole-flow-dance-studio-poznan"}, {"@type": "ListItem", "position": 6, "name": "Szkoła Akrobatyki", "url": "https://aerial.cyrkarium.com/studios/szkola-akrobatyki-poznan"}]}</script>
@@ -65,6 +65,7 @@
         <a role="tab" href="/studios/" data-view="studios"><span class="dot dot-map" aria-hidden="true"></span><span data-i="tabStudios"></span></a>
         <a role="tab" href="/board/" data-view="board"><span class="dot dot-mkt" aria-hidden="true"></span><span data-i="tabBoard"></span></a>
         <a role="tab" href="/makers/" data-view="makers"><span class="dot dot-mak" aria-hidden="true"></span><span data-i="tabMakers"></span></a>
+        <a role="tab" href="/library/" data-view="library"><span class="dot dot-lib" aria-hidden="true"></span><span data-i="tabLibrary"></span></a>
       </nav>
     </div>
   </div>
@@ -111,6 +112,11 @@
         <h2 data-i="tileMakers"></h2>
         <p data-i="tileMakersText"></p>
         <span class="tile-cta" data-i="tileMakersCta"></span>
+      </a>
+      <a class="tile t-lib" href="/library/">
+        <h2 data-i="tabLibrary"></h2>
+        <p data-i="tileLibraryText"></p>
+        <span class="tile-cta" data-i="tileLibraryCta"></span>
       </a>
     </div>
   </section>
@@ -210,6 +216,27 @@
     <div class="board" id="maker-grid"></div>
   </section>
 
+  <!-- BIBLIOTEKA (lista w library.js) -->
+  <section id="view-library" class="view lib" hidden>
+    <div class="lead">
+      <div class="lead-text">
+        <h1 data-i="libraryTitle"></h1>
+        <p class="muted" data-i="libraryLede"></p>
+      </div>
+    </div>
+    <div id="library-star"></div>
+    <h2 class="lib-h" data-i="libraryFree"></h2>
+    <div class="board" id="library-free"></div>
+    <h2 class="lib-h" data-i="libraryPaid"></h2>
+    <div class="board" id="library-paid"></div>
+    <p class="muted" data-i="librarySafety"></p>
+    <div class="panel lib-add">
+      <h2 data-i="libraryAddTitle"></h2>
+      <p data-i="libraryAddText"></p>
+      <a class="btn primary" id="library-mail"></a>
+    </div>
+  </section>
+
   <!-- JEDEN PRODUCENT -->
   <section id="view-maker" class="view mak" hidden>
     <div id="maker-box"></div>
@@ -248,8 +275,9 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="/config.js"></script>
-<script src="/i18n.js?v=34"></script>
-<script src="/app.js?v=44"></script>
+<script src="/i18n.js?v=35"></script>
+<script src="/library.js?v=1"></script>
+<script src="/app.js?v=45"></script>
 <!-- śnieg 24.12.2026–1.01.2027, sam się wyłącza; po świętach można usunąć -->
 <script src="/snow.js?v=1" defer></script>
 <!-- statystyki odwiedzin bez cookies (GoatCounter, panel: aerial-cyrkarium.goatcounter.com) -->
