@@ -516,7 +516,7 @@
   // ---------------- 3. Nawigacja ----------------
   // Jedna strona obsługuje wszystkie adresy (reguła w .htaccess kieruje /studios/…, /board/…
   // i /account/ do index.html). Stare polskie ścieżki (/studia/…) przekierowuje .htaccess. Linki wewnątrz przechodzą bez przeładowania (history.pushState).
-  const VIEWS = ["home", "studia", "ogloszenia", "ogloszenie", "dodaj-ogloszenie", "dodaj-studio", "makers", "maker", "dodaj-producenta", "moje", "admin"];
+  const VIEWS = ["home", "studia", "ogloszenia", "ogloszenie", "dodaj-ogloszenie", "dodaj-studio", "makers", "maker", "dodaj-producenta", "library", "moje", "admin"];
   const keep = DEMO ? "?demo=1" : "";
 
   function go(path, replace = false) {
@@ -562,13 +562,14 @@
       else if (parts[1] === "edit") { view = "dodaj-producenta"; id = parts[2] || null; }
       else if (parts[1]) { view = "maker"; id = parts[1]; }
       else view = "makers";
-    } else if (parts[0] === "account") view = "moje";
+    } else if (parts[0] === "library") view = "library";
+    else if (parts[0] === "account") view = "moje";
     else if (parts[0] === "admin") view = "admin";
 
     VIEWS.forEach((v) => { $("view-" + v).hidden = v !== view; });
-    const tab = view.includes("ogloszeni") ? "board" : view.includes("studi") ? "studios" : view.includes("produc") || view.startsWith("maker") ? "makers" : "";
+    const tab = view.includes("ogloszeni") ? "board" : view.includes("studi") ? "studios" : view.includes("produc") || view.startsWith("maker") ? "makers" : view === "library" ? "library" : "";
     document.querySelectorAll(".sections a").forEach((a) => a.setAttribute("aria-selected", String(a.dataset.view === tab)));
-    const titles = { home: t().brand, studia: t().tabStudios, ogloszenia: t().tabBoard, ogloszenie: t().tabBoard, "dodaj-ogloszenie": t().addListing.replace("+ ", ""), "dodaj-studio": t().addStudio.replace("+ ", ""), makers: t().tabMakers, maker: t().tabMakers, "dodaj-producenta": t().addMaker.replace("+ ", ""), moje: t().mine, admin: t().adminTitle };
+    const titles = { home: t().brand, studia: t().tabStudios, ogloszenia: t().tabBoard, ogloszenie: t().tabBoard, "dodaj-ogloszenie": t().addListing.replace("+ ", ""), "dodaj-studio": t().addStudio.replace("+ ", ""), makers: t().tabMakers, maker: t().tabMakers, "dodaj-producenta": t().addMaker.replace("+ ", ""), library: t().tabLibrary, moje: t().mine, admin: t().adminTitle };
     let title = titles[view];
 
     if (view === "home") renderHome();
@@ -596,6 +597,7 @@
       renderMaker(m);
     }
     else if (view === "dodaj-producenta") renderMakerForm(id);
+    else if (view === "library") renderLibrary();
     else if (view === "moje") renderMine();
     else if (view === "admin") renderAdminLogin();
     // adres kanoniczny = bieżąca ścieżka (bez ?demo i #), żeby Google nie dublował stron
@@ -1034,6 +1036,27 @@
   const makerTags = (m) => (m.products || []).map((p) => `<span class="tag">${esc(t().products[p] || p)}</span>`).join("")
     + (m.custom_orders ? `<span class="tag tag-extra">${esc(t().customTag)}</span>` : "")
     + (m.ships_abroad ? `<span class="tag tag-extra">${esc(t().abroadTag)}</span>` : "");
+
+  // Biblioteka: stała lista z library.js (bez bazy)
+  function libraryCard(x) {
+    const langs = x.langs.map((l) => t().libraryLangs[l] || l).join(", ");
+    return `<a class="card lib-card${x.star ? " star" : ""}" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener" data-gc="biblioteka/${esc(x.id)}" data-gct="${esc(x.title)}">
+      <div class="card-top"><span>${esc(langs)}</span><span class="badge${x.free ? " ok" : ""}">${esc(x.free ? t().libraryIsFree : t().libraryIsPaid)}</span></div>
+      <h3>${esc(x.title)}</h3>
+      <span class="small">${esc(x.by)}</span>
+      <p>${esc(x.text[lang] || x.text.pl)}</p>
+      <span class="lib-open">${esc(x.star ? t().libraryRead : t().libraryOpen)} ↗</span>
+    </a>`;
+  }
+  function renderLibrary() {
+    const all = window.LIBRARY || [];
+    $("library-star").innerHTML = all.filter((x) => x.star).map(libraryCard).join("");
+    $("library-free").innerHTML = all.filter((x) => x.free && !x.star).map(libraryCard).join("");
+    $("library-paid").innerHTML = all.filter((x) => !x.free && !x.star).map(libraryCard).join("");
+    const mail = $("library-mail");
+    mail.textContent = t().libraryAddBtn;
+    mail.href = `mailto:${t().claimMail}?subject=${encodeURIComponent(t().libraryMailSubject)}`;
+  }
 
   function renderMakers() {
     const F = state.mfilter;
@@ -1657,7 +1680,7 @@
     const a = e.target.closest("a[href]");
     if (!a || a.target || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     const url = new URL(a.href, location.href);
-    if (url.origin !== location.origin || !/^\/(studios|board|makers|account|admin)?(\/|$)/.test(url.pathname) || url.hash) return;
+    if (url.origin !== location.origin || !/^\/(studios|board|makers|library|account|admin)?(\/|$)/.test(url.pathname) || url.hash) return;
     e.preventDefault();
     go(url.pathname);
   });

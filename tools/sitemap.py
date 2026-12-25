@@ -19,7 +19,7 @@ last_s = max((day(s["updated_at"]) for s in studios), default="2026-11-05")
 last_m = max((day(m["updated_at"]) for m in makers), default="2026-11-05")
 last = max(last_s, last_m)
 urls = [(f"{SITE}/", last, "1.0"), (f"{SITE}/calendar/", last, "0.9"), (f"{SITE}/studios/", last_s, "0.9"),
-        (f"{SITE}/board/", last, "0.7"), (f"{SITE}/makers/", last_m, "0.8"), (f"{SITE}/polityka-prywatnosci.html", "2026-11-09", "0.2")]
+        (f"{SITE}/board/", last, "0.7"), (f"{SITE}/makers/", last_m, "0.8"), (f"{SITE}/library/", "2026-12-25", "0.8"), (f"{SITE}/polityka-prywatnosci.html", "2026-11-09", "0.2")]
 # strony miast (jak na mapie: tylko studia z pinezką)
 for slug, name, rows in cities([s for s in studios if s.get("lat") is not None]):
     urls.append((f"{SITE}/studios/{slug}", max(day(s["updated_at"]) for s in rows), "0.7"))

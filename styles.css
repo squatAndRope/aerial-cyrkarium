@@ -386,3 +386,20 @@ button.link { background: none; border: 0; padding: 0; cursor: pointer; text-dec
 /* licznik odwiedzin na stronie głównej (GoatCounter) */
 .lead p.visits { display: inline-flex; align-items: baseline; gap: 6px; margin: 0; padding: 8px 18px; border-radius: 999px; background: var(--lime); color: var(--lime-ink); font-size: 15px; font-weight: 500; }
 .lead p.visits strong { font: 500 22px/1 var(--font-display); }
+
+/* ---------- Biblioteka ---------- */
+.dot-lib { background: #FFFFFF; box-shadow: inset 0 0 0 3px var(--lilac); }
+.t-lib { grid-column: 1 / -1; background: var(--lime); color: var(--lime-ink); }
+.t-lib .tile-cta { color: var(--lime-ink); }
+.lib-h { font-size: 18px; font-weight: 500; margin-top: 8px; }
+.lib-card { text-decoration: none; color: inherit; }
+.lib-card:hover { border-color: var(--accent); }
+.lib-card p { display: block; overflow: visible; }
+.lib-open { margin-top: auto; padding-top: 6px; color: var(--accent); font-weight: 700; font-size: 14px; }
+.lib-card.star { background: var(--lime); border-color: var(--lime); color: var(--lime-ink); padding: 22px; }
+.lib-card.star h3 { font-family: var(--font-display); font-size: 22px; font-weight: 500; }
+.lib-card.star :is(p, .small, .card-top, .lib-open) { color: inherit; }
+.lib-card.star p { font-size: 15px; max-width: 64ch; }
+.lib-add h2 { font-size: 18px; font-weight: 500; }
+.lib-add p { margin: 0; }
+.lib-add .btn { align-self: flex-start; }
