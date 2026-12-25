@@ -9,31 +9,6 @@ X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:957a2f30-0c5a-44ba-b4a0-c26b9eb12995@aerial.cyrkarium.com
-DTSTAMP:20261119T101227Z
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261026
-SUMMARY:Dana Auguštin - AERIAL SILKS
-DESCRIPTION:Prowadzi: Dana Auguštin\n\nOrganizator: Fundacja Cyrkarium\n\n
- Dwa dni pracy na szarfach z artystką cyrkową z 20-letnim doświadczeniem
-  scenicznym i pedagogicznym. Każdy dzień to trzy połączone moduły: ro
- zgrzewka mikroruchowa\, trening na szarfach i blok techniczny. Dwa różne
-  tematy — dwa różne dni.\n\nSobota 24.10\, 12:30–15:30 — Back Flag
- \nOd przygotowań bazowych po zaawansowane warianty. Różne wejścia w ba
- ck flag\, jego wariacje\, bezpieczna ścieżka do dynamicznych wejść. Pr
- aca nad ustawieniem i kontrolą.\n\nNiedziela 25.10\, 10:00–13:00 — Dy
- namika\nBells\, beats i ich warianty. Organizacja ciała\, zarządzanie mo
- mentem\, efektywne generowanie siły. Progresje\,…\n\nZapisy: https://pr
- etix.eu/cyrkarium/dana-augustin/\n\nSzczegóły: https://aerial.cyrkarium.
- com/calendar/?e=dana-augustin-aerial-silks-957a2f30
-URL:https://aerial.cyrkarium.com/calendar/?e=dana-augustin-aerial-silks-957
- a2f30
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Aerial Dance Studio\, ul. Olbrachta 48/56\, Warszawa
-GEO:52.2297;21.0122
-END:VEVENT
-BEGIN:VEVENT
 UID:3684b432-5ff0-4491-a2bf-3c4f9f7c3f61@aerial.cyrkarium.com
 DTSTAMP:20261207T202808Z
 DTSTART;VALUE=DATE:20261206

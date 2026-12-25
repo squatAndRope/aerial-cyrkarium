@@ -9,49 +9,6 @@ X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:9b1a597f-92c3-4724-8932-7baf31cd953c@aerial.cyrkarium.com
-DTSTAMP:20261023T101729Z
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261026
-SUMMARY:All Stars Point Place
-DESCRIPTION:Organizator: Point Place Wrocław\n\nWarsztaty wszystkich instr
- uktorów Point Place Wrocław \nM.in. Spanset Shapes\, Elbow Rolls\, Dynam
- ika i Splity\n\nZapisy: https://www.facebook.com/share/p/1Byqm8ivjw/?mibex
- tid=wwXIfr\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=all-st
- ars-point-place-9b1a597f
-URL:https://aerial.cyrkarium.com/calendar/?e=all-stars-point-place-9b1a597f
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Point Place\, Wrocław
-GEO:51.1263106;16.9781963
-END:VEVENT
-BEGIN:VEVENT
-UID:d750e2fe-4707-4d6f-8c81-016940e66774@aerial.cyrkarium.com
-DTSTAMP:20261119T101227Z
-DTSTART;VALUE=DATE:20261025
-DTEND;VALUE=DATE:20261026
-SUMMARY:Sesja zdjęciowa jesienna - koło\, szarfa\, flying pole
-DESCRIPTION:Prowadzi: Zuza Libera\n\nOrganizator: Aerial Moon Studio\n\n
- 🗓️ 25.10.2026r. odbędzie się kolejna już\, aerialowa sesja zdjęci
- owa w jesiennym klimacie 📸🍁 \n✨ Tym razem do wyboru będą 3\, a n
- ie 2 sprzęty\, na których będzie można zrobić sobie zdjęcia 📸 \n-
-  koło 💫 \n- szarfa 🎀 \n- latająca rurka\, czyli flying pole 🪄 \
- n\n❗️Jak zawsze\, zapisujemy tylko po 3 osoby na godzinę\, aby każda
-  miała czas na zapozowanie w ulubionych figurach ✨ \n\n🧚🏻‍♀
- ️ Na miejscu będzie doświadczona instruktorka Zuza Libera\, która bę
- dzie Was wspierać na sprzęcie\, pomagać oraz dokręcać w stronę obiek
- tywu tak\, aby każda figura była ujęta z jak najlepszej strony 😍 \n\
- n💰280zł \nW cenie otrzymujecie…\n\nZapisy: https://www.instagram.com
- /marlee.portraits/p/DeJ1BcfCw7q/\n\nSzczegóły: https://aerial.cyrkarium.
- com/calendar/?e=sesja-zdjeciowa-jesienna-kolo-szarfa-flying-pole-d750e2fe
-URL:https://aerial.cyrkarium.com/calendar/?e=sesja-zdjeciowa-jesienna-kolo-
- szarfa-flying-pole-d750e2fe
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
-GEO:51.1263106;16.9781963
-END:VEVENT
-BEGIN:VEVENT
 UID:ff59d66f-a232-4229-97a2-e39dbf7b8de8@aerial.cyrkarium.com
 DTSTAMP:20261119T101227Z
 DTSTART;VALUE=DATE:20261031
