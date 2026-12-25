@@ -20,6 +20,8 @@
 //   • studio_claims UPDATE    → przekazana / odrzucona edycja do osoby proszącej
 //   • sock_orders INSERT      → zamówienie skarpetek z cyrkarium.com: mail do adminów (reply-to kupującego)
 //                               i potwierdzenie do kupującego (kwota, konto, tytuł przelewu)
+//   • workshop_feedback INSERT → opinia po warsztatach z cyrkarium.com/feedback/ do adminów
+//                               (reply-to autora, jeśli podał e-mail)
 //
 // Sekrety (Edge Functions → Secrets), te same co dla „notify”:
 //   RESEND_API_KEY, WEBHOOK_SECRET
@@ -447,11 +449,34 @@ ${en ? "Reference" : "Tytuł"}: <strong>${esc(title)}</strong></td></tr></table>
   return [admin, buyer];
 }
 
+// --- opinia po warsztatach (cyrkarium.com/feedback/) ---------------------
+const FIT: Record<string, string> = { easy: "za łatwy", right: "w sam raz", hard: "za trudny" };
+export function feedbackMail(f: Row, admins: string[]): Mail {
+  const stars = (n: unknown) => n ? "★".repeat(Number(n)) + "☆".repeat(5 - Number(n)) + ` ${n}/5` : "";
+  const who = f.name || "Anonimowo";
+  const parts: [string, string][] = [["Co się podobało", f.liked], ["Co poprawić", f.improve], ["Co następnym razem", f.next_wish]];
+  const event = String(f.event).replace(/\s+/g, " ");
+  return {
+    from: FROM_CYRK,
+    to: admins,
+    reply_to: f.email || undefined,
+    subject: `Opinia ${f.rating}/5: ${event}`,
+    html: layout(p(`Nowa opinia po warsztatach <strong>${esc(event)}</strong>.`) +
+      details([["Ogólnie", stars(f.rating)], ["Prowadzenie", stars(f.rating_teach)], ["Organizacja", stars(f.rating_org)], ["Poziom", FIT[f.level_fit] ?? ""],
+        ["Od", esc(who)], ["E-mail", esc(f.email ?? "")], ["Język", esc(f.lang ?? "")], ["Można cytować", f.can_quote ? "tak" : "nie"]]) +
+      parts.filter(([, v]) => v).map(([k, v]) => p(`<strong>${k}</strong>`, 14) + quote(v)).join("") +
+      p(f.email ? `Odpowiedz na tego maila, a trafi prosto do: ${esc(f.email)}.` : "Autor nie podał adresu, więc na tę opinię nie da się odpowiedzieć.", 13, C.muted) +
+      p("Wszystkie opinie: Supabase, Table Editor → workshop_feedback.", 13, C.muted), true),
+    text: `Opinia ${f.rating}/5: ${event}\nOd: ${who}${f.email ? ` <${f.email}>` : ""}\nProwadzenie: ${f.rating_teach ?? "-"}, organizacja: ${f.rating_org ?? "-"}, poziom: ${FIT[f.level_fit] ?? "-"}\nMożna cytować: ${f.can_quote ? "tak" : "nie"}\n` +
+      parts.filter(([, v]) => v).map(([k, v]) => `\n${k}:\n${v}\n`).join(""),
+  };
+}
+
 // --- kto dostaje maila (czysta funkcja) ---------------------------------
 export type Kind = "message" | "admin_listing_new" | "admin_listing_edited" | "author_listing"
   | "admin_studio_new" | "admin_studio_edited" | "admin_studio_live" | "admin_event_live" | "owner_studio" | "admin_claim"
   | "admin_maker_new" | "admin_maker_edited" | "owner_maker" | "admin_report" | "admin_memory"
-  | "admin_claim_request" | "claim_decision" | "sock_order";
+  | "admin_claim_request" | "claim_decision" | "sock_order" | "feedback";
 export function decide(pl: Payload): Kind | null {
   if (pl.schema !== "public" || !pl.record) return null;
   const r = pl.record, o = pl.old_record;
@@ -466,6 +491,7 @@ export function decide(pl: Payload): Kind | null {
     return pl.type === "UPDATE" && o && r.status === "approved" && r.owner_edited_at && r.owner_edited_at !== o.owner_edited_at ? "admin_event_live" : null;
   }
   if (pl.table === "sock_orders") return pl.type === "INSERT" && r.status === "new" ? "sock_order" : null;
+  if (pl.table === "workshop_feedback") return pl.type === "INSERT" ? "feedback" : null;
   if (pl.table === "memories") return pl.type === "INSERT" && r.status === "pending" ? "admin_memory" : null;
   if (pl.table === "listings") {
     if (pl.type === "INSERT") return r.status === "pending" ? "admin_listing_new" : null;
@@ -564,6 +590,7 @@ Deno.serve(async (req) => {
   else if (kind === "admin_memory") {
     mail = adminMemoryMail(r, await admins(), Deno.env.get("SUPABASE_URL")!);
   }
+  else if (kind === "feedback") mail = feedbackMail(r, await admins());
   let extra: Mail[] = [];
   if (kind === "sock_order") [mail, ...extra] = sockOrderMails(r, await admins());
   const all = [mail, ...extra].filter((m): m is Mail => !!m && m.to.length > 0);
