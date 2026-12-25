@@ -7,7 +7,7 @@
   <url><loc>https://aerial.cyrkarium.com/makers/</loc><lastmod>2026-11-18</lastmod><priority>0.8</priority></url>
   <url><loc>https://aerial.cyrkarium.com/library/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://aerial.cyrkarium.com/polityka-prywatnosci.html</loc><lastmod>2026-11-09</lastmod><priority>0.2</priority></url>
-  <url><loc>https://aerial.cyrkarium.com/studios/wroclaw</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aerial.cyrkarium.com/studios/wroclaw</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/warszawa</loc><lastmod>2026-11-24</lastmod><priority>0.7</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/krakow</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/poznan</loc><lastmod>2026-12-02</lastmod><priority>0.7</priority></url>
@@ -60,7 +60,7 @@
   <url><loc>https://aerial.cyrkarium.com/studios/radziejowice</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/rumia</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/rybnik</loc><lastmod>2026-11-23</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aerial.cyrkarium.com/studios/siechnice</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aerial.cyrkarium.com/studios/siechnice</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/siedlce</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/skoczow</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/starachowice</loc><lastmod>2026-11-08</lastmod><priority>0.7</priority></url>
@@ -70,7 +70,7 @@
   <url><loc>https://aerial.cyrkarium.com/studios/tarnow</loc><lastmod>2026-11-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/torun</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/ustron</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
-  <url><loc>https://aerial.cyrkarium.com/studios/wolsztyn</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
+  <url><loc>https://aerial.cyrkarium.com/studios/wolsztyn</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/zamosc</loc><lastmod>2026-11-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/zgorzelec</loc><lastmod>2026-11-08</lastmod><priority>0.7</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/zabkowice-slaskie</loc><lastmod>2026-11-14</lastmod><priority>0.7</priority></url>
@@ -117,6 +117,7 @@
   <url><loc>https://aerial.cyrkarium.com/studios/fitology-studio-jogi-i-pilatesu-warszawa</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/flamingo-pole-dance-studio-olawa</loc><lastmod>2026-11-20</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/flying-flower-leszno</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aerial.cyrkarium.com/studios/flying-stars-wroclaw</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/flyingyoga-bierun-bierun</loc><lastmod>2026-12-20</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/flyingyoga-laziska-gorne-laziska-gorne</loc><lastmod>2026-12-20</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/flyingyoga-ledziny-ledziny</loc><lastmod>2026-12-20</lastmod><priority>0.6</priority></url>
@@ -151,7 +152,7 @@
   <url><loc>https://aerial.cyrkarium.com/studios/mo-studio-treningu-legionowo</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/move-atelier-brzeg</loc><lastmod>2026-11-21</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/my-gymnastics-koszalin</loc><lastmod>2026-11-08</lastmod><priority>0.6</priority></url>
-  <url><loc>https://aerial.cyrkarium.com/studios/naluno-fitness-natalia-nowak-wolsztyn</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aerial.cyrkarium.com/studios/naluno-fitness-natalia-nowak-wolsztyn</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/nashiart-warszawa</loc><lastmod>2026-11-08</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/next-level-fitness-niepolomice</loc><lastmod>2026-11-11</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/normobaria-eden-radziejowice</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
@@ -170,7 +171,6 @@
   <url><loc>https://aerial.cyrkarium.com/studios/pura-yoga-studio-katowice</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/rachel-active-planet-warszawa</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/real-passion-krakow</loc><lastmod>2026-11-08</lastmod><priority>0.6</priority></url>
-  <url><loc>https://aerial.cyrkarium.com/studios/sekcja-akrobatyki-powietrznej-wroclaw</loc><lastmod>2026-11-08</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/selene-pole-aerial-studio-jelcz-laskowice</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/skyenergy-swinoujscie</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/skypole-aerial-studio-pszczolki</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
@@ -200,8 +200,8 @@
   <url><loc>https://aerial.cyrkarium.com/studios/vertykalna-buforowa-wroclaw</loc><lastmod>2026-11-15</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/vertykalna-miedzyleska-wroclaw</loc><lastmod>2026-11-15</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/vertykalna-kids-nyska-wroclaw</loc><lastmod>2026-11-15</lastmod><priority>0.6</priority></url>
-  <url><loc>https://aerial.cyrkarium.com/studios/white-swan-studio-tanca-i-akrobatyki-powietrznej-wroclaw</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
-  <url><loc>https://aerial.cyrkarium.com/studios/white-swan-studio-tanca-i-akrobatyki-powietrznej-siechnice</loc><lastmod>2026-11-09</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aerial.cyrkarium.com/studios/white-swan-studio-tanca-i-akrobatyki-powietrznej-wroclaw</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://aerial.cyrkarium.com/studios/white-swan-studio-tanca-i-akrobatyki-powietrznej-siechnice</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/zodiak-aerial-dance-studio-szczecin</loc><lastmod>2026-11-11</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/studios/zuzu-spot-warszawa</loc><lastmod>2026-11-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://aerial.cyrkarium.com/makers/flying-rose-lodz</loc><lastmod>2026-11-05</lastmod><priority>0.6</priority></url>
