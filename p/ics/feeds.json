@@ -4,7 +4,7 @@
   "group": "all",
   "value": "",
   "label": "Wszystkie wydarzenia",
-  "count": 69,
+  "count": 71,
   "url": "https://aerial.cyrkarium.com/calendar/feed/all.ics"
  },
  {
@@ -12,7 +12,7 @@
   "group": "all",
   "value": "abroad",
   "label": "Za granicą",
-  "count": 17,
+  "count": 22,
   "url": "https://aerial.cyrkarium.com/calendar/feed/abroad.ics"
  },
  {
@@ -28,7 +28,7 @@
   "group": "type",
   "value": "workshop",
   "label": "Warsztaty",
-  "count": 12,
+  "count": 13,
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-workshop.ics"
  },
  {
@@ -52,7 +52,7 @@
   "group": "type",
   "value": "camp",
   "label": "Obozy i intensywy",
-  "count": 17,
+  "count": 18,
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-camp.ics"
  },
  {
@@ -60,7 +60,7 @@
   "group": "disc",
   "value": "hoop",
   "label": "Koło",
-  "count": 39,
+  "count": 40,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hoop.ics"
  },
  {
@@ -68,7 +68,7 @@
   "group": "disc",
   "value": "silks",
   "label": "Szarfy",
-  "count": 39,
+  "count": 40,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-silks.ics"
  },
  {
@@ -92,7 +92,7 @@
   "group": "disc",
   "value": "trapeze",
   "label": "Trapez",
-  "count": 6,
+  "count": 7,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-trapeze.ics"
  },
  {
@@ -212,7 +212,7 @@
   "group": "city",
   "value": "Lublin",
   "label": "Lublin",
-  "count": 1,
+  "count": 2,
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-lublin.ics"
  },
  {
@@ -252,7 +252,7 @@
   "group": "city",
   "value": "Poznań",
   "label": "Poznań",
-  "count": 2,
+  "count": 3,
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-poznan.ics"
  },
  {

@@ -78,6 +78,46 @@ LOCATION:Flying Fantastic Peckham\, 1 Bellenden Road\, Londyn\, GB
 GEO:51.4690011;-0.0728267
 END:VEVENT
 BEGIN:VEVENT
+UID:89cea94a-db82-495c-aed5-34ae05189799@aerial.cyrkarium.com
+DTSTAMP:20261226T073643Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Elite Aerial Champs 2027
+DESCRIPTION:Organizator: Elite Pole Champs\n\nFinał na żywo zawodów aeri
+ al pod Londynem: koło i hamak jednopunktowy (oraz flying pole). Start od 
+ 10 lat\, kategorie dla juniorów\, amatorów\, półzawodowców i zawodowc
+ ów. Zgłoszenia wideo są zamknięte\, ale organizator ma jeszcze pojedyn
+ cze wolne miejsca w finale: trzeba do niego napisać.\n\nZapisy: https://e
+ litepolechamps.com/aerialchampionships\n\nSzczegóły: https://aerial.cyrk
+ arium.com/calendar/?e=elite-aerial-champs-2027-89cea94a
+URL:https://aerial.cyrkarium.com/calendar/?e=elite-aerial-champs-2027-89cea
+ 94a
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:XPOLE Academy\, Potters Bar\, GB
+GEO:51.7057324;-0.2030316
+END:VEVENT
+BEGIN:VEVENT
+UID:b1511671-6efe-4d5b-8bff-5b0b1368f0b1@aerial.cyrkarium.com
+DTSTAMP:20261226T073643Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:OriginAria Festival 2027
+DESCRIPTION:Organizator: OriginAria Festival\n\nTrzydniowy festiwal w Moden
+ ie: akrobatyka powietrzna i pole dance\, a do tego stanie na rękach\, tan
+ iec\, trening i stretching. Plan układasz samodzielnie z pojedynczych lek
+ cji\, które można filtrować według dyscypliny i poziomu. Cena zależy 
+ od wybranych zajęć.\n\nZapisy: https://www.originariafestival.com\n\nSzc
+ zegóły: https://aerial.cyrkarium.com/calendar/?e=originaria-festival-202
+ 7-b1511671
+URL:https://aerial.cyrkarium.com/calendar/?e=originaria-festival-2027-b1511
+ 671
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Female Arts Studio\, Via Pico della Mirandola 40/e\, Modena\, IT
+GEO:44.656132;10.9264155
+END:VEVENT
+BEGIN:VEVENT
 UID:27ad02a1-675d-41ff-898d-1cfa794bb4d0@aerial.cyrkarium.com
 DTSTAMP:20261221T185919Z
 DTSTART;VALUE=DATE:20270227
@@ -263,6 +303,27 @@ LOCATION:Jacksons Lane\, 269A Archway Rd\, Londyn\, GB
 GEO:51.5765908;-0.1453704
 END:VEVENT
 BEGIN:VEVENT
+UID:aef0194a-eaa0-478c-8ea8-3215b92713b2@aerial.cyrkarium.com
+DTSTAMP:20261226T073643Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270611
+SUMMARY:U Can Fly Aerial Retreat Kalamata 2027 · sesja 1
+DESCRIPTION:Organizator: U Can Fly / Orbsoul\n\nTydzień z szarfami i kołe
+ m nad morzem w Grecji. Prowadzi Sasha Selenkova\, mistrzyni świata w gimn
+ astyce powietrznej. W programie dynamika\, zrzuty i stretching\, a także 
+ rejs\, wycieczki i sesja zdjęciowa. Dwie grupy: początkująca i zaawanso
+ wana\, ale w obu trzeba umieć się wspinać i odwracać. Cena 1950 € ob
+ ejmuje nocleg i posiłki\, bez przelotu.\n\nZapisy: https://www.orbsoul.co
+ m/pages/aerial-retreat-greece\n\nSzczegóły: https://aerial.cyrkarium.com
+ /calendar/?e=u-can-fly-aerial-retreat-kalamata-2027-sesja-1-aef0194a
+URL:https://aerial.cyrkarium.com/calendar/?e=u-can-fly-aerial-retreat-kalam
+ ata-2027-sesja-1-aef0194a
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Kalamata\, GR
+GEO:37.0372714;22.110707
+END:VEVENT
+BEGIN:VEVENT
 UID:3e17b964-f1ef-48e4-97ff-81dc6ac07963@aerial.cyrkarium.com
 DTSTAMP:20261221T185919Z
 DTSTART;VALUE=DATE:20270619
@@ -282,6 +343,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Kalamata Seaside Indoor Stadium\, Kalamata\, GR
 GEO:37.0372714;22.110707
+END:VEVENT
+BEGIN:VEVENT
+UID:7be0e2ed-e896-43dd-b0ac-8ca93111226e@aerial.cyrkarium.com
+DTSTAMP:20261226T073643Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270822
+SUMMARY:Aerial Cruise Croatia 2027 · akrobatyka na jachcie
+DESCRIPTION:Organizator: Aerial Cruise Croatia\n\nTydzień na jachcie wśr
+ ód chorwackich wysp i ponad 20 godzin treningu nad morzem: szarfy\, hamak
+  i siatka. Najwyżej 14 osób. Trzeba umieć pływać\, wspinać się i ut
+ rzymać kilka minut w powietrzu. Cena 2190 € obejmuje miejsce w dwuosobo
+ wej kabinie\, jedzenie na pokładzie i dwa warsztaty\; cztery kolacje na l
+ ądzie i dojazd osobno. Na drugi termin\, 21–28 sierpnia\, jest lista re
+ zerwowa.\n\nZapisy: https://www.aerialcruisecroatia.com/\n\nSzczegóły: h
+ ttps://aerial.cyrkarium.com/calendar/?e=aerial-cruise-croatia-2027-akrobat
+ yka-na-jachcie-7be0e2ed
+URL:https://aerial.cyrkarium.com/calendar/?e=aerial-cruise-croatia-2027-akr
+ obatyka-na-jachcie-7be0e2ed
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Sukošan\, HR
+GEO:44.0533321;15.3271133
 END:VEVENT
 BEGIN:VEVENT
 UID:c140e761-46a3-42ba-9c29-72272ef661e3@aerial.cyrkarium.com
@@ -309,6 +392,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Oasi Sorgente\, Montecampano\, Amelia\, IT
 GEO:42.5138324;12.428818
+END:VEVENT
+BEGIN:VEVENT
+UID:87da8e61-7171-4ba6-a847-2f1918a980e5@aerial.cyrkarium.com
+DTSTAMP:20261226T073643Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270911
+SUMMARY:U Can Fly Aerial Retreat Kalamata 2027 · sesja 2
+DESCRIPTION:Organizator: U Can Fly / Orbsoul\n\nWrześniowy tydzień z szar
+ fami i kołem nad morzem w Grecji. Prowadzi Sasha Selenkova\, mistrzyni ś
+ wiata w gimnastyce powietrznej. W programie dynamika\, zrzuty i stretching
+ \, a także rejs\, wycieczki i sesja zdjęciowa. Dwie grupy: początkując
+ a i zaawansowana\, ale w obu trzeba umieć się wspinać i odwracać. Cena
+  1950 € obejmuje nocleg i posiłki\, bez przelotu.\n\nZapisy: https://ww
+ w.orbsoul.com/pages/aerial-retreat-greece\n\nSzczegóły: https://aerial.c
+ yrkarium.com/calendar/?e=u-can-fly-aerial-retreat-kalamata-2027-sesja-2-87
+ da8e61
+URL:https://aerial.cyrkarium.com/calendar/?e=u-can-fly-aerial-retreat-kalam
+ ata-2027-sesja-2-87da8e61
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Kalamata\, GR
+GEO:37.0372714;22.110707
 END:VEVENT
 BEGIN:VEVENT
 UID:5cd7a919-cb00-47db-a093-6aefc9a6d82c@aerial.cyrkarium.com

@@ -100,6 +100,28 @@ LOCATION:Poznań
 GEO:52.4006632;16.9197326
 END:VEVENT
 BEGIN:VEVENT
+UID:c282fda0-99e9-4140-af91-6676ffd21f05@aerial.cyrkarium.com
+DTSTAMP:20261226T073643Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270220
+SUMMARY:Ferie w krainie Królowej Śniegu · taniec\, akrobatyka i aerial
+DESCRIPTION:Organizator: Szkoła Baletowa Anny Niedźwiedź\n\nPółkolonie
+  dla dzieci w wieku 6–13 lat: taniec\, warsztaty akrobatyczne i aerial\,
+  kulisy teatru\, makijaż sceniczny i przygotowanie własnego występu. Za
+ jęcia 9:00–15:00\, opieka 8:00–16:00\, w cenie obiad i ubezpieczenie.
+  Cena 990 zł\, dla uczniów szkoły 940 zł\, drugie dziecko z rodzeństw
+ a 50 zł taniej. Bezzwrotna wpłata rezerwacyjna 300 zł.\n\nZapisy: https
+ ://szkolabaletowa.poznan.pl/ferie-w-krainie-krolowej-sniegu\n\nSzczegóły
+ : https://aerial.cyrkarium.com/calendar/?e=ferie-w-krainie-krolowej-sniegu
+ -taniec-akrobatyka-c282fda0
+URL:https://aerial.cyrkarium.com/calendar/?e=ferie-w-krainie-krolowej-snieg
+ u-taniec-akrobatyka-c282fda0
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:ul. Petera Mansfelda 4\, wejście A\, Poznań
+GEO:52.4131214;16.9076415
+END:VEVENT
+BEGIN:VEVENT
 UID:935f71c8-cfb9-4dfe-8b0d-cf445095f8c3@aerial.cyrkarium.com
 DTSTAMP:20261121T163106Z
 DTSTART;VALUE=DATE:20270619

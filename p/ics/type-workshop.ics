@@ -638,6 +638,27 @@ LOCATION:Studio Miłe\, ul. Wiadukt 5/H4\, 15-001 Białystok\, Białystok
 GEO:53.132398;23.1591679
 END:VEVENT
 BEGIN:VEVENT
+UID:dc5b5602-7d13-4928-8249-972845c1fd38@aerial.cyrkarium.com
+DTSTAMP:20261226T073643Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:Ferie w powietrzu w Akademii Sztukmistrzów
+DESCRIPTION:Organizator: Fundacja Sztukmistrze\n\nPięć popołudni z akrob
+ atyką powietrzną dla dzieci: szarfy\, koła i trapezy. Grupa 9–12 lat 
+ ćwiczy w godz. 16:00–17:30\, grupa 6–8 lat 17:40–19:10. Cena 300 z
+ ł za cały cykl. Grupy do 12 osób\, zajęcia ruszają od 8 zapisanych. M
+ iejsce gwarantuje wpłata zaliczki.\n\nZapisy: https://sztukmistrze.pl/fer
+ ie-w-powietrzu-w-akademii-sztukmistrzow/\n\nSzczegóły: https://aerial.cy
+ rkarium.com/calendar/?e=ferie-w-powietrzu-w-akademii-sztukmistrzow-dc5b560
+ 2
+URL:https://aerial.cyrkarium.com/calendar/?e=ferie-w-powietrzu-w-akademii-s
+ ztukmistrzow-dc5b5602
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Centrum Spotkania Kultur\, Sala Baletowa (II piętro)\, Lublin
+GEO:51.246669;22.5483886
+END:VEVENT
+BEGIN:VEVENT
 UID:214424dd-392e-4976-aa20-d99917f80f8f@aerial.cyrkarium.com
 DTSTAMP:20261119T101227Z
 DTSTART;VALUE=DATE:20270207

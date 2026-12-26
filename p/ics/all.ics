@@ -1425,6 +1425,27 @@ LOCATION:FLY SCHOOL\, ul. Zawiszy 14 (też ul. Sokołowska 9 i Łomianki)\,
 GEO:52.2439833;20.9628238
 END:VEVENT
 BEGIN:VEVENT
+UID:dc5b5602-7d13-4928-8249-972845c1fd38@aerial.cyrkarium.com
+DTSTAMP:20261226T073643Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:Ferie w powietrzu w Akademii Sztukmistrzów
+DESCRIPTION:Organizator: Fundacja Sztukmistrze\n\nPięć popołudni z akrob
+ atyką powietrzną dla dzieci: szarfy\, koła i trapezy. Grupa 9–12 lat 
+ ćwiczy w godz. 16:00–17:30\, grupa 6–8 lat 17:40–19:10. Cena 300 z
+ ł za cały cykl. Grupy do 12 osób\, zajęcia ruszają od 8 zapisanych. M
+ iejsce gwarantuje wpłata zaliczki.\n\nZapisy: https://sztukmistrze.pl/fer
+ ie-w-powietrzu-w-akademii-sztukmistrzow/\n\nSzczegóły: https://aerial.cy
+ rkarium.com/calendar/?e=ferie-w-powietrzu-w-akademii-sztukmistrzow-dc5b560
+ 2
+URL:https://aerial.cyrkarium.com/calendar/?e=ferie-w-powietrzu-w-akademii-s
+ ztukmistrzow-dc5b5602
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Centrum Spotkania Kultur\, Sala Baletowa (II piętro)\, Lublin
+GEO:51.246669;22.5483886
+END:VEVENT
+BEGIN:VEVENT
 UID:503af2df-2dfe-4d2f-93d5-bcf39d80233e@aerial.cyrkarium.com
 DTSTAMP:20261114T193522Z
 DTSTART;VALUE=DATE:20270206
@@ -1581,6 +1602,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Cyrk Zodiak\, ul. Jodłowa 25\, Szczecin
 GEO:53.4307088;14.5074919
+END:VEVENT
+BEGIN:VEVENT
+UID:c282fda0-99e9-4140-af91-6676ffd21f05@aerial.cyrkarium.com
+DTSTAMP:20261226T073643Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270220
+SUMMARY:Ferie w krainie Królowej Śniegu · taniec\, akrobatyka i aerial
+DESCRIPTION:Organizator: Szkoła Baletowa Anny Niedźwiedź\n\nPółkolonie
+  dla dzieci w wieku 6–13 lat: taniec\, warsztaty akrobatyczne i aerial\,
+  kulisy teatru\, makijaż sceniczny i przygotowanie własnego występu. Za
+ jęcia 9:00–15:00\, opieka 8:00–16:00\, w cenie obiad i ubezpieczenie.
+  Cena 990 zł\, dla uczniów szkoły 940 zł\, drugie dziecko z rodzeństw
+ a 50 zł taniej. Bezzwrotna wpłata rezerwacyjna 300 zł.\n\nZapisy: https
+ ://szkolabaletowa.poznan.pl/ferie-w-krainie-krolowej-sniegu\n\nSzczegóły
+ : https://aerial.cyrkarium.com/calendar/?e=ferie-w-krainie-krolowej-sniegu
+ -taniec-akrobatyka-c282fda0
+URL:https://aerial.cyrkarium.com/calendar/?e=ferie-w-krainie-krolowej-snieg
+ u-taniec-akrobatyka-c282fda0
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:ul. Petera Mansfelda 4\, wejście A\, Poznań
+GEO:52.4131214;16.9076415
 END:VEVENT
 BEGIN:VEVENT
 UID:9fc93a40-fd24-4336-ae65-8b9716314cc5@aerial.cyrkarium.com
