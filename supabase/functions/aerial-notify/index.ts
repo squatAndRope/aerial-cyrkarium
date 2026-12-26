@@ -22,6 +22,7 @@
 //                               i potwierdzenie do kupującego (kwota, konto, tytuł przelewu)
 //   • workshop_feedback INSERT → opinia po warsztatach z cyrkarium.com/feedback/ do adminów
 //                               (reply-to autora, jeśli podał e-mail)
+//   • workshop_ideas INSERT   → propozycja warsztatu („Kogo zaprosić do Polski?” na cyrkarium.com) do adminów
 //
 // Sekrety (Edge Functions → Secrets), te same co dla „notify”:
 //   RESEND_API_KEY, WEBHOOK_SECRET
@@ -472,11 +473,29 @@ export function feedbackMail(f: Row, admins: string[]): Mail {
   };
 }
 
+// --- propozycja warsztatu (cyrkarium.com, „Kogo zaprosić do Polski?”) ----
+const IDEA_LEVEL: Record<string, string> = { beginner: "początkujący", intermediate: "średni", advanced: "zaawansowany" };
+export function ideaMail(i: Row, admins: string[]): Mail {
+  const idea = String(i.idea).replace(/\s+/g, " ").trim();
+  const level = IDEA_LEVEL[i.level] ?? "";
+  return {
+    from: FROM_CYRK,
+    to: admins,
+    reply_to: i.email || undefined,
+    subject: `Kogo zaprosić: ${idea.length > 80 ? idea.slice(0, 79) + "…" : idea}`,
+    html: layout(p("Nowa propozycja warsztatu:") + quote(idea) +
+      details([["Miasto", esc(i.city ?? "")], ["Poziom", level], ["E-mail", esc(i.email ?? "")], ["Język", esc(i.lang ?? "")]]) +
+      p(i.email ? "Adres jest tylko po to, żeby dać znać, gdy ten warsztat powstanie. Nie dopisuj go do newslettera." : "Bez adresu e-mail, więc nie da się odpowiedzieć.", 13, C.muted) +
+      p("Wszystkie propozycje: Supabase, Table Editor → workshop_ideas.", 13, C.muted), true),
+    text: `Nowa propozycja warsztatu: ${idea}\nMiasto: ${i.city || "-"}\nPoziom: ${level || "-"}\nE-mail: ${i.email || "-"}${i.email ? " (tylko do wiadomości, że ten warsztat powstał)" : ""}\n`,
+  };
+}
+
 // --- kto dostaje maila (czysta funkcja) ---------------------------------
 export type Kind = "message" | "admin_listing_new" | "admin_listing_edited" | "author_listing"
   | "admin_studio_new" | "admin_studio_edited" | "admin_studio_live" | "admin_event_live" | "owner_studio" | "admin_claim"
   | "admin_maker_new" | "admin_maker_edited" | "owner_maker" | "admin_report" | "admin_memory"
-  | "admin_claim_request" | "claim_decision" | "sock_order" | "feedback";
+  | "admin_claim_request" | "claim_decision" | "sock_order" | "feedback" | "idea";
 export function decide(pl: Payload): Kind | null {
   if (pl.schema !== "public" || !pl.record) return null;
   const r = pl.record, o = pl.old_record;
@@ -492,6 +511,7 @@ export function decide(pl: Payload): Kind | null {
   }
   if (pl.table === "sock_orders") return pl.type === "INSERT" && r.status === "new" ? "sock_order" : null;
   if (pl.table === "workshop_feedback") return pl.type === "INSERT" ? "feedback" : null;
+  if (pl.table === "workshop_ideas") return pl.type === "INSERT" ? "idea" : null;
   if (pl.table === "memories") return pl.type === "INSERT" && r.status === "pending" ? "admin_memory" : null;
   if (pl.table === "listings") {
     if (pl.type === "INSERT") return r.status === "pending" ? "admin_listing_new" : null;
@@ -591,6 +611,7 @@ Deno.serve(async (req) => {
     mail = adminMemoryMail(r, await admins(), Deno.env.get("SUPABASE_URL")!);
   }
   else if (kind === "feedback") mail = feedbackMail(r, await admins());
+  else if (kind === "idea") mail = ideaMail(r, await admins());
   let extra: Mail[] = [];
   if (kind === "sock_order") [mail, ...extra] = sockOrderMails(r, await admins());
   const all = [mail, ...extra].filter((m): m is Mail => !!m && m.to.length > 0);
