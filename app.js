@@ -611,7 +611,7 @@
     let canon = $("canonical");
     if (!canon) { canon = document.createElement("link"); canon.rel = "canonical"; canon.id = "canonical"; document.head.appendChild(canon); }
     canon.href = "https://aerial.cyrkarium.com" + location.pathname;
-    document.title = view === "home" ? `${t().brand} · Fundacja Cyrkarium` : `${title} · ${t().brand}`;
+    document.title = !id && t().pageTitles?.[view] ? t().pageTitles[view] : view === "home" ? `${t().brand} · Fundacja Cyrkarium` : `${title} · ${t().brand}`;
     countView();
   }
 

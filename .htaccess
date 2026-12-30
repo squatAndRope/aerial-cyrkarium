@@ -29,6 +29,11 @@ RewriteEngine On
 # ale z nazwą, opisem i obrazkiem w nagłówku, żeby podgląd linku i Google widziały konkretne studio.
 RewriteCond %{DOCUMENT_ROOT}/p/$1.html -f
 RewriteRule ^((?:studios|makers)/[a-z0-9-]+)/?$ /p/$1.html [L]
+# Strony główne działów z treścią w samym HTML (p/hub/…); gdy pliku brak, działa zwykły index.html
+RewriteCond %{DOCUMENT_ROOT}/p/hub/home.html -f
+RewriteRule ^$ /p/hub/home.html [L]
+RewriteCond %{DOCUMENT_ROOT}/p/hub/$1.html -f
+RewriteRule ^(studios|board|makers|library)/?$ /p/hub/$1.html [L]
 # Link do wydarzenia: /calendar/?e=<tytuł>-<id> → gotowa strona z podglądem (adres w pasku się nie zmienia;
 # względne ścieżki kalendarza działają, bo strona jest podawana pod /calendar/)
 RewriteCond %{QUERY_STRING} (?:^|&)e=([a-z0-9-]+)
@@ -38,6 +43,9 @@ RewriteRule ^calendar/?$ /p/events/%1.html [L]
 RewriteCond %{QUERY_STRING} (?:^|&)with=([a-z0-9-]+)
 RewriteCond %{DOCUMENT_ROOT}/p/people/%1.html -f
 RewriteRule ^calendar/?$ /p/people/%1.html [L]
+# Sam kalendarz (także stare linki do wydarzeń, których strona już zniknęła)
+RewriteCond %{DOCUMENT_ROOT}/p/hub/calendar.html -f
+RewriteRule ^calendar/$ /p/hub/calendar.html [L]
 # Kalendarz do subskrypcji (tools/ics.py): /calendar/feed/<plik>.ics → p/ics/<plik>.ics
 RewriteRule ^calendar/feed/([a-z0-9-]+\.ics)$ /p/ics/$1 [L]
 <IfModule mod_mime.c>

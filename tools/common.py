@@ -52,3 +52,24 @@ def studio_slug(rows, s):
 
 def maker_slug(rows, m):
     return unique(rows, m, lambda y: "")
+
+
+# ---- co pokazujemy w wyszukiwarkach (mapa strony i znacznik noindex korzystają z tych samych reguł) ----
+# Bardzo krótkie strony i strony, które tylko powtarzają inną, dostają noindex i nie trafiają do mapy strony.
+# Na stronie widać je normalnie. Gdy przybędzie treści, przy następnym odświeżeniu same wracają do Google.
+MIN_WORDS = 8
+
+
+def studio_indexed(s):
+    """Profil potwierdzony przez studio albo z opisem na co najmniej MIN_WORDS słów."""
+    return bool(s.get("verified")) or len(re.findall(r"\w+", s.get("description") or "")) >= MIN_WORDS
+
+
+def city_indexed(rows):
+    """Strona miasta z jednym studiem powtarza profil tego studia."""
+    return len(rows) >= 2
+
+
+def person_indexed(n_events):
+    """Strona osoby z jednym wydarzeniem powtarza stronę tego wydarzenia."""
+    return n_events >= 2

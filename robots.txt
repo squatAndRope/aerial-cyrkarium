@@ -3,6 +3,7 @@ Allow: /
 Disallow: /account/
 Disallow: /p/studios/
 Disallow: /p/makers/
+Disallow: /p/hub/
 Disallow: /admin
 Disallow: /studios/add/
 Disallow: /studios/edit/

@@ -19,6 +19,14 @@ window.AC_TEXTS = {
     privacy: "Polityka prywatności",
 
     // strona główna
+    // tytuły kart i wyników w Google; te same co w tools/prerender.py (strony główne działów)
+    pageTitles: {
+      home: "Aerial w Polsce: studia, warsztaty i zawody · Fundacja Cyrkarium",
+      studia: "Studia aerial w Polsce: mapa i lista miast · Aerial w Polsce",
+      ogloszenia: "Ogłoszenia aerial: sprzęt, partnerzy, sale · Aerial w Polsce",
+      makers: "Polscy producenci sprzętu aerial · Aerial w Polsce",
+      library: "Biblioteka aerial: przewodniki i książki · Aerial w Polsce",
+    },
     homeTitle: "Wszystko o aerialu w Polsce",
     homeAbroad: "+ {n} za granicą",
     homeVisits: {"one": "Zajrzeliście do nas już {n} raz", "few": "Zajrzeliście do nas już {n} razy", "many": "Zajrzeliście do nas już {n} razy", "other": "Zajrzeliście do nas już {n} razy"}, // licznik GoatCounter (aerial-cyrkarium), {n} = liczba odwiedzin

@@ -5,6 +5,9 @@
 #                                                 adresem kanonicznym i danymi dla Google w nagłówku
 #   p/og/studios/<slug>.jpg, p/og/makers/<slug>.jpg  obrazek podglądu 1200×630 (logo albo pierwsza litera)
 #   p/events/<…>.html, p/people/<slug>.html       wydarzenia i prowadzący (podawane pod /calendar/?e= i ?with=)
+#   p/hub/<…>.html                                strona główna, Studia, Kalendarz, Ogłoszenia, Producenci, Biblioteka
+#                                                 z tytułem i treścią w samym HTML
+# Najkrótsze strony dostają noindex (reguły w common.py).
 # .htaccess podaje te pliki pod zwykłymi adresami (/studios/<slug>), a strona działa dalej
 # tak samo, bo to ten sam index.html. Pliki usuniętych wpisów są kasowane.
 #
@@ -12,7 +15,7 @@
 # i po każdej zmianie strony. Ręcznie:  python3 tools/prerender.py   (potrzebny Pillow)
 import html, io, json, re, urllib.request
 from PIL import Image, ImageDraw, ImageFont, ImageOps
-from common import ROOT, SITE, URL, get, studio_slug, maker_slug, cities, slugify
+from common import ROOT, SITE, URL, get, studio_slug, maker_slug, cities, slugify, studio_indexed, city_indexed, person_indexed
 
 OUT = ROOT / "p"
 FONTS = ROOT / "tools" / "fonts"
@@ -167,7 +170,7 @@ def text_block(t):
     return "".join(f"<p>{esc(x)}</p>" for x in re.split(r"\n\s*\n|\n", t) if x.strip())
 
 
-def page(title, desc, url, image, alt, ld, template=None, body=""):
+def page(title, desc, url, image, alt, ld, template=None, body="", index=True, before="<body>"):
     e = lambda s: html.escape(s, quote=True)
     h = template or TEMPLATE
     subs = [
@@ -187,14 +190,14 @@ def page(title, desc, url, image, alt, ld, template=None, body=""):
             h = h.replace("</head>", f'  <meta property="og:image:alt" content="{e(alt)}">\n</head>', 1)
             continue
         assert n == 1, pat
-    extra = ("" if template else f'  <link rel="canonical" id="canonical" href="{e(url)}">\n'
+    extra = ("" if index else '  <meta name="robots" content="noindex, follow">\n') + ("" if template else f'  <link rel="canonical" id="canonical" href="{e(url)}">\n'
              f'  <meta property="og:url" content="{e(url)}">\n') + (
              f'  <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>\n'
              "  <!-- wygenerowane przez tools/prerender.py, nie edytuj ręcznie -->\n")
     h = h.replace("</head>", extra + "</head>", 1)
     if body:
-        assert h.count("<body>") == 1
-        h = h.replace("<body>", "<body>\n" + body, 1)
+        assert h.count(before) == 1, before
+        h = h.replace(before, "<body>\n" + body if before == "<body>" else body + before, 1)
     return h.encode()
 
 
@@ -203,7 +206,7 @@ def links(*urls):
 
 
 changed = 0
-studios = get("studios", "id,name,city,address,lat,lng,disciplines,description,website_url,instagram_url,facebook_url,logo_path")
+studios = get("studios", "id,name,city,address,lat,lng,disciplines,description,website_url,instagram_url,facebook_url,logo_path,verified")
 city_of = {s["id"]: (cslug, cname) for cslug, cname, rows in cities([s for s in studios if s.get("lat") is not None]) for s in rows}
 for s in studios:
     slug = studio_slug(studios, s)
@@ -234,7 +237,7 @@ for s in studios:
                                        a("/studios/", "Mapa studiów aerial w Polsce")] if x) + "</p>",
     ])
     changed += write(OUT / "studios" / f"{slug}.html",
-                     page(f"{s['name']} · {s['city']} · Aerial w Polsce", desc, url, img, f"{s['name']}, {line2}", ld, body=body))
+                     page(f"{s['name']} · {s['city']} · Aerial w Polsce", desc, url, img, f"{s['name']}, {line2}", ld, body=body, index=studio_indexed(s)))
 
 # strony miast: /studios/krakow
 def plural_pl(n, one, few, many):
@@ -272,7 +275,7 @@ for cslug, cname, rows in cities([s for s in studios if s.get("lat") is not None
         f"<p>{a('/studios/', 'Mapa studiów aerial w Polsce')} · {a('/calendar/', 'Kalendarz wydarzeń aerial')}</p>",
     ])
     changed += write(OUT / "studios" / f"{cslug}.html",
-                     page(f"Studia aerial: {cname} ({n}) · Aerial w Polsce", desc, url, img, f"{cname}: {count}", ld, body=body))
+                     page(f"Studia aerial: {cname} ({n}) · Aerial w Polsce", desc, url, img, f"{cname}: {count}", ld, body=body, index=city_indexed(rows)))
 
 # wydarzenia z kalendarza: /calendar/?e=<tytuł>-<id8> (.htaccess podaje p/events/<to samo>.html)
 import datetime
@@ -376,7 +379,7 @@ for key, person in people.items():
         f"<p>{a('/calendar/', 'Kalendarz wydarzeń aerial')} · {a('/studios/', 'Mapa studiów aerial')}</p>",
     ])
     changed += write(OUT / "people" / f"{key}.html",
-                     page(f"{name} · warsztaty aerial · Aerial w Polsce", desc, url, img, f"{name}, {line2}", ld, CAL_TEMPLATE, body))
+                     page(f"{name} · warsztaty aerial · Aerial w Polsce", desc, url, img, f"{name}, {line2}", ld, CAL_TEMPLATE, body, index=person_indexed(n)))
 
 makers = get("makers", "id,name,city,products,description,website_url,shop_url,instagram_url,facebook_url,logo_path")
 for m in makers:
@@ -403,6 +406,71 @@ for m in makers:
     ])
     changed += write(OUT / "makers" / f"{slug}.html",
                      page(f"{m['name']} · {m['city']} · Aerial w Polsce", desc, url, img, f"{m['name']}, {line2}", ld, body=body))
+
+# strony główne działów: ten sam index.html, ale z własnym tytułem, opisem i treścią w samym HTML.
+# Tytuły są też w i18n.js (pageTitles), bo aplikacja ustawia je ponownie po starcie.
+OG = f"{SITE}/assets/og-image.jpg"
+HOME_MARK, CAL_MARK = "  <!-- STRONA GŁÓWNA -->", '  <section class="intro cal-intro"'
+
+
+def event_li(e):
+    param = "-".join(x for x in [slugify(e["title"] or "")[:50].rstrip("-"), e["id"][:8]] if x)
+    return f'<li>{a(f"/calendar/?e={param}", e["title"])} · {esc(" · ".join(x for x in [when(e["date_start"], e.get("date_end")), e.get("city")] if x))}</li>'
+
+
+def hub(name, path, title, desc, parts, template=None, ld=None):
+    body = '  <div id="seo-static" class="view">\n' + "\n".join(x for x in parts if x) + "\n  </div>\n\n"
+    ld = ld or {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": SITE + path, "description": desc}
+    return write(OUT / "hub" / f"{name}.html", page(title, desc, SITE + path, OG, title, ld, template, body,
+                                                   before=CAL_MARK if template else HOME_MARK))
+
+
+all_cities = cities(studios)
+map_cities = {c for c, _, _ in cities([s for s in studios if s.get("lat") is not None])}
+coming = [e for e in events if (e.get("date_end") or e["date_start"]) >= today and not e.get("cancelled_at")]
+n_s, n_c = len(studios), len(all_cities)
+in_cities = f"{n_s} {plural_pl(n_s, 'studio', 'studia', 'studiów')} w {n_c} {'mieście' if n_c == 1 else 'miastach'}"
+by_city = "".join(
+    f"<h2>{a('/studios/' + c, name) if c in map_cities and city_indexed(rows) else esc(name)}</h2><ul>"
+    + "".join(f"<li>{a('/studios/' + studio_slug(studios, s), s['name'])}"
+              + (f" · {esc(', '.join(DISC.get(k, k) for k in s['disciplines']))}" if s.get("disciplines") else "") + "</li>" for s in rows)
+    + "</ul>" for c, name, rows in sorted(all_cities, key=lambda x: slugify(x[1])))
+changed += hub("home", "/", "Aerial w Polsce: studia, warsztaty i zawody · Fundacja Cyrkarium",
+    f"{in_cities}, kalendarz warsztatów i zawodów, ogłoszenia, producenci sprzętu i biblioteka. Wszystko o akrobatyce powietrznej w Polsce.", [
+    "<h1>Wszystko o aerialu w Polsce</h1>",
+    "<p>Gdzie trenować, na jakie wydarzenia jechać, u kogo kupić sprzęt i z kim stworzyć duet. Zbieramy to w jednym miejscu razem ze społecznością. Prowadzi Fundacja Cyrkarium.</p>",
+    f"<h2>{a('/studios/', 'Studia aerial')}</h2><p>{in_cities}: koło, szarfy, lina, hamak, trapez i aerial joga.</p>",
+    "<ul>" + "".join(f"<li>{a('/studios/' + c, 'Studia aerial: ' + name)} ({len(rows)})</li>" for c, name, rows in all_cities if c in map_cities and city_indexed(rows)) + "</ul>",
+    f"<h2>{a('/calendar/', 'Najbliższe wydarzenia')}</h2><ul>" + "".join(event_li(e) for e in coming[:12]) + "</ul>" if coming else "",
+    f"<h2>{a('/board/', 'Ogłoszenia')}</h2><p>Partnerzy do duetu, sprzęt i stroje, sale i zastępstwa.</p>",
+    f"<h2>{a('/makers/', 'Producenci')}</h2><p>Polskie marki, które szyją szarfy, robią koła, ramy i stroje.</p>",
+    f"<h2>{a('/library/', 'Biblioteka')}</h2><p>Darmowe przewodniki i książki o aerialu, także po polsku.</p>",
+    ], ld={"@context": "https://schema.org", "@type": "WebSite", "name": "Aerial w Polsce", "url": SITE + "/", "inLanguage": "pl",
+           "publisher": {"@type": "Organization", "name": "Fundacja Cyrkarium", "url": "https://cyrkarium.com/"}})
+changed += hub("studios", "/studios/", "Studia aerial w Polsce: mapa i lista miast · Aerial w Polsce",
+    f"Gdzie trenować akrobatykę powietrzną: {in_cities}. Koło, szarfy, lina, hamak, trapez, pasy i aerial joga.", [
+    "<h1>Gdzie trenować aerial w Polsce</h1>", f"<p>{in_cities}.</p>", by_city])
+changed += hub("calendar", "/calendar/", "Kalendarz aerial: warsztaty, zawody i obozy · Aerial w Polsce",
+    f"Warsztaty, zawody, festiwale i obozy akrobatyki powietrznej. Nadchodzące wydarzenia w kalendarzu: {len(coming)}.", [
+    "<h1>Kalendarz wydarzeń aerial</h1>", "<p>Zawody, warsztaty, festiwale i obozy akrobatyki powietrznej w jednym miejscu.</p>",
+    "<ul>" + "".join(event_li(e) for e in coming) + "</ul>" if coming else ""], CAL_TEMPLATE)
+changed += hub("board", "/board/", "Ogłoszenia aerial: sprzęt, partnerzy, sale · Aerial w Polsce",
+    "Tablica ogłoszeń dla osób trenujących aerial: partnerzy do duetu, sprzęt i stroje, sale i zastępstwa. Kontakt przez formularz.", [
+    "<h1>Ogłoszenia aerial</h1>",
+    "<p>Partnerzy do duetu, sprzęt i stroje, sale i zastępstwa. Sprzedaj, kup, oddaj albo poszukaj. Chętni napiszą do Ciebie przez formularz.</p>",
+    "<ul><li>Bez publicznych e-maili i telefonów</li><li>Kontakt tylko przez formularz</li><li>Ogłoszenie na stałe albo na wybrany czas</li></ul>"])
+changed += hub("makers", "/makers/", "Polscy producenci sprzętu aerial · Aerial w Polsce",
+    "Polskie marki, które szyją szarfy, robią koła, ramy i stroje do akrobatyki powietrznej.", [
+    "<h1>Polscy producenci aerial</h1>",
+    "<ul>" + "".join(f"<li>{a('/makers/' + maker_slug(makers, m), m['name'])} · {esc(m['city'])}" + (f"<p>{esc(m['description'])}</p>" if m.get("description") else "") + "</li>" for m in makers) + "</ul>"])
+lib = re.findall(r'title: "((?:[^"\\]|\\.)*)", by: "((?:[^"\\]|\\.)*)",\s*url: "([^"]+)",\s*text: \{\s*pl: "((?:[^"\\]|\\.)*)"', (ROOT / "library.js").read_text())
+assert len(lib) == len(re.findall(r"^    title:", (ROOT / "library.js").read_text(), re.M)), "biblioteka: nie wszystkie pozycje odczytane"
+unq = lambda t: json.loads(f'"{t}"')
+changed += hub("library", "/library/", "Biblioteka aerial: przewodniki i książki · Aerial w Polsce",
+    "Przewodniki, podręczniki i książki o akrobatyce powietrznej. Darmowe publikacje i linki do autorów oraz wydawców.", [
+    "<h1>Biblioteka aerial</h1>",
+    "<p>Przewodniki, podręczniki i książki o akrobatyce powietrznej. Linki prowadzą do autorów, wydawców albo sklepów.</p>",
+    "".join(f"<h2>{a(u, unq(t))}</h2><p>{esc(unq(b))}</p><p>{esc(unq(x))}</p>" for t, b, u, x in lib)])
 
 changed += write(MANIFEST, (json.dumps(new_manifest, ensure_ascii=False, indent=0, sort_keys=True) + "\n").encode())
 
