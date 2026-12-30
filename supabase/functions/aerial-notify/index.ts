@@ -173,7 +173,7 @@ export function authorListingMail(l: Row, to: string): Mail {
       to: [to],
       subject: `Opublikowane: ${l.title}`,
       html: layout(p("Cześć!", 16) + p("Twoje ogłoszenie jest już na tablicy. Wiadomości od chętnych będą przychodzić na ten adres, a na stronie nikt go nie zobaczy.") + listingCard(l) +
-        p("Ogłoszenie zniknie samo po 60 dniach. Gdy znajdziesz to, czego szukasz, zamknij je w „Moich wpisach”.", 14, C.muted) + button(`${SITE}/board/${l.id}`, "Zobacz ogłoszenie")),
+        p((l.duration_days === null ? "Ogłoszenie wisi na stałe." : `Ogłoszenie zniknie samo po ${Number(l.duration_days ?? 60)} dniach.`) + " Czas zmienisz w „Moich wpisach”, tam też zamkniesz ogłoszenie, gdy będzie już nieaktualne.", 14, C.muted) + button(`${SITE}/board/${l.id}`, "Zobacz ogłoszenie")),
       text: `Twoje ogłoszenie „${l.title}” jest już na tablicy: ${SITE}/board/${l.id}`,
     };
   }

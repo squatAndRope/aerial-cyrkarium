@@ -4,7 +4,7 @@
 # i zapisuje sitemap.xml w głównym folderze. Uruchamia go automatycznie GitHub
 # (.github/workflows/pages.yml), ręcznie:
 #   python3 tools/sitemap.py
-# Ogłoszeń nie dodajemy (znikają po 60 dniach).
+# Ogłoszeń nie dodajemy (większość znika po wybranym czasie).
 import datetime
 from common import ROOT, SITE, get, studio_slug, maker_slug, cities, slugify
 

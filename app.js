@@ -169,6 +169,11 @@
     return [phone && t().phone, mail && t().email].filter(Boolean);
   }
   const daysBetween = (a, b) => Math.floor((b - a) / 86400000);
+  // czas trwania ogłoszenia: dni albo null = na stałe (duration_days w 114_ogloszenia_czas.sql)
+  const DURATIONS = [30, 60, 90, 180, null];
+  const isForever = (l) => l.duration_days === null;
+  const expiryText = (l) => isForever(l) ? t().lForever : t().expiresIn(daysBetween(new Date(), new Date(l.expires_at)) + 1);
+  const durationOptions = (cur) => DURATIONS.map((d) => `<option value="${d ?? ""}"${d === cur ? " selected" : ""}>${esc(d ? t().lDays(d) : t().lForever)}</option>`).join("");
   const isLive = (l) => l.status === "approved" && new Date(l.expires_at) > new Date();
 
   // ---------------- 2. Baza, logowanie, dane ----------------
@@ -202,12 +207,12 @@
 
   const inDays = (n) => new Date(Date.now() + n * 86400000).toISOString();
   const DEMO_LISTINGS = [
-    { id: "l1", category: "partner", kind: "seek", title: "Partnerka do duetu na kole, poziom średni (przykład)", description: "Chcę przygotować duet na zawody wiosną. Trenuję 2 razy w tygodniu, mogę dojeżdżać do 30 km. Mam własne koło 90 cm.", city: "Poznań", nick: "Ola_hoop", price: null, status: "approved", created_at: inDays(-2), expires_at: inDays(58) },
-    { id: "l2", category: "gear", kind: "sell", title: "Sprzedam szarfy 9 m, fioletowe (przykład)", description: "Używane jeden sezon, bez zaciągnięć. Odbiór osobisty albo wysyłka.", city: "Gdańsk", nick: "Marta", price: "450 zł", status: "approved", created_at: inDays(-5), expires_at: inDays(55) },
-    { id: "l3", category: "job", kind: "offer", title: "Studio szuka instruktorki aerial hoop (przykład)", description: "Zajęcia we wtorki wieczorem, grupa początkująca, od stycznia.", city: "Łódź", nick: "Studio Lot", price: null, status: "approved", created_at: inDays(-8), expires_at: inDays(52) },
-    { id: "l4", category: "space", kind: "offer", title: "Wynajmę salę z punktami do zawieszenia (przykład)", description: "Wysokość 6 m, 4 punkty, materace. Wolne weekendy i poranki w tygodniu.", city: "Warszawa", nick: "Hala Wzlot", price: "80 zł / h", status: "approved", created_at: inDays(-9), expires_at: inDays(51) },
-    { id: "l5", category: "gear", kind: "buy", title: "Szukam szarfy 9 m, najlepiej czerwonej (przykład)", description: "Może być używana, ważne żeby bez zaciągnięć. Odbiór w Krakowie albo wysyłka.", city: "Kraków", nick: "Ania", price: null, status: "approved", created_at: inDays(-1), expires_at: inDays(59) },
-    { id: "l6", category: "gear", kind: "give", title: "Oddam kostium startowy, rozmiar S (przykład)", description: "Fioletowy, z cekinami, używany na dwóch zawodach.", city: "Wrocław", nick: "Kasia", price: null, status: "approved", created_at: inDays(-3), expires_at: inDays(57) },
+    { id: "l1", category: "partner", kind: "seek", title: "Partnerka do duetu na kole, poziom średni (przykład)", description: "Chcę przygotować duet na zawody wiosną. Trenuję 2 razy w tygodniu, mogę dojeżdżać do 30 km. Mam własne koło 90 cm.", city: "Poznań", nick: "Ola_hoop", price: null, status: "approved", created_at: inDays(-2), duration_days: 60, expires_at: inDays(58) },
+    { id: "l2", category: "gear", kind: "sell", title: "Sprzedam szarfy 9 m, fioletowe (przykład)", description: "Używane jeden sezon, bez zaciągnięć. Odbiór osobisty albo wysyłka.", city: "Gdańsk", nick: "Marta", price: "450 zł", status: "approved", created_at: inDays(-5), duration_days: 60, expires_at: inDays(55) },
+    { id: "l3", category: "job", kind: "offer", title: "Studio szuka instruktorki aerial hoop (przykład)", description: "Zajęcia we wtorki wieczorem, grupa początkująca, od stycznia.", city: "Łódź", nick: "Studio Lot", price: null, status: "approved", created_at: inDays(-8), duration_days: 60, expires_at: inDays(52) },
+    { id: "l4", category: "space", kind: "offer", title: "Wynajmę salę z punktami do zawieszenia (przykład)", description: "Wysokość 6 m, 4 punkty, materace. Wolne weekendy i poranki w tygodniu.", city: "Warszawa", nick: "Hala Wzlot", price: "80 zł / h", status: "approved", created_at: inDays(-9), duration_days: null, expires_at: inDays(51) },
+    { id: "l5", category: "gear", kind: "buy", title: "Szukam szarfy 9 m, najlepiej czerwonej (przykład)", description: "Może być używana, ważne żeby bez zaciągnięć. Odbiór w Krakowie albo wysyłka.", city: "Kraków", nick: "Ania", price: null, status: "approved", created_at: inDays(-1), duration_days: 60, expires_at: inDays(59) },
+    { id: "l6", category: "gear", kind: "give", title: "Oddam kostium startowy, rozmiar S (przykład)", description: "Fioletowy, z cekinami, używany na dwóch zawodach.", city: "Wrocław", nick: "Kasia", price: null, status: "approved", created_at: inDays(-3), duration_days: 60, expires_at: inDays(57) },
   ];
   const publicStudios = () => state.studios.filter((s) => s.status === "approved" && s.lat != null);
   // strony miast: /studios/krakow (adres = slug nazwy miasta; profile mają zawsze nazwę + miasto, więc się nie mylą)
@@ -236,7 +241,7 @@
       state.studios = [...DEMO_STUDIOS.map((x, i) => ({ ...x, created_at: ago(200 + i * 30), updated_at: ago(200 + i * 30) })),
         { id: "d9", name: "Nowe Studio (przykład zgłoszenia)", city: "Toruń", lat: 53.01, lng: 18.6, disciplines: ["silks"], levels: [], status: "pending", created_by: "u2", created_at: ago(5), updated_at: ago(5), website_url: "https://example.com" }];
       state.listings = [...DEMO_LISTINGS.map((x) => ({ ...x, created_by: x.id === "l1" ? "demo" : "u3", updated_at: x.created_at })),
-        { id: "l9", category: "gear", kind: "sell", title: "Sprzedam koło 85 cm (przykład zgłoszenia)", description: "Stalowe, z taśmą, mało używane.", city: "Gdynia", nick: "Ola", price: "300 zł", status: "pending", created_by: "u4", created_at: ago(26), updated_at: ago(2), expires_at: inDays(60) }];
+        { id: "l9", category: "gear", kind: "sell", title: "Sprzedam koło 85 cm (przykład zgłoszenia)", description: "Stalowe, z taśmą, mało używane.", city: "Gdynia", nick: "Ola", price: "300 zł", status: "pending", created_by: "u4", created_at: ago(26), updated_at: ago(2), duration_days: 60, expires_at: inDays(60) }];
       state.makers = [...DEMO_MAKERS.map((x, i) => ({ ...x, created_at: ago(300 + i), updated_at: ago(300 + i) })),
         { id: "m9", name: "Szyjemy Stroje (przykład zgłoszenia)", city: "Kraków", products: ["costumes"], status: "pending", created_by: "u5", created_at: ago(50), updated_at: ago(50), instagram_url: "https://instagram.com/" }];
       state.claims = [{ id: "c1", studio_id: "d3", email: "kontakt@example.com", message: "Jestem właścicielką studia, możecie to sprawdzić na naszym Instagramie.", created_at: ago(3) }];
@@ -876,8 +881,7 @@
     if (!state.listingsLoaded) { box.innerHTML = back; return; }
     if (!l) { box.innerHTML = `<div class="view">${back}<p class="msg warn">${esc(t().listingGone)}</p></div>`; return; }
     const own = state.user && l.created_by === state.user.id;
-    const left = daysBetween(new Date(), new Date(l.expires_at)) + 1;
-    const meta = [l.nick, l.city, t().ago(daysBetween(new Date(l.created_at), new Date())), isLive(l) ? t().expiresIn(left) : t().lStatus[l.status]].map(esc).join(" · ");
+    const meta = [l.nick, l.city, t().ago(daysBetween(new Date(l.created_at), new Date())), isLive(l) ? expiryText(l) : t().lStatus[l.status]].map(esc).join(" · ");
     const report = `mailto:office@cyrkarium.com?subject=${encodeURIComponent(t().reportSubject + " " + l.id)}`;
     let form;
     if (own) form = `<div class="panel"><p class="msg ok">${esc(t().ownListing)}</p><a class="btn ghost" href="/account/">${esc(t().mine)}</a></div>`;
@@ -946,6 +950,7 @@
         <button type="button" class="btn ghost" id="f-photo-add">${esc(t().lPhotoAdd)}</button>
         <p class="hint">${esc(t().lPhotosHint)}</p></div>
       <div class="field" id="f-price-wrap"><label for="f-price">${esc(t().lPrice)}</label><input id="f-price" maxlength="40" placeholder="${esc(t().lPricePh)}" value="${esc(v.price)}"></div>
+      <div class="field"><label for="f-days">${esc(t().lDuration)}</label><select id="f-days">${durationOptions(l && l.duration_days !== undefined ? l.duration_days : 60)}</select><p class="hint">${esc(t().lDurationHint)}</p></div>
       <p class="small" style="margin:0">${esc(t().emailPrivate)}${privacyLink()}</p>
       <div id="f-msg"></div>
       <div class="form-actions"><button type="submit" class="btn primary" id="f-submit">${esc(t().lSubmit)}</button><a class="btn ghost" href="${l ? "/account/" : "/board/"}">${esc(t().cancel)}</a></div>
@@ -1003,7 +1008,7 @@
       const msg = $("f-msg");
       const fail = (m) => { msg.innerHTML = `<p class="msg bad" role="alert">${esc(m)}</p>`; };
       const val = (id) => $(id).value.trim();
-      const row = { category: val("f-cat"), kind, title: val("f-title"), description: val("f-desc"), nick: val("f-nick"), city: val("f-city"), price: hasPrice(kind) ? val("f-price") || null : null };
+      const row = { category: val("f-cat"), kind, title: val("f-title"), description: val("f-desc"), nick: val("f-nick"), city: val("f-city"), price: hasPrice(kind) ? val("f-price") || null : null, duration_days: Number(val("f-days")) || null };
       if (!row.category || !row.kind || row.title.length < 5 || row.description.length < 10 || row.nick.length < 2 || row.city.length < 2) return fail(t().lErrRequired);
       const found = check();
       if (found.length) return fail(t().lErrContact(found.join(t().and)));
@@ -1356,11 +1361,14 @@
     return `<div class="mine-row">
       <div class="mine-head"><strong>${esc(l.title)}</strong><span class="badge ${kind}">${esc(t().lStatus[st])}</span></div>
       ${stamp(l, admin && t().typeListing)}
-      <span class="small">${esc(t().cats[l.category] || l.category)} · ${esc(kindLabel(l))} · ${esc(l.nick)} · ${esc(l.city)}${l.price ? " · " + esc(l.price) : ""}${st === "approved" ? " · " + esc(t().expiresIn(daysBetween(new Date(), new Date(l.expires_at)) + 1)) : ""}</span>
+      <span class="small">${esc(t().cats[l.category] || l.category)} · ${esc(kindLabel(l))} · ${esc(l.nick)} · ${esc(l.city)}${l.price ? " · " + esc(l.price) : ""}${st === "approved" ? " · " + esc(expiryText(l)) : st === "pending" ? " · " + esc(l.duration_days ? t().lDays(l.duration_days) : t().lForever) : ""}</span>
       <span class="small">${esc(l.description)}</span>
       ${(l.photos || []).length ? `<div class="ph-row">${l.photos.map((p) => `<a href="${esc(photoUrl(p))}" target="_blank" rel="noopener"><img src="${esc(photoUrl(p))}" alt="" loading="lazy"></a>`).join("")}</div>` : ""}
       ${!admin ? `<span class="small"><strong>${esc(t().lMessages(n))}</strong></span>` : ""}
       ${st === "rejected" && l.rejection_reason ? `<p class="msg bad">${esc(l.rejection_reason)}</p>` : ""}
+      ${!admin && (st === "approved" || st === "expired") ? `<div class="form-actions"><label class="small" for="ldays-${esc(l.id)}">${esc(t().lDuration)}</label>
+        <span class="field"><select id="ldays-${esc(l.id)}">${durationOptions(l.duration_days)}</select></span>
+        <button type="button" class="btn ${st === "expired" ? "primary" : "ghost"}" data-lextend="${esc(l.id)}">${esc(st === "expired" ? t().lRenew : t().lDurationSave)}</button></div>` : ""}
       <div class="form-actions">
         ${admin ? `<button type="button" class="btn ok" data-lapprove="${esc(l.id)}">${esc(t().approve)}</button>
           <span class="reason" style="flex:1 1 220px"><textarea id="lreason-${esc(l.id)}" rows="1" placeholder="${esc(t().reasonPh)}"></textarea></span>
@@ -1474,11 +1482,12 @@
     route();
   }
 
-  async function updateListing(id, patch) {
+  async function updateListing(id, patch, done) {
     const { error } = await state.sb.from("listings").update(patch).eq("id", id);
     if (error) { notice(t().errSave, "bad"); console.warn(error); return; }
     await loadListings();
     route();
+    if (done) notice(done);
   }
 
   async function updateStudio(id, patch) {
@@ -1547,7 +1556,7 @@
     const b = e.target.closest("button");
     if (!b) return;
     const d = b.dataset;
-    if (DEMO && (d.approve || d.reject || d.remove || d.verify || d.unsource || d.rdone || d.rdel || d.lapprove || d.lreject || d.lclose || d.lremove || d.kapprove || d.kreject || d.kremove || d.kverify || d.mapprove || d.mhide || d.mdel || d.capprove || d.creject)) { notice("demo: nic nie zostało zapisane", "warn"); return; }
+    if (DEMO && (d.approve || d.reject || d.remove || d.verify || d.unsource || d.rdone || d.rdel || d.lapprove || d.lreject || d.lextend || d.lclose || d.lremove || d.kapprove || d.kreject || d.kremove || d.kverify || d.mapprove || d.mhide || d.mdel || d.capprove || d.creject)) { notice("demo: nic nie zostało zapisane", "warn"); return; }
     if (d.lang) { lang = d.lang; store.set("ac-lang", lang); applyTexts(); renderAccount(); setPrivacyHref(); route(); }
     else if (d.gphoto) {
       $("g-main").src = photoUrl(d.gphoto); $("g-main-link").href = photoUrl(d.gphoto);
@@ -1625,6 +1634,7 @@
     else if (d.lkind) { state.lfilter.kind = d.lkind; renderBoard(); }
     else if (d.lapprove) updateListing(d.lapprove, { status: "approved" });
     else if (d.lreject) updateListing(d.lreject, { status: "rejected", rejection_reason: ($("lreason-" + d.lreject)?.value || "").trim() || null });
+    else if (d.lextend) updateListing(d.lextend, { duration_days: Number($("ldays-" + d.lextend).value) || null }, t().lDurationSaved);
     else if (d.lclose) {
       if (b.dataset.armed !== "1") { b.dataset.armed = "1"; b.textContent = t().closeConfirm; return; }
       updateListing(d.lclose, { status: "closed" });
