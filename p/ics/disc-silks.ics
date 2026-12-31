@@ -9,52 +9,6 @@ X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:d5a08498-554f-4d98-96db-18a9b9db5330@aerial.cyrkarium.com
-DTSTAMP:20261109T184646Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-SUMMARY:Halloweenowe Aerial Silks z Wiktorią - podstawa
-DESCRIPTION:Organizator: Aerial Moon Studio\n\n👻 Straszne rzeczy w naszy
- m studiu! 🎃\n\nCzekają na Was specjalne halloweenowe zajęcia z high h
- eels\, koła oraz szarf 🤸🏼‍♀️ Będzie specjalna choreografia i
-  straszne figurki (nie tylko w wykonaniu 😉)\, a to wszystko w klimatycz
- nie udekorowanym studiu. Za to na Was liczymy\, że zobaczymy Was w najstr
- aszniejszych przebraniach 🧟‍♀️ W końcu co to za zajęcia\, bez m
- ożliwości zrobienia pamiątkowych zdjęć na koniec! Przygotujcie się j
- ak najlepiej 💜\n\nZapisy: https://zapisy.activenow.pl/aerial-moon-studi
- o-wydarzenia/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=hal
- loweenowe-aerial-silks-z-wiktoria-podstawa-d5a08498
-URL:https://aerial.cyrkarium.com/calendar/?e=halloweenowe-aerial-silks-z-wi
- ktoria-podstawa-d5a08498
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
-GEO:51.1263106;16.9781963
-END:VEVENT
-BEGIN:VEVENT
-UID:b1e89460-26b1-4faf-a77e-0e7d48ff23b4@aerial.cyrkarium.com
-DTSTAMP:20261109T184646Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-SUMMARY:Halloweenowe Aerial Silks z Wiktorią - średniozaawansowany
-DESCRIPTION:Organizator: Aerial Moon Studio\n\n👻 Straszne rzeczy w naszy
- m studiu! 🎃\n\nCzekają na Was specjalne halloweenowe zajęcia z high h
- eels\, koła oraz szarf 🤸🏼‍♀️ Będzie specjalna choreografia i
-  straszne figurki (nie tylko w wykonaniu 😉)\, a to wszystko w klimatycz
- nie udekorowanym studiu. Za to na Was liczymy\, że zobaczymy Was w najstr
- aszniejszych przebraniach 🧟‍♀️ W końcu co to za zajęcia\, bez m
- ożliwości zrobienia pamiątkowych zdjęć na koniec! Przygotujcie się j
- ak najlepiej 💜\n\nZapisy: https://zapisy.activenow.pl/aerial-moon-studi
- o-wydarzenia/\n\nSzczegóły: https://aerial.cyrkarium.com/calendar/?e=hal
- loweenowe-aerial-silks-z-wiktoria-sredniozaawan-b1e89460
-URL:https://aerial.cyrkarium.com/calendar/?e=halloweenowe-aerial-silks-z-wi
- ktoria-sredniozaawan-b1e89460
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
-GEO:51.1263106;16.9781963
-END:VEVENT
-BEGIN:VEVENT
 UID:c525884c-db62-4948-a372-b172972b4c4d@aerial.cyrkarium.com
 DTSTAMP:20261031T122631Z
 DTSTART;VALUE=DATE:20261114

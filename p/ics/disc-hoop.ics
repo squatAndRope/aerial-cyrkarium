@@ -9,53 +9,6 @@ X-WR-CALDESC:Wydarzenia aerial w Polsce z aerial.cyrkarium.com
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:ff59d66f-a232-4229-97a2-e39dbf7b8de8@aerial.cyrkarium.com
-DTSTAMP:20261119T101227Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-SUMMARY:Halloweenowy Aerial Hoop z Zuzą - podstawa
-DESCRIPTION:Prowadzi: Zuza Libera\n\nOrganizator: Aerial Moon Studio\n\n
- 👻 Straszne rzeczy w naszym studiu! 🎃\n\nCzekają na Was specjalne ha
- lloweenowe zajęcia z high heels\, koła oraz szarf 🤸🏼‍♀️ Będ
- zie specjalna choreografia i straszne figurki (nie tylko w wykonaniu 😉)
- \, a to wszystko w klimatycznie udekorowanym studiu. Za to na Was liczymy\
- , że zobaczymy Was w najstraszniejszych przebraniach 🧟‍♀️ W koń
- cu co to za zajęcia\, bez możliwości zrobienia pamiątkowych zdjęć na
-  koniec! Przygotujcie się jak najlepiej 💜\n\nZapisy: https://zapisy.ac
- tivenow.pl/aerial-moon-studio-wydarzenia/\n\nSzczegóły: https://aerial.c
- yrkarium.com/calendar/?e=halloweenowy-aerial-hoop-z-zuza-podstawa-ff59d66f
-URL:https://aerial.cyrkarium.com/calendar/?e=halloweenowy-aerial-hoop-z-zuz
- a-podstawa-ff59d66f
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
-GEO:51.1263106;16.9781963
-END:VEVENT
-BEGIN:VEVENT
-UID:23313ea3-7461-4fa2-b292-5379d3d4d3d2@aerial.cyrkarium.com
-DTSTAMP:20261119T101227Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-SUMMARY:Halloweenowy Aerial Hoop z Zuzą - średniozaawansowany
-DESCRIPTION:Prowadzi: Zuza Libera\n\nOrganizator: Aerial Moon Studio\n\n
- 👻 Straszne rzeczy w naszym studiu! 🎃\n\nCzekają na Was specjalne ha
- lloweenowe zajęcia z high heels\, koła oraz szarf 🤸🏼‍♀️ Będ
- zie specjalna choreografia i straszne figurki (nie tylko w wykonaniu 😉)
- \, a to wszystko w klimatycznie udekorowanym studiu. Za to na Was liczymy\
- , że zobaczymy Was w najstraszniejszych przebraniach 🧟‍♀️ W koń
- cu co to za zajęcia\, bez możliwości zrobienia pamiątkowych zdjęć na
-  koniec! Przygotujcie się jak najlepiej 💜\n\nZapisy: https://zapisy.ac
- tivenow.pl/aerial-moon-studio-wydarzenia/\n\nSzczegóły: https://aerial.c
- yrkarium.com/calendar/?e=halloweenowy-aerial-hoop-z-zuza-sredniozaawansowa
- n-23313ea3
-URL:https://aerial.cyrkarium.com/calendar/?e=halloweenowy-aerial-hoop-z-zuz
- a-sredniozaawansowan-23313ea3
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-LOCATION:Aerial Moon Studio\, ul. Podwale 63\, Wrocław
-GEO:51.1263106;16.9781963
-END:VEVENT
-BEGIN:VEVENT
 UID:32612c80-c4c7-408b-a6c2-bcd547510599@aerial.cyrkarium.com
 DTSTAMP:20261018T081312Z
 DTSTART;VALUE=DATE:20261119
