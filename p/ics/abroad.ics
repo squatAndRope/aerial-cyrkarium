@@ -78,6 +78,28 @@ LOCATION:Flying Fantastic Peckham\, 1 Bellenden Road\, Londyn\, GB
 GEO:51.4690011;-0.0728267
 END:VEVENT
 BEGIN:VEVENT
+UID:c6402079-ded2-4126-a08c-96448b5b6c23@aerial.cyrkarium.com
+DTSTAMP:20261231T144026Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Butterfly Cup Ostrava 2027 · Winter Cup
+DESCRIPTION:Organizator: Butterfly Cup Ostrava\n\nMiędzynarodowe zawody w 
+ Ostrawie\, blisko polskiej granicy: koło\, szarfy\, hamak\, flying pole i
+  freestyle (np. trapez\, pasy\, lina). Kategorie sport i art\, solo\, duet
+ y i grupy\, dla dzieci i dorosłych\, od debiutu po zawodowców. Wpisowe z
+ a układ: dzieci i juniorzy 305 zł\, młodzież i dorośli 325 zł\, duet
+  450 zł\, grupa 540 zł. Zgłoszenia do 9 stycznia 2027. Adresu hali jesz
+ cze nie znamy\, szczegóły u organizatora.\n\nZapisy: https://rgform.eu/e
+ vent.php?id_prop=11607\n\nSzczegóły: https://aerial.cyrkarium.com/calend
+ ar/?e=butterfly-cup-ostrava-2027-winter-cup-c6402079
+URL:https://aerial.cyrkarium.com/calendar/?e=butterfly-cup-ostrava-2027-win
+ ter-cup-c6402079
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Ostrawa\, CZ
+GEO:49.8209;18.2625
+END:VEVENT
+BEGIN:VEVENT
 UID:89cea94a-db82-495c-aed5-34ae05189799@aerial.cyrkarium.com
 DTSTAMP:20261226T073643Z
 DTSTART;VALUE=DATE:20270220
@@ -282,6 +304,28 @@ LOCATION:Sportzentrum Helfe\, Am Bügel 20\, Hagen\, DE
 GEO:51.3978261;7.4781857
 END:VEVENT
 BEGIN:VEVENT
+UID:9f662888-d412-43ea-8ae1-e1407f805b75@aerial.cyrkarium.com
+DTSTAMP:20261231T144026Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270517
+SUMMARY:Butterfly Cup Ostrava 2027 · Spring Cup
+DESCRIPTION:Organizator: Butterfly Cup Ostrava\n\nMiędzynarodowe zawody w 
+ Ostrawie\, blisko polskiej granicy: koło\, szarfy\, hamak\, flying pole i
+  freestyle (np. trapez\, pasy\, lina). Kategorie sport i art\, solo\, duet
+ y i grupy\, dla dzieci i dorosłych\, od debiutu po zawodowców. Wpisowe z
+ a układ: dzieci i juniorzy 305 zł\, młodzież i dorośli 325 zł\, duet
+  450 zł\, grupa 540 zł. Zgłoszenia do 2 kwietnia 2027. Adresu hali jesz
+ cze nie znamy\, szczegóły u organizatora.\n\nZapisy: https://rgform.eu/e
+ vent.php?id_prop=11771\n\nSzczegóły: https://aerial.cyrkarium.com/calend
+ ar/?e=butterfly-cup-ostrava-2027-spring-cup-9f662888
+URL:https://aerial.cyrkarium.com/calendar/?e=butterfly-cup-ostrava-2027-spr
+ ing-cup-9f662888
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Ostrawa\, CZ
+GEO:49.8209;18.2625
+END:VEVENT
+BEGIN:VEVENT
 UID:2dbff73e-a478-40cf-b848-ee54dd9ba6f7@aerial.cyrkarium.com
 DTSTAMP:20261221T185919Z
 DTSTART;VALUE=DATE:20270529
@@ -392,6 +436,28 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 LOCATION:Oasi Sorgente\, Montecampano\, Amelia\, IT
 GEO:42.5138324;12.428818
+END:VEVENT
+BEGIN:VEVENT
+UID:c099c7fd-41e1-4a52-b8f5-545c7b47ce94@aerial.cyrkarium.com
+DTSTAMP:20261231T144026Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Butterfly Cup Ostrava 2027 · Summer Cup
+DESCRIPTION:Organizator: Butterfly Cup Ostrava\n\nMiędzynarodowe zawody w 
+ Ostrawie\, blisko polskiej granicy: koło\, szarfy\, hamak\, flying pole i
+  freestyle (np. trapez\, pasy\, lina). Kategorie sport i art\, solo\, duet
+ y i grupy\, dla dzieci i dorosłych\, od debiutu po zawodowców. Wpisowe z
+ a układ: dzieci i juniorzy 305 zł\, młodzież i dorośli 325 zł\, duet
+  450 zł\, grupa 540 zł. Termin zgłoszeń poda organizator. Adresu hali 
+ jeszcze nie znamy\, szczegóły u organizatora.\n\nZapisy: https://rgform.
+ eu/event.php?id_prop=11772\n\nSzczegóły: https://aerial.cyrkarium.com/ca
+ lendar/?e=butterfly-cup-ostrava-2027-summer-cup-c099c7fd
+URL:https://aerial.cyrkarium.com/calendar/?e=butterfly-cup-ostrava-2027-sum
+ mer-cup-c099c7fd
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+LOCATION:Ostrawa\, CZ
+GEO:49.8209;18.2625
 END:VEVENT
 BEGIN:VEVENT
 UID:87da8e61-7171-4ba6-a847-2f1918a980e5@aerial.cyrkarium.com
