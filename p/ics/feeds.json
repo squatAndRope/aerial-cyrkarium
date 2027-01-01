@@ -4,7 +4,7 @@
   "group": "all",
   "value": "",
   "label": "Wszystkie wydarzenia",
-  "count": 70,
+  "count": 68,
   "url": "https://aerial.cyrkarium.com/calendar/feed/all.ics"
  },
  {
@@ -28,7 +28,7 @@
   "group": "type",
   "value": "workshop",
   "label": "Warsztaty",
-  "count": 12,
+  "count": 10,
   "url": "https://aerial.cyrkarium.com/calendar/feed/type-workshop.ics"
  },
  {
@@ -60,7 +60,7 @@
   "group": "disc",
   "value": "hoop",
   "label": "Koło",
-  "count": 39,
+  "count": 38,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-hoop.ics"
  },
  {
@@ -68,7 +68,7 @@
   "group": "disc",
   "value": "silks",
   "label": "Szarfy",
-  "count": 40,
+  "count": 39,
   "url": "https://aerial.cyrkarium.com/calendar/feed/disc-silks.ics"
  },
  {
@@ -118,14 +118,6 @@
   "label": "Białystok",
   "count": 1,
   "url": "https://aerial.cyrkarium.com/calendar/feed/city-bialystok.ics"
- },
- {
-  "key": "city-brzeg",
-  "group": "city",
-  "value": "Brzeg",
-  "label": "Brzeg",
-  "count": 2,
-  "url": "https://aerial.cyrkarium.com/calendar/feed/city-brzeg.ics"
  },
  {
   "key": "city-ciecina",
